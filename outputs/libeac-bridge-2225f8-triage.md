@@ -9,3 +9,5 @@ Hex-Rays shows `v70 = (state > 0x4BF07D425A38091F)`. This is zero for the observ
 No proof that `v664` is always zero has been established. Consequently this is **not** a finite exhaustive target set, and the site remains without an exit proof. The full next-state expression also depends on context values. See `outputs/libeac-bridge-2225f8-hexrays.c` and `outputs/libeac-bridge-entry-state-audit.json`.
 
 A local Z3 bitvector check of the three equalities defining `v664`, using logical shifts confirmed against IDA instructions, returned `unknown` after a 30-second timeout. This neither proves nor refutes the branch. The exact local check is in `work/check_bridge_2225f8_opaque.py`; result: `outputs/libeac-bridge-2225f8-opaque-smt.json`.
+
+A second run with the same three equalities and a 120-second timeout also returned `unknown`. IDA MCP disassembly at `0x222DE0..0x222E0C` confirms the relevant shifts are `LSR` before the odd-constant multiplications. The longer timeout adds no proof; result: `outputs/libeac-bridge-2225f8-opaque-smt-120s.json`.
