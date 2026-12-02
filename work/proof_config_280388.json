@@ -1,0 +1,13 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x280388",
+  "source": "work/ida_decompile/0x280388_0x280388.c",
+  "output": "work/proof_280388_generic.json",
+  "target_inlines": [],
+  "common_bindings": {"v36": "$delta"},
+  "cases": [
+    {"state": "0x12605ea5828093a9", "bindings": {"v31": 0, "v43": "bool", "v44": 0}},
+    {"state": "0xc88884122910b0ed", "bindings": {"v31": 1, "v32": "bool", "v43": "bool", "v44": "bool"}},
+    {"state": "0x49454110ef046f0d", "bindings": {"v31": 0, "v43": "bool", "v44": "bool"}}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x133158",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions under manually validated config bindings; side effects and runtime reachability not proven",
+  "cases": {
+    "0x5d4ae59b61ab2e59": {
+      "remaining_boolean_selectors": [
+        "v121",
+        "v133",
+        "v162",
+        "v201",
+        "v218",
+        "v231",
+        "v242"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9a84"
+        },
+        {
+          "next_state": null,
+          "target": "0xcc680"
+        },
+        {
+          "next_state": null,
+          "target": "0xcd378"
+        },
+        {
+          "next_state": null,
+          "target": "0xce728"
+        },
+        {
+          "next_state": null,
+          "target": "0xd09e8"
+        },
+        {
+          "next_state": null,
+          "target": "0xd1a6c"
+        },
+        {
+          "next_state": null,
+          "target": "0xd6464"
+        },
+        {
+          "next_state": null,
+          "target": "0xd73ec"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9a84"
+        },
+        {
+          "next_state": null,
+          "target": "0xd1a6c"
+        }
+      ]
+    }
+  }
+}

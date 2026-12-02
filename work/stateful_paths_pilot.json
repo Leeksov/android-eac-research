@@ -1,0 +1,2385 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline continuous-context synthetic paths beginning at exact thunk handler states; not runtime reachability, universal branch coverage, or full semantics",
+  "seeds": [
+    0,
+    2
+  ],
+  "max_transitions_per_run": 16,
+  "summary": {
+    "literal_inputs": 30,
+    "seeds_per_input": 2,
+    "runs": 60,
+    "first_exits_matching_isolated_samples": 60,
+    "stop_reasons": {
+      "gateway_boundary": 52,
+      "zero_pc_exit": 6,
+      "transition_limit": 2
+    },
+    "total_handler_transitions": 112,
+    "transitions_after_first": 52,
+    "distinct_computed_handler_state_nodes": 13,
+    "computed_handler_state_examples": [
+      {
+        "handler": "0x16a5b0",
+        "state": "0xa1b685f34fd70d31"
+      },
+      {
+        "handler": "0x16a5b0",
+        "state": "0xd86b073134fe720b"
+      },
+      {
+        "handler": "0x16c0d8",
+        "state": "0x90dd115627ea921f"
+      },
+      {
+        "handler": "0x194d00",
+        "state": "0xb43c1dad67639e65"
+      },
+      {
+        "handler": "0x1b8400",
+        "state": "0x8fddba1fb4623a05"
+      },
+      {
+        "handler": "0x1c4a44",
+        "state": "0x965745282100761b"
+      },
+      {
+        "handler": "0x1e33b8",
+        "state": "0xd6fb682db2ff4d41"
+      },
+      {
+        "handler": "0x27771c",
+        "state": "0xd547b15e4a5356c1"
+      },
+      {
+        "handler": "0x295090",
+        "state": "0xb416da34ba7e4dad"
+      },
+      {
+        "handler": "0x2c6638",
+        "state": "0xbd028636cec35fcd"
+      },
+      {
+        "handler": "0x2d3970",
+        "state": "0xf9591beb8ab1e1bb"
+      },
+      {
+        "handler": "0x74164",
+        "state": "0x992f63a0b9ac73f7"
+      },
+      {
+        "handler": "0xe9dc8",
+        "state": "0x5925faf2c186b859"
+      }
+    ],
+    "sequential_handler_links": 52,
+    "links_with_state_change_between_handlers": 4,
+    "state_changes_explained_by_full_bridge_write": 4,
+    "state_changes_with_context_pointer_change": 0,
+    "bridge_context_state_writes": 18,
+    "distinct_bridge_state_write_sites": 8,
+    "top_bridge_state_write_sites": [
+      {
+        "pc": "0x2134e4",
+        "writes": 4
+      },
+      {
+        "pc": "0x1b4784",
+        "writes": 2
+      },
+      {
+        "pc": "0xd9acc",
+        "writes": 2
+      },
+      {
+        "pc": "0x25bf60",
+        "writes": 2
+      },
+      {
+        "pc": "0x289358",
+        "writes": 2
+      },
+      {
+        "pc": "0x2ef194",
+        "writes": 2
+      },
+      {
+        "pc": "0x16f250",
+        "writes": 2
+      },
+      {
+        "pc": "0xcaa94",
+        "writes": 2
+      }
+    ]
+  },
+  "entries": [
+    {
+      "thunk": "0x355bc",
+      "handler": "0x176b74",
+      "literal_state": "0xa0f64be1a4b5d8b7",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x176b74",
+              "input_state": "0xa0f64be1a4b5d8b7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1772e8",
+              "next_state": "0x5e8c0",
+              "target": "0xd60c8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x176b74",
+              "input_state": "0xa0f64be1a4b5d8b7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1772e8",
+              "next_state": "0x5e8c0",
+              "target": "0xd60c8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x355e0",
+      "handler": "0x1756f8",
+      "literal_state": "0x9a553be3cb2d8b8f",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x1756f8",
+              "input_state": "0x9a553be3cb2d8b8f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x176b70",
+              "next_state": "0xb4a70",
+              "target": "0xd2914",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x1756f8",
+              "input_state": "0x9a553be3cb2d8b8f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x176b70",
+              "next_state": "0xb4a70",
+              "target": "0xd2914",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35604",
+      "handler": "0x16b89c",
+      "literal_state": "0xbdd3c558b33fad73",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x16b89c",
+              "input_state": "0xbdd3c558b33fad73",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16c0d4",
+              "next_state": "0xb4bd0",
+              "target": "0xd1c00",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x16b89c",
+              "input_state": "0xbdd3c558b33fad73",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16c0d4",
+              "next_state": "0xb4bd0",
+              "target": "0xd1c00",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35628",
+      "handler": "0x18b200",
+      "literal_state": "0x1ccc5cd7d78bb305",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x18b200",
+              "input_state": "0x1ccc5cd7d78bb305",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x18cbbc",
+              "next_state": "0xd86b073134fe720b",
+              "target": "0xccf54",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16a5b0",
+              "input_state": "0xd86b073134fe720b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16b898",
+              "next_state": "0x992f63a0b9ac73f7",
+              "target": "0xc8960",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x74164",
+              "input_state": "0x992f63a0b9ac73f7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x754e0",
+              "next_state": "0xb4aa0",
+              "target": "0xd033c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x18b200",
+              "input_state": "0x1ccc5cd7d78bb305",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x18cbbc",
+              "next_state": "0xd86b073134fe720b",
+              "target": "0xccf54",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16a5b0",
+              "input_state": "0xd86b073134fe720b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16b898",
+              "next_state": "0x992f63a0b9ac73f7",
+              "target": "0xc8960",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x74164",
+              "input_state": "0x992f63a0b9ac73f7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x754e0",
+              "next_state": "0xb4aa0",
+              "target": "0xd033c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x3564c",
+      "handler": "0x2d4490",
+      "literal_state": "0x3cbf2797e9938c95",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x2d4490",
+              "input_state": "0x3cbf2797e9938c95",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2d4e48",
+              "next_state": "0x78160",
+              "target": "0xd7b7c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x2d4490",
+              "input_state": "0x3cbf2797e9938c95",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2d4e48",
+              "next_state": "0x78160",
+              "target": "0xd7b7c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35670",
+      "handler": "0x2c7598",
+      "literal_state": "0x187280ad0bea01d7",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2c7598",
+              "input_state": "0x187280ad0bea01d7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c83b8",
+              "next_state": "0x36f5809ebbf800ed",
+              "target": "0xd1fe8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x2134e4",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x2c7598",
+              "after_transition_index": 0
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2c7598",
+              "input_state": "0x187280ad0bea01d7",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c83b8",
+              "next_state": "0x36f5809ebbf800ed",
+              "target": "0xd1fe8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x2134e4",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x2c7598",
+              "after_transition_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "thunk": "0x35694",
+      "handler": "0x22b20c",
+      "literal_state": "0x26d732f1bdeb1ff9",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x22b20c",
+              "input_state": "0x26d732f1bdeb1ff9",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x22bca4",
+              "next_state": "0x4c100",
+              "target": "0xcfd5c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x22b20c",
+              "input_state": "0x26d732f1bdeb1ff9",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x22bca4",
+              "next_state": "0x4c100",
+              "target": "0xcfd5c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x356b8",
+      "handler": "0x18117c",
+      "literal_state": "0xce59c65d63c73d99",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x18117c",
+              "input_state": "0xce59c65d63c73d99",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x182014",
+              "next_state": "0x6b120",
+              "target": "0xd7524",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x18117c",
+              "input_state": "0xce59c65d63c73d99",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x182014",
+              "next_state": "0x6b120",
+              "target": "0xd7524",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x356dc",
+      "handler": "0x2aeb3c",
+      "literal_state": "0xf1c707479c0d401d",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2aeb3c",
+              "input_state": "0xf1c707479c0d401d",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2afd84",
+              "next_state": "0x4e59c",
+              "target": "0xd3cc0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2aeb3c",
+              "input_state": "0xf1c707479c0d401d",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2afd84",
+              "next_state": "0x4e59c",
+              "target": "0xd3cc0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35700",
+      "handler": "0x19a554",
+      "literal_state": "0xf5dfd049e1fdb4b1",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc833c"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x19a554",
+              "input_state": "0xf5dfd049e1fdb4b1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x19b2c0",
+              "next_state": "0xffffffffffffff10",
+              "target": "0xc833c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc833c"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x19a554",
+              "input_state": "0xf5dfd049e1fdb4b1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x19b2c0",
+              "next_state": "0xffffffffffffff10",
+              "target": "0xc833c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35808",
+      "handler": "0x295090",
+      "literal_state": "0x5481cf614b8b57f3",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x295090",
+              "input_state": "0x5481cf614b8b57f3",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb4a70",
+              "target": "0xd8824",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x295090",
+              "input_state": "0x5481cf614b8b57f3",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb4a70",
+              "target": "0xd8824",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x3582c",
+      "handler": "0x1e23a4",
+      "literal_state": "0xb7ea9b17d174d061",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x1e23a4",
+              "input_state": "0xb7ea9b17d174d061",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1e33b4",
+              "next_state": "0xaf070",
+              "target": "0xc93e0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x1e23a4",
+              "input_state": "0xb7ea9b17d174d061",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1e33b4",
+              "next_state": "0xaf070",
+              "target": "0xc93e0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35850",
+      "handler": "0x13aab4",
+      "literal_state": "0xaea97fb07fee7a8f",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x13aab4",
+              "input_state": "0xaea97fb07fee7a8f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x13b39c",
+              "next_state": "0x53950",
+              "target": "0xcd764",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x13aab4",
+              "input_state": "0xaea97fb07fee7a8f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x13b39c",
+              "next_state": "0x53950",
+              "target": "0xcd764",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35874",
+      "handler": "0x1605a0",
+      "literal_state": "0xd0dc7861eb5ab97d",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x1605a0",
+              "input_state": "0xd0dc7861eb5ab97d",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x160f40",
+              "next_state": "0x4c100",
+              "target": "0xd0fac",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x1605a0",
+              "input_state": "0xd0dc7861eb5ab97d",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x160f40",
+              "next_state": "0x4c100",
+              "target": "0xd0fac",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35898",
+      "handler": "0x208944",
+      "literal_state": "0xf27da0637092631b",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x208944",
+              "input_state": "0xf27da0637092631b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x209124",
+              "next_state": "0x1eb6f8c1b57918c8",
+              "target": "0xcdbb0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x208944",
+              "input_state": "0xf27da0637092631b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x209124",
+              "next_state": "0x1eb6f8c1b57918c8",
+              "target": "0xcdbb0",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x358bc",
+      "handler": "0x2addb0",
+      "literal_state": "0x1d620345d689a1bb",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2addb0",
+              "input_state": "0x1d620345d689a1bb",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2ae82c",
+              "next_state": "0x25704d6ba4bbfcc7",
+              "target": "0xcf294",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x1e33b8",
+              "input_state": "0xd6fb682db2ff4d41",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1e4284",
+              "next_state": "0x6e4e0",
+              "target": "0xd652c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x1b4784",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xd6fb682db2ff4d41",
+              "after_handler": "0x2addb0",
+              "after_transition_index": 0
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2addb0",
+              "input_state": "0x1d620345d689a1bb",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2ae82c",
+              "next_state": "0x25704d6ba4bbfcc7",
+              "target": "0xcf294",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x1e33b8",
+              "input_state": "0xd6fb682db2ff4d41",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1e4284",
+              "next_state": "0x6e4e0",
+              "target": "0xd652c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x1b4784",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xd6fb682db2ff4d41",
+              "after_handler": "0x2addb0",
+              "after_transition_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "thunk": "0x358e0",
+      "handler": "0x14afdc",
+      "literal_state": "0x6470c0d6f157bfdd",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x14afdc",
+              "input_state": "0x6470c0d6f157bfdd",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x14b80c",
+              "next_state": "0x9c2c7bc69552f345",
+              "target": "0xcc308",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x14afdc",
+              "input_state": "0x6470c0d6f157bfdd",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x14b80c",
+              "next_state": "0x9c2c7bc69552f345",
+              "target": "0xcc308",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35904",
+      "handler": "0x2ccf58",
+      "literal_state": "0xfe5bd18ef32c71d3",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2ccf58",
+              "input_state": "0xfe5bd18ef32c71d3",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2cdde4",
+              "next_state": "0xcad18",
+              "target": "0xc9eb8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2ccf58",
+              "input_state": "0xfe5bd18ef32c71d3",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2cdde4",
+              "next_state": "0xcad18",
+              "target": "0xc9eb8",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35928",
+      "handler": "0x12a184",
+      "literal_state": "0x6729cb08371ae9df",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x12a184",
+              "input_state": "0x6729cb08371ae9df",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x12a9d4",
+              "next_state": "0xcad80",
+              "target": "0xd6b08",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x12a184",
+              "input_state": "0x6729cb08371ae9df",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x12a9d4",
+              "next_state": "0xcad80",
+              "target": "0xd6b08",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x3594c",
+      "handler": "0x1c65f0",
+      "literal_state": "0xe98ce98733d51df9",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1c65f0",
+              "input_state": "0xe98ce98733d51df9",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1c7260",
+              "next_state": "0xbd028636cec35fcd",
+              "target": "0xd73b8",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x2c6638",
+              "input_state": "0xbd028636cec35fcd",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c7594",
+              "next_state": "0x6b120",
+              "target": "0xd320c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1c65f0",
+              "input_state": "0xe98ce98733d51df9",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1c7260",
+              "next_state": "0xbd028636cec35fcd",
+              "target": "0xd73b8",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x2c6638",
+              "input_state": "0xbd028636cec35fcd",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c7594",
+              "next_state": "0x6b120",
+              "target": "0xd320c",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35970",
+      "handler": "0x27771c",
+      "literal_state": "0x92ae169001522577",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "transition_limit",
+            "address": "0x296e48"
+          },
+          "error": null,
+          "mapped_pages": 5,
+          "transitions": [
+            {
+              "handler": "0x27771c",
+              "input_state": "0x92ae169001522577",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x27c980",
+              "next_state": "0xd547b15e4a5356c1",
+              "target": "0xd505c",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x27771c",
+              "input_state": "0xd547b15e4a5356c1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x27c980",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "transition_limit",
+            "address": "0x296e48"
+          },
+          "error": null,
+          "mapped_pages": 5,
+          "transitions": [
+            {
+              "handler": "0x27771c",
+              "input_state": "0x92ae169001522577",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x27c980",
+              "next_state": "0xd547b15e4a5356c1",
+              "target": "0xd505c",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x27771c",
+              "input_state": "0xd547b15e4a5356c1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x27c980",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x295090",
+              "input_state": "0xb416da34ba7e4dad",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x296e48",
+              "next_state": "0xb416da34ba7e4dad",
+              "target": "0xd5d78",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35994",
+      "handler": "0x1db2a8",
+      "literal_state": "0xa3c8b9871841104f",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1db2a8",
+              "input_state": "0xa3c8b9871841104f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1dbb28",
+              "next_state": "0x2a72d8ee27afa36f",
+              "target": "0xc8978",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0xd9acc",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a70",
+              "after_handler": "0x1db2a8",
+              "after_transition_index": 0
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1db2a8",
+              "input_state": "0xa3c8b9871841104f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1dbb28",
+              "next_state": "0x2a72d8ee27afa36f",
+              "target": "0xc8978",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0xd9acc",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a70",
+              "after_handler": "0x1db2a8",
+              "after_transition_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "thunk": "0x359b8",
+      "handler": "0x2de04c",
+      "literal_state": "0x455b32e29054d357",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2de04c",
+              "input_state": "0x455b32e29054d357",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2dec18",
+              "next_state": "0x75d54",
+              "target": "0xd3e6c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x2de04c",
+              "input_state": "0x455b32e29054d357",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2dec18",
+              "next_state": "0x75d54",
+              "target": "0xd3e6c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35a6c",
+      "handler": "0x243a38",
+      "literal_state": "0x361a1edc3eabacd5",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x243a38",
+              "input_state": "0x361a1edc3eabacd5",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x244890",
+              "next_state": "0xb4b40",
+              "target": "0xcf308",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x243a38",
+              "input_state": "0x361a1edc3eabacd5",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x244890",
+              "next_state": "0xb4b40",
+              "target": "0xcf308",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35a90",
+      "handler": "0x2e0d58",
+      "literal_state": "0xe2e73e7f3fd4c983",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2e0d58",
+              "input_state": "0xe2e73e7f3fd4c983",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2e1e30",
+              "next_state": "0xa1b685f34fd70d31",
+              "target": "0xccf54",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16a5b0",
+              "input_state": "0xa1b685f34fd70d31",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16b898",
+              "next_state": "0x992f63a0b9ac73f7",
+              "target": "0xcedb0",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2e0d58",
+              "input_state": "0xe2e73e7f3fd4c983",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2e1e30",
+              "next_state": "0xa1b685f34fd70d31",
+              "target": "0xccf54",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16a5b0",
+              "input_state": "0xa1b685f34fd70d31",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16b898",
+              "next_state": "0x992f63a0b9ac73f7",
+              "target": "0xcedb0",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35ab4",
+      "handler": "0x226244",
+      "literal_state": "0xfe8e6f6dc6f97469",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x226244",
+              "input_state": "0xfe8e6f6dc6f97469",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2276a4",
+              "next_state": "0x965745282100761b",
+              "target": "0xcfd50",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x1c4a44",
+              "input_state": "0x965745282100761b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1c569c",
+              "next_state": "0x368587dbfd9c5445",
+              "target": "0xd4574",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x25bf60",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x1c4a44",
+              "after_transition_index": 1
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x226244",
+              "input_state": "0xfe8e6f6dc6f97469",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2276a4",
+              "next_state": "0x965745282100761b",
+              "target": "0xcfd50",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x1c4a44",
+              "input_state": "0x965745282100761b",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1c569c",
+              "next_state": "0x368587dbfd9c5445",
+              "target": "0xd4574",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x25bf60",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x1c4a44",
+              "after_transition_index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "thunk": "0x35ad8",
+      "handler": "0x2c7598",
+      "literal_state": "0x86d176df273d457f",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2c7598",
+              "input_state": "0x86d176df273d457f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c83b8",
+              "next_state": "0x90dd115627ea921f",
+              "target": "0xcd144",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16c0d8",
+              "input_state": "0x90dd115627ea921f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16ced0",
+              "next_state": "0xf9591beb8ab1e1bb",
+              "target": "0xd7998",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x2d3970",
+              "input_state": "0xf9591beb8ab1e1bb",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2d4468",
+              "next_state": "0xcf98067b56e26ac5",
+              "target": "0xd57f8",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x194d00",
+              "input_state": "0xb43c1dad67639e65",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x195fd0",
+              "next_state": "0x5925faf2c186b859",
+              "target": "0xc94d4",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0xe9dc8",
+              "input_state": "0x5925faf2c186b859",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0xeeba4",
+              "next_state": "0x8fddba1fb4623a05",
+              "target": "0xcf614",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x1b8400",
+              "input_state": "0x8fddba1fb4623a05",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1b9348",
+              "next_state": "0xa79e485ac740265f",
+              "target": "0xcd244",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x289358",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0x5b78ad7e770a9a3d",
+              "after_handler": "0x2d3970",
+              "after_transition_index": 2
+            },
+            {
+              "pc": "0x2ef194",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb43c1dad67639e65",
+              "after_handler": "0x2d3970",
+              "after_transition_index": 2
+            },
+            {
+              "pc": "0x16f250",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xdf279cdc9910e687",
+              "after_handler": "0x1b8400",
+              "after_transition_index": 5
+            },
+            {
+              "pc": "0x2134e4",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x1b8400",
+              "after_transition_index": 5
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 2,
+          "transitions": [
+            {
+              "handler": "0x2c7598",
+              "input_state": "0x86d176df273d457f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2c83b8",
+              "next_state": "0x90dd115627ea921f",
+              "target": "0xcd144",
+              "known_literal_input": true
+            },
+            {
+              "handler": "0x16c0d8",
+              "input_state": "0x90dd115627ea921f",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x16ced0",
+              "next_state": "0xf9591beb8ab1e1bb",
+              "target": "0xd7998",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x2d3970",
+              "input_state": "0xf9591beb8ab1e1bb",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x2d4468",
+              "next_state": "0xcf98067b56e26ac5",
+              "target": "0xd57f8",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x194d00",
+              "input_state": "0xb43c1dad67639e65",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x195fd0",
+              "next_state": "0x5925faf2c186b859",
+              "target": "0xc94d4",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0xe9dc8",
+              "input_state": "0x5925faf2c186b859",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0xeeba4",
+              "next_state": "0x8fddba1fb4623a05",
+              "target": "0xcf614",
+              "known_literal_input": false
+            },
+            {
+              "handler": "0x1b8400",
+              "input_state": "0x8fddba1fb4623a05",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x1b9348",
+              "next_state": "0xa79e485ac740265f",
+              "target": "0xcd244",
+              "known_literal_input": false
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0x289358",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0x5b78ad7e770a9a3d",
+              "after_handler": "0x2d3970",
+              "after_transition_index": 2
+            },
+            {
+              "pc": "0x2ef194",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb43c1dad67639e65",
+              "after_handler": "0x2d3970",
+              "after_transition_index": 2
+            },
+            {
+              "pc": "0x16f250",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xdf279cdc9910e687",
+              "after_handler": "0x1b8400",
+              "after_transition_index": 5
+            },
+            {
+              "pc": "0x2134e4",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0xb4a50",
+              "after_handler": "0x1b8400",
+              "after_transition_index": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "thunk": "0x35afc",
+      "handler": "0x1804b4",
+      "literal_state": "0x7e40f9176c9a60ab",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1804b4",
+              "input_state": "0x7e40f9176c9a60ab",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x181178",
+              "next_state": "0xed69bf0dede0d518",
+              "target": "0xcab4c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc800c"
+          },
+          "error": null,
+          "mapped_pages": 1,
+          "transitions": [
+            {
+              "handler": "0x1804b4",
+              "input_state": "0x7e40f9176c9a60ab",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x181178",
+              "next_state": "0xed69bf0dede0d518",
+              "target": "0xcab4c",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35b5c",
+      "handler": "0x239244",
+      "literal_state": "0x8a683aa2236b1ab1",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x239244",
+              "input_state": "0x8a683aa2236b1ab1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x23986c",
+              "next_state": "0x4c810",
+              "target": "0xcfcf4",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "gateway_boundary",
+            "address": "0xc83b8"
+          },
+          "error": null,
+          "mapped_pages": 0,
+          "transitions": [
+            {
+              "handler": "0x239244",
+              "input_state": "0x8a683aa2236b1ab1",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x23986c",
+              "next_state": "0x4c810",
+              "target": "0xcfcf4",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": []
+        }
+      ]
+    },
+    {
+      "thunk": "0x35b80",
+      "handler": "0x286de4",
+      "literal_state": "0xdefc34e92f58c009",
+      "runs": [
+        {
+          "seed": 0,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x286de4",
+              "input_state": "0xdefc34e92f58c009",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x287db4",
+              "next_state": "0x0",
+              "target": "0xcaa70",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0xcaa94",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0x0",
+              "after_handler": "0x286de4",
+              "after_transition_index": 0
+            }
+          ]
+        },
+        {
+          "seed": 2,
+          "first_exit_matches_isolated_sample": true,
+          "stop": {
+            "reason": "zero_pc_exit",
+            "address": "0x0"
+          },
+          "error": null,
+          "mapped_pages": 3,
+          "transitions": [
+            {
+              "handler": "0x286de4",
+              "input_state": "0xdefc34e92f58c009",
+              "input_context_pointer": "0x7000000",
+              "context_pointer": "0x7000000",
+              "terminal": "0x287db4",
+              "next_state": "0x0",
+              "target": "0xcaa70",
+              "known_literal_input": true
+            }
+          ],
+          "bridge_state_writes": [
+            {
+              "pc": "0xcaa94",
+              "address": "0x7000310",
+              "size": 8,
+              "value": "0x0",
+              "after_handler": "0x286de4",
+              "after_transition_index": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "Transcription of previously proven conservative sets from cited reports; validate every row against synthetic samples and coverage ledger before graph use",
+  "entries": [
+    {"handler":"0x1ccc70","state":"0x5d88cfc62dbe3f79","depth":"paired","report":"outputs/libeac-short-handlers-1ccc70-4f1fc.md","transitions":[{"next_state":"0x4af58","target":"0xd77bc"}]},
+    {"handler":"0x4f1fc","state":"0xf548ea0ae909186b","depth":"paired","report":"outputs/libeac-short-handlers-1ccc70-4f1fc.md","transitions":[{"next_state":"0x52868","target":"0xd0328"}]},
+    {"handler":"0x1804b4","state":"0x7e40f9176c9a60ab","depth":"target_only","report":"outputs/libeac-first-block-derivation.md","transitions":[{"next_state":null,"target":"0xca210"},{"next_state":null,"target":"0xcab4c"}]},
+    {"handler":"0x1804b4","state":"0x68df3e0a9ebaba53","depth":"target_only","report":"outputs/libeac-first-block-derivation.md","transitions":[{"next_state":null,"target":"0xc833c"}]},
+    {"handler":"0x1804b4","state":"0x434c94ab251826b1","depth":"target_only","report":"outputs/libeac-first-block-derivation.md","transitions":[{"next_state":null,"target":"0xca210"},{"next_state":null,"target":"0xd4360"}]},
+    {"handler":"0x169e34","state":"0x4ef7b0de35763aa5","depth":"target_only","report":"outputs/libeac-second-block-derivation.md","transitions":[{"next_state":null,"target":"0xcae74"}]},
+    {"handler":"0x169e34","state":"0xe7e027f354a7c017","depth":"target_only","report":"outputs/libeac-second-block-derivation.md","transitions":[{"next_state":null,"target":"0xd5074"}]},
+    {"handler":"0x169e34","state":"0xf54a78fb34929c45","depth":"target_only","report":"outputs/libeac-second-block-derivation.md","transitions":[{"next_state":null,"target":"0xc9390"},{"next_state":null,"target":"0xccf30"}]},
+    {"handler":"0x169e34","state":"0x7e055a19dc1df1f5","depth":"target_only","report":"outputs/libeac-second-block-derivation.md","transitions":[{"next_state":null,"target":"0xca210"},{"next_state":null,"target":"0xcf1dc"}]},
+    {"handler":"0x1d9bc4","state":"0xf4f9c0ceee5a9aeb","depth":"paired","report":"outputs/libeac-divergent-handler-1d9bc4.md","transitions":[{"next_state":"0x4d91c","target":"0xd3804"}]},
+    {"handler":"0x1d9bc4","state":"0x89236c6991fbf40b","depth":"paired","report":"outputs/libeac-divergent-handler-1d9bc4.md","transitions":[{"next_state":"0x4e760","target":"0xd2808"},{"next_state":"0x4e760","target":"0xd6e20"},{"next_state":"0x6b120","target":"0xcf39c"}]},
+    {"handler":"0x1d9bc4","state":"0x3f33f16307a3914d","depth":"paired","report":"outputs/libeac-divergent-handler-1d9bc4.md","transitions":[{"next_state":"0x4c7f8","target":"0xcc6cc"},{"next_state":"0x4c7f8","target":"0xceccc"}]},
+    {"handler":"0x280388","state":"0x12605ea5828093a9","depth":"paired","report":"outputs/libeac-divergent-handler-280388.md","transitions":[{"next_state":"0x95470","target":"0xcf8ec"},{"next_state":"0x32763aa2cded5b8d","target":"0xd4ebc"}]},
+    {"handler":"0x280388","state":"0xc88884122910b0ed","depth":"paired","report":"outputs/libeac-divergent-handler-280388.md","transitions":[{"next_state":"0xc9d83a77699935ac","target":"0xcf8ec"},{"next_state":"0x32763aa2cded5b8d","target":"0xd4ebc"},{"next_state":"0xf8e0267493d46471","target":"0xce090"},{"next_state":"0x4dec8","target":"0xd4628"}]},
+    {"handler":"0x280388","state":"0x49454110ef046f0d","depth":"paired","report":"outputs/libeac-divergent-handler-280388.md","transitions":[{"next_state":"0x4924f574a38577cc","target":"0xcf8ec"},{"next_state":"0x32763aa2cded5b8d","target":"0xd4ebc"},{"next_state":"0xf8e0267493d46471","target":"0xce090"}]}
+  ]
+}

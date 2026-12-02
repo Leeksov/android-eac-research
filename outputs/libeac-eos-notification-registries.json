@@ -1,0 +1,61 @@
+{
+  "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+  "scope": "IDA pseudocode of ten public AddNotify/RemoveNotify implementations, identifying local callback containers; no claim that callbacks never reach libeac",
+  "groups": [
+    {
+      "notification": "MessageToServer",
+      "local_container": "service+0x1C0",
+      "add_api": "EOS_AntiCheatClient_AddNotifyMessageToServer",
+      "add_implementation": "0x996938",
+      "add_container_helper": "sub_9D6460",
+      "remove_api": "EOS_AntiCheatClient_RemoveNotifyMessageToServer",
+      "remove_implementation": "0x996d74",
+      "remove_container_helper": "sub_996F1C",
+      "scope": "local EOS SDK callback registration/removal code; later delivery path to libeac remains unresolved"
+    },
+    {
+      "notification": "MessageToPeer",
+      "local_container": "*(service+0x300)+0x18",
+      "add_api": "EOS_AntiCheatClient_AddNotifyMessageToPeer",
+      "add_implementation": "0x99707c",
+      "add_container_helper": "sub_9DB664",
+      "remove_api": "EOS_AntiCheatClient_RemoveNotifyMessageToPeer",
+      "remove_implementation": "0x9974bc",
+      "remove_container_helper": "sub_9A9044",
+      "scope": "local EOS SDK callback registration/removal code; later delivery path to libeac remains unresolved"
+    },
+    {
+      "notification": "PeerActionRequired",
+      "local_container": "*(service+0x300)+0x28",
+      "add_api": "EOS_AntiCheatClient_AddNotifyPeerActionRequired",
+      "add_implementation": "0x99768c",
+      "add_container_helper": "sub_9DB9C8",
+      "remove_api": "EOS_AntiCheatClient_RemoveNotifyPeerActionRequired",
+      "remove_implementation": "0x997acc",
+      "remove_container_helper": "sub_9A917C",
+      "scope": "local EOS SDK callback registration/removal code; later delivery path to libeac remains unresolved"
+    },
+    {
+      "notification": "PeerAuthStatusChanged",
+      "local_container": "*(service+0x300)+0x38",
+      "add_api": "EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged",
+      "add_implementation": "0x997c9c",
+      "add_container_helper": "sub_9DBD30",
+      "remove_api": "EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged",
+      "remove_implementation": "0x9980dc",
+      "remove_container_helper": "sub_9A92B4",
+      "scope": "local EOS SDK callback registration/removal code; later delivery path to libeac remains unresolved"
+    },
+    {
+      "notification": "ClientIntegrityViolated",
+      "local_container": "service+0x1E0",
+      "add_api": "EOS_AntiCheatClient_AddNotifyClientIntegrityViolated",
+      "add_implementation": "0x9982ac",
+      "add_container_helper": "sub_9D67C0",
+      "remove_api": "EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated",
+      "remove_implementation": "0x9986e8",
+      "remove_container_helper": "sub_998890",
+      "scope": "local EOS SDK callback registration/removal code; later delivery path to libeac remains unresolved"
+    }
+  ]
+}

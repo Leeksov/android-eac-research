@@ -1,0 +1,258 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "source": "IDA MCP lookup_funcs on instance 4w2c",
+  "sites": [
+    {
+      "pc": "0xcaa94",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0xd9acc",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0xdb5f0",
+      "owner_function": "0xdabd0",
+      "owner_name": "sub_DABD0",
+      "owner_size": "0xa2c",
+      "error": null
+    },
+    {
+      "pc": "0xde84c",
+      "owner_function": "0xddde8",
+      "owner_name": "sub_DDDE8",
+      "owner_size": "0xa70",
+      "error": null
+    },
+    {
+      "pc": "0xdfe6c",
+      "owner_function": "0xde858",
+      "owner_name": "sub_DE858",
+      "owner_size": "0x1620",
+      "error": null
+    },
+    {
+      "pc": "0xe4eb4",
+      "owner_function": "0xdfe78",
+      "owner_name": "sub_DFE78",
+      "owner_size": "0x504c",
+      "error": null
+    },
+    {
+      "pc": "0xe6734",
+      "owner_function": "0xe4ec4",
+      "owner_name": "sub_E4EC4",
+      "owner_size": "0x187c",
+      "error": null
+    },
+    {
+      "pc": "0x1169d8",
+      "owner_function": "0x11470c",
+      "owner_name": "sub_11470C",
+      "owner_size": "0x22dc",
+      "error": null
+    },
+    {
+      "pc": "0x13249c",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x138e98",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x1489c8",
+      "owner_function": "0x1478b4",
+      "owner_name": "sub_1478B4",
+      "owner_size": "0x1120",
+      "error": null
+    },
+    {
+      "pc": "0x154624",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x160578",
+      "owner_function": "0x15e750",
+      "owner_name": "sub_15E750",
+      "owner_size": "0x1e50",
+      "error": null
+    },
+    {
+      "pc": "0x1629e4",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x16f250",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x172878",
+      "owner_function": "0x170424",
+      "owner_name": "sub_170424",
+      "owner_size": "0x2464",
+      "error": null
+    },
+    {
+      "pc": "0x18f8e0",
+      "owner_function": "0x18e8ac",
+      "owner_name": "sub_18E8AC",
+      "owner_size": "0x1040",
+      "error": null
+    },
+    {
+      "pc": "0x19fc44",
+      "owner_function": "0x19d4f4",
+      "owner_name": "sub_19D4F4",
+      "owner_size": "0x2760",
+      "error": null
+    },
+    {
+      "pc": "0x1ababc",
+      "owner_function": "0x1a9ac8",
+      "owner_name": "sub_1A9AC8",
+      "owner_size": "0x200c",
+      "error": null
+    },
+    {
+      "pc": "0x1b33d0",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x1b4784",
+      "owner_function": "0x1b3a08",
+      "owner_name": "sub_1B3A08",
+      "owner_size": "0xdbc",
+      "error": null
+    },
+    {
+      "pc": "0x1ba560",
+      "owner_function": "0x1b934c",
+      "owner_name": "sub_1B934C",
+      "owner_size": "0x1220",
+      "error": null
+    },
+    {
+      "pc": "0x2012cc",
+      "owner_function": "0x2003f0",
+      "owner_name": "sub_2003F0",
+      "owner_size": "0xee8",
+      "error": null
+    },
+    {
+      "pc": "0x21067c",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x2134e4",
+      "owner_function": null,
+      "owner_name": null,
+      "owner_size": null,
+      "error": "Not a function"
+    },
+    {
+      "pc": "0x21889c",
+      "owner_function": "0x216800",
+      "owner_name": "sub_216800",
+      "owner_size": "0x20a8",
+      "error": null
+    },
+    {
+      "pc": "0x2193ec",
+      "owner_function": "0x218914",
+      "owner_name": "sub_218914",
+      "owner_size": "0xae4",
+      "error": null
+    },
+    {
+      "pc": "0x224b98",
+      "owner_function": "0x2225f8",
+      "owner_name": "sub_2225F8",
+      "owner_size": "0x25bc",
+      "error": null
+    },
+    {
+      "pc": "0x22f28c",
+      "owner_function": "0x22de74",
+      "owner_name": "sub_22DE74",
+      "owner_size": "0x1424",
+      "error": null
+    },
+    {
+      "pc": "0x2423d4",
+      "owner_function": "0x2412a4",
+      "owner_name": "sub_2412A4",
+      "owner_size": "0x113c",
+      "error": null
+    },
+    {
+      "pc": "0x2575d8",
+      "owner_function": "0x2561f4",
+      "owner_name": "sub_2561F4",
+      "owner_size": "0x13f0",
+      "error": null
+    },
+    {
+      "pc": "0x25bf60",
+      "owner_function": "0x25ad08",
+      "owner_name": "sub_25AD08",
+      "owner_size": "0x1264",
+      "error": null
+    },
+    {
+      "pc": "0x271110",
+      "owner_function": "0x2701b4",
+      "owner_name": "sub_2701B4",
+      "owner_size": "0xf98",
+      "error": null
+    },
+    {
+      "pc": "0x289358",
+      "owner_function": "0x2888ec",
+      "owner_name": "sub_2888EC",
+      "owner_size": "0xa78",
+      "error": null
+    },
+    {
+      "pc": "0x2bd630",
+      "owner_function": "0x2b7db4",
+      "owner_name": "sub_2B7DB4",
+      "owner_size": "0x588c",
+      "error": null
+    },
+    {
+      "pc": "0x2ef194",
+      "owner_function": "0x2edd30",
+      "owner_name": "sub_2EDD30",
+      "owner_size": "0x14a0",
+      "error": null
+    }
+  ]
+}

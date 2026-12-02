@@ -1,0 +1,14 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2afdac",
+  "source": "work/ida_decompile_divergent/0x2afdac_0x2afdac.c",
+  "output": "work/proof_2afdac.json",
+  "target_inlines": ["v215", "v216", "v217", "v219", "v220"],
+  "next_state_assignment": "v7[98]",
+  "next_state_inlines": ["v206", "v218"],
+  "common_bindings": {"v203": "$delta", "v3": "$state", "v184": "bool", "v180": "bool"},
+  "cases": [
+    {"state": "0xfdd9d864f31b2e03", "bindings": {"v181": 1, "v185": 1, "v187": "bool", "v183": "bool"}},
+    {"state": "0x1b895269bdd827cf", "bindings": {"v181": 0, "v185": 0, "v187": 0, "v183": 0}}
+  ]
+}

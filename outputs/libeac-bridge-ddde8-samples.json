@@ -1,0 +1,90 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "six standalone synthetic contexts per bridge input state; separate from continuous-context path samples",
+  "entries": [
+    {
+      "handler": "0xddde8",
+      "state": "0xabc3d364782a73d7",
+      "runs": [
+        {
+          "seed": 0,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 1,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 2,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 3,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 4,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 5,
+          "target": "0xcd7ec",
+          "next_state": "0x2e6487ca86235db9",
+          "mapped_pages": 1
+        }
+      ]
+    },
+    {
+      "handler": "0xddde8",
+      "state": "0xdde3d44b110faf07",
+      "runs": [
+        {
+          "seed": 0,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 1,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 2,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 3,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 4,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 5,
+          "target": "0xcd7ec",
+          "next_state": "0x7f8fb95a17990bcf",
+          "mapped_pages": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline JNI_OnLoad path under synthetic Java, libc, clock, entropy, allocator and pthread responses; not Android runtime reachability",
+  "entry": "0xd65bc",
+  "external_models": {
+    "GetEnv": "success, JNIEnv*=0x7202000",
+    "jni_responses": {
+      "6": "0x7204000",
+      "113": "0x7204100",
+      "33": "0x7204200",
+      "115": "0x7204300",
+      "23": "0x0",
+      "228": "0x0",
+      "35": "0x7204400",
+      "21": "0x7204500"
+    },
+    "syscall_clock_gettime": "0, fixed timespec",
+    "syscall_gettid": "1234",
+    "urandom": "deterministic bytes from seeded Python RNG",
+    "pthread": "uncontended success"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "stop_pc": "0x1e0c08",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e0c08"
+      },
+      "mapped_pages": 0,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f70",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/app/ActivityThread"
+          },
+          "return_address": "0xd470c",
+          "method": "FindClass"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "currentActivityThread",
+            "x3": "()Landroid/app/ActivityThread;"
+          },
+          "return_address": "0xcaad4",
+          "method": "GetStaticMethodID"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "getApplication",
+            "x3": "()Landroid/app/Application;"
+          },
+          "return_address": "0xd6568",
+          "method": "GetMethodID"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c",
+          "method": "CallStaticObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcf1f0",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcd270",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35f18",
+          "method": "CallObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd7e44",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd064c",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 21,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd88fc",
+          "method": "NewGlobalRef"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcab60",
+          "method": "DeleteLocalRef"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 16,
+        "malloc": 2,
+        "pthread_mutexattr_init": 45,
+        "pthread_mutexattr_settype": 45,
+        "pthread_mutex_init": 45,
+        "__memset_chk": 32,
+        "pthread_mutex_lock": 27,
+        "syscall": 2,
+        "pthread_mutex_unlock": 27,
+        "pthread_cond_init": 6,
+        "pthread_cond_broadcast": 2,
+        "fopen": 2,
+        "fread": 2,
+        "fclose": 2,
+        "memcpy": 26,
+        "gettimeofday": 3,
+        "__memcpy_chk": 2,
+        "strlen": 4,
+        "calloc": 8,
+        "sem_init": 2,
+        "__cxa_atexit": 1,
+        "clock_gettime": 2
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        }
+      ],
+      "transitions_recorded": 125,
+      "loop_first_transition_index": 109,
+      "loop_repeats_recorded": 16,
+      "transitions_before_and_at_loop": [
+        {
+          "handler": "0x266344",
+          "input_state": "0xdaadbaf30776fc87",
+          "input_context_pointer": "0x7102c00",
+          "context_pointer": "0x7102c00",
+          "terminal": "0x270168",
+          "next_state": "0xffffffffffffff50",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x3d760",
+          "input_state": "0x6139daf5f987d977",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x3e3b4",
+          "next_state": "0xd25a4",
+          "target": "0xc9a64"
+        },
+        {
+          "handler": "0x27db90",
+          "input_state": "0x6f54b19b71fb1acd",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x27f930",
+          "next_state": "0x1a3348f1092263f1",
+          "target": "0xd4d50"
+        },
+        {
+          "handler": "0x266344",
+          "input_state": "0x1a3348f1092263f1",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x270168",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "stop_pc": "0x1e0c08",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e0c08"
+      },
+      "mapped_pages": 0,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f70",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/app/ActivityThread"
+          },
+          "return_address": "0xd470c",
+          "method": "FindClass"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "currentActivityThread",
+            "x3": "()Landroid/app/ActivityThread;"
+          },
+          "return_address": "0xcaad4",
+          "method": "GetStaticMethodID"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "getApplication",
+            "x3": "()Landroid/app/Application;"
+          },
+          "return_address": "0xd6568",
+          "method": "GetMethodID"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c",
+          "method": "CallStaticObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcf1f0",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcd270",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35f18",
+          "method": "CallObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd7e44",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd064c",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 21,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd88fc",
+          "method": "NewGlobalRef"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcab60",
+          "method": "DeleteLocalRef"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 16,
+        "malloc": 2,
+        "pthread_mutexattr_init": 45,
+        "pthread_mutexattr_settype": 45,
+        "pthread_mutex_init": 45,
+        "__memset_chk": 32,
+        "pthread_mutex_lock": 27,
+        "syscall": 2,
+        "pthread_mutex_unlock": 27,
+        "pthread_cond_init": 6,
+        "pthread_cond_broadcast": 2,
+        "fopen": 2,
+        "fread": 2,
+        "fclose": 2,
+        "memcpy": 26,
+        "gettimeofday": 3,
+        "__memcpy_chk": 2,
+        "strlen": 4,
+        "calloc": 8,
+        "sem_init": 2,
+        "__cxa_atexit": 1,
+        "clock_gettime": 2
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        }
+      ],
+      "transitions_recorded": 125,
+      "loop_first_transition_index": 109,
+      "loop_repeats_recorded": 16,
+      "transitions_before_and_at_loop": [
+        {
+          "handler": "0x266344",
+          "input_state": "0xdaadbaf30776fc87",
+          "input_context_pointer": "0x7102c00",
+          "context_pointer": "0x7102c00",
+          "terminal": "0x270168",
+          "next_state": "0xffffffffffffff50",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x3d760",
+          "input_state": "0x6139daf5f987d977",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x3e3b4",
+          "next_state": "0xd25a4",
+          "target": "0xc9a64"
+        },
+        {
+          "handler": "0x27db90",
+          "input_state": "0x6f54b19b71fb1acd",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x27f930",
+          "next_state": "0x1a3348f1092263f1",
+          "target": "0xd4d50"
+        },
+        {
+          "handler": "0x266344",
+          "input_state": "0x1a3348f1092263f1",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x270168",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "stop_pc": "0x1e0c08",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e0c08"
+      },
+      "mapped_pages": 0,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f70",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/app/ActivityThread"
+          },
+          "return_address": "0xd470c",
+          "method": "FindClass"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "currentActivityThread",
+            "x3": "()Landroid/app/ActivityThread;"
+          },
+          "return_address": "0xcaad4",
+          "method": "GetStaticMethodID"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7102f90",
+            "0x7102f70"
+          ],
+          "strings": {
+            "x2": "getApplication",
+            "x3": "()Landroid/app/Application;"
+          },
+          "return_address": "0xd6568",
+          "method": "GetMethodID"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c",
+          "method": "CallStaticObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcf1f0",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204000",
+            "0x7204100",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcd270",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0x35f18",
+          "method": "CallObjectMethodV"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd7e44",
+          "method": "DeleteLocalRef"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd064c",
+          "method": "ExceptionCheck"
+        },
+        {
+          "index": 21,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xd88fc",
+          "method": "NewGlobalRef"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7204200",
+            "0x7102ed0"
+          ],
+          "strings": {},
+          "return_address": "0xcab60",
+          "method": "DeleteLocalRef"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 16,
+        "malloc": 2,
+        "pthread_mutexattr_init": 45,
+        "pthread_mutexattr_settype": 45,
+        "pthread_mutex_init": 45,
+        "__memset_chk": 32,
+        "pthread_mutex_lock": 27,
+        "syscall": 2,
+        "pthread_mutex_unlock": 27,
+        "pthread_cond_init": 6,
+        "pthread_cond_broadcast": 2,
+        "fopen": 2,
+        "fread": 2,
+        "fclose": 2,
+        "memcpy": 26,
+        "gettimeofday": 3,
+        "__memcpy_chk": 2,
+        "strlen": 4,
+        "calloc": 8,
+        "sem_init": 2,
+        "__cxa_atexit": 1,
+        "clock_gettime": 2
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1": "0x7102cf8",
+          "arg2": "0x200"
+        }
+      ],
+      "transitions_recorded": 125,
+      "loop_first_transition_index": 109,
+      "loop_repeats_recorded": 16,
+      "transitions_before_and_at_loop": [
+        {
+          "handler": "0x266344",
+          "input_state": "0xdaadbaf30776fc87",
+          "input_context_pointer": "0x7102c00",
+          "context_pointer": "0x7102c00",
+          "terminal": "0x270168",
+          "next_state": "0xffffffffffffff50",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x3d760",
+          "input_state": "0x6139daf5f987d977",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x3e3b4",
+          "next_state": "0xd25a4",
+          "target": "0xc9a64"
+        },
+        {
+          "handler": "0x27db90",
+          "input_state": "0x6f54b19b71fb1acd",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x27f930",
+          "next_state": "0x1a3348f1092263f1",
+          "target": "0xd4d50"
+        },
+        {
+          "handler": "0x266344",
+          "input_state": "0x1a3348f1092263f1",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x270168",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        },
+        {
+          "handler": "0x1dea88",
+          "input_state": "0x803648207fd9eced",
+          "input_context_pointer": "0x7102b50",
+          "context_pointer": "0x7102b50",
+          "terminal": "0x1e0c08",
+          "next_state": "0x803648207fd9eced",
+          "target": "0xd0b68"
+        }
+      ]
+    }
+  ]
+}

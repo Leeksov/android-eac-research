@@ -1,0 +1,282 @@
+{
+  "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+  "libeac_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "IDA-backed EOS service bridge map: ten direct raw calls and one raw-slot presence check among mapped public APIs; inner-object branch and other public methods remain unresolved",
+  "service_vtable": "0x23468f8",
+  "raw_table_storage_offset_in_service": "0x1f0",
+  "inner_object_pointer_offset_in_service": "0x2e0",
+  "bridges": [
+    {
+      "service_vtable_offset": "0x1b8",
+      "bridge_address": "0x9a3eac",
+      "service_fallback_field_offset": "0x1f8",
+      "raw_libeac_table_offset": "0x8",
+      "raw_libeac_function_address": "0x4b3b8",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a3eac_0x9a3eac.c"
+    },
+    {
+      "service_vtable_offset": "0x1c0",
+      "bridge_address": "0x9a3f78",
+      "service_fallback_field_offset": "0x200",
+      "raw_libeac_table_offset": "0x10",
+      "raw_libeac_function_address": "0x4b57c",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a3f78_0x9a3f78.c"
+    },
+    {
+      "service_vtable_offset": "0x1c8",
+      "bridge_address": "0x9a3fa0",
+      "service_fallback_field_offset": "0x208",
+      "raw_libeac_table_offset": "0x18",
+      "raw_libeac_function_address": "0x4b684",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a3fa0_0x9a3fa0.c"
+    },
+    {
+      "service_vtable_offset": "0x1d0",
+      "bridge_address": "0x9a3fc4",
+      "service_fallback_field_offset": "0x210",
+      "raw_libeac_table_offset": "0x20",
+      "raw_libeac_function_address": "0x4b6dc",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a3fc4_0x9a3fc4.c"
+    },
+    {
+      "service_vtable_offset": "0x1d8",
+      "bridge_address": "0x9a3ff0",
+      "service_fallback_field_offset": "0x218",
+      "raw_libeac_table_offset": "0x28",
+      "raw_libeac_function_address": "0x4b760",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a3ff0_0x9a3ff0.c"
+    },
+    {
+      "service_vtable_offset": "0x1e0",
+      "bridge_address": "0x9a4014",
+      "service_fallback_field_offset": "0x220",
+      "raw_libeac_table_offset": "0x30",
+      "raw_libeac_function_address": "0x4b768",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4014_0x9a4014.c"
+    },
+    {
+      "service_vtable_offset": "0x1e8",
+      "bridge_address": "0x9a4038",
+      "service_fallback_field_offset": "0x228",
+      "raw_libeac_table_offset": "0x38",
+      "raw_libeac_function_address": "0x4b7d4",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4038_0x9a4038.c"
+    },
+    {
+      "service_vtable_offset": "0x1f0",
+      "bridge_address": "0x9a4060",
+      "service_fallback_field_offset": "0x230",
+      "raw_libeac_table_offset": "0x40",
+      "raw_libeac_function_address": "0x4b810",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4060_0x9a4060.c"
+    },
+    {
+      "service_vtable_offset": "0x1f8",
+      "bridge_address": "0x9a408c",
+      "service_fallback_field_offset": "0x238",
+      "raw_libeac_table_offset": "0x48",
+      "raw_libeac_function_address": "0x4b980",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a408c_0x9a408c.c"
+    },
+    {
+      "service_vtable_offset": "0x200",
+      "bridge_address": "0x9a40b8",
+      "service_fallback_field_offset": "0x240",
+      "raw_libeac_table_offset": "0x50",
+      "raw_libeac_function_address": "0x4baf0",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a40b8_0x9a40b8.c"
+    },
+    {
+      "service_vtable_offset": "0x208",
+      "bridge_address": "0x9a40dc",
+      "service_fallback_field_offset": "0x248",
+      "raw_libeac_table_offset": "0x58",
+      "raw_libeac_function_address": "0x4baf8",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a40dc_0x9a40dc.c"
+    },
+    {
+      "service_vtable_offset": "0x210",
+      "bridge_address": "0x9a4100",
+      "service_fallback_field_offset": "0x250",
+      "raw_libeac_table_offset": "0x60",
+      "raw_libeac_function_address": "0x4bb00",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4100_0x9a4100.c"
+    },
+    {
+      "service_vtable_offset": "0x218",
+      "bridge_address": "0x9a4124",
+      "service_fallback_field_offset": "0x2c0",
+      "raw_libeac_table_offset": "0xd0",
+      "raw_libeac_function_address": "0x4bb40",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4124_0x9a4124.c"
+    },
+    {
+      "service_vtable_offset": "0x220",
+      "bridge_address": "0x9a415c",
+      "service_fallback_field_offset": "0x2c8",
+      "raw_libeac_table_offset": "0xd8",
+      "raw_libeac_function_address": "0x4bb48",
+      "kind": "presence_check_then_queue",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a415c_0x9a415c.c"
+    },
+    {
+      "service_vtable_offset": "0x228",
+      "bridge_address": "0x9a45e8",
+      "service_fallback_field_offset": "0x2d0",
+      "raw_libeac_table_offset": "0xe0",
+      "raw_libeac_function_address": "0x4bb50",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a45e8_0x9a45e8.c"
+    },
+    {
+      "service_vtable_offset": "0x230",
+      "bridge_address": "0x9a4620",
+      "service_fallback_field_offset": "0x2d8",
+      "raw_libeac_table_offset": "0xe8",
+      "raw_libeac_function_address": "0x4bb70",
+      "kind": "direct_fallback_call",
+      "branch_condition": "when service+0x2e0 inner object pointer is null",
+      "ida_pseudocode_file": "work/ida_decompile_eos_adapter/0x9a4620_0x9a4620.c"
+    }
+  ],
+  "public_methods_with_confirmed_bridge_call": [
+    {
+      "public_api": "EOS_AntiCheatClient_BeginSession",
+      "eos_concrete_implementation": "0x9989f0",
+      "service_bridge_vtable_offset": "0x1c0",
+      "bridge_address": "0x9a3f78",
+      "raw_libeac_table_offset_on_fallback": "0x10",
+      "raw_libeac_function_on_fallback": "0x4b57c",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_EndSession",
+      "eos_concrete_implementation": "0x99c790",
+      "service_bridge_vtable_offset": "0x1c8",
+      "bridge_address": "0x9a3fa0",
+      "raw_libeac_table_offset_on_fallback": "0x18",
+      "raw_libeac_function_on_fallback": "0x4b684",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddExternalIntegrityCatalog",
+      "eos_concrete_implementation": "0x99ed50",
+      "service_bridge_vtable_offset": "0x1d8",
+      "bridge_address": "0x9a3ff0",
+      "raw_libeac_table_offset_on_fallback": "0x28",
+      "raw_libeac_function_on_fallback": "0x4b760",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ReceiveMessageFromServer",
+      "eos_concrete_implementation": "0x99eff8",
+      "service_bridge_vtable_offset": "0x1e0",
+      "bridge_address": "0x9a4014",
+      "raw_libeac_table_offset_on_fallback": "0x30",
+      "raw_libeac_function_on_fallback": "0x4b768",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetProtectMessageOutputLength",
+      "eos_concrete_implementation": "0x99f2e0",
+      "service_bridge_vtable_offset": "0x1e8",
+      "bridge_address": "0x9a4038",
+      "raw_libeac_table_offset_on_fallback": "0x38",
+      "raw_libeac_function_on_fallback": "0x4b7d4",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ProtectMessage",
+      "eos_concrete_implementation": "0x99f340",
+      "service_bridge_vtable_offset": "0x1f0",
+      "bridge_address": "0x9a4060",
+      "raw_libeac_table_offset_on_fallback": "0x40",
+      "raw_libeac_function_on_fallback": "0x4b810",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_UnprotectMessage",
+      "eos_concrete_implementation": "0x99f400",
+      "service_bridge_vtable_offset": "0x1f8",
+      "bridge_address": "0x9a408c",
+      "raw_libeac_table_offset_on_fallback": "0x48",
+      "raw_libeac_function_on_fallback": "0x4b980",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetSystemConfig",
+      "eos_concrete_implementation": "0x99dccc",
+      "service_bridge_vtable_offset": "0x218",
+      "bridge_address": "0x9a4124",
+      "raw_libeac_table_offset_on_fallback": "0xd0",
+      "raw_libeac_function_on_fallback": "0x4bb40",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_Reserved02",
+      "eos_concrete_implementation": "0x99df74",
+      "service_bridge_vtable_offset": "0x220",
+      "bridge_address": "0x9a415c",
+      "raw_libeac_table_offset_on_fallback": "0xd8",
+      "raw_libeac_function_on_fallback": "0x4bb48",
+      "raw_slot_use": "presence_check_then_queue",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetModuleBuildId",
+      "eos_concrete_implementation": "0x99e29c",
+      "service_bridge_vtable_offset": "0x228",
+      "bridge_address": "0x9a45e8",
+      "raw_libeac_table_offset_on_fallback": "0xe0",
+      "raw_libeac_function_on_fallback": "0x4bb50",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetSystemRequirementStatus",
+      "eos_concrete_implementation": "0x99e544",
+      "service_bridge_vtable_offset": "0x230",
+      "bridge_address": "0x9a4620",
+      "raw_libeac_table_offset_on_fallback": "0xe8",
+      "raw_libeac_function_on_fallback": "0x4bb70",
+      "raw_slot_use": "direct_fallback_call",
+      "condition": "concrete implementation calls service bridge; raw slot is used only if service+0x2e0 is null"
+    }
+  ]
+}

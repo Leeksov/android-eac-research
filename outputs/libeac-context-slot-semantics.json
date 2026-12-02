@@ -1,0 +1,31 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "frame_size": "0x340",
+  "context_pointer_register": "X20",
+  "dispatch_or_staging_copies": {
+    "X0": {
+      "offset": "0x310",
+      "save_instruction": "0xC8170",
+      "restored_from_here": false
+    },
+    "X1": {
+      "offset": "0x318",
+      "save_instruction": "0xC8174",
+      "restored_from_here": false
+    }
+  },
+  "restored_gpr_slots": {
+    "X0": {
+      "offset": "0x1d8",
+      "save_copy_instruction": "0xC8230",
+      "restore_instruction": "0xC812C"
+    },
+    "X1": {
+      "offset": "0x1c0",
+      "save_copy_instruction": "0xC8220",
+      "restore_instruction": "0xC8098"
+    }
+  },
+  "verification": "libeac-dispatch-slot-restore-probe.json",
+  "scope": "two GPRs only; does not establish a bytecode interpreter"
+}

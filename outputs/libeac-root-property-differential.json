@@ -1,0 +1,1263 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded synthetic root-reporter callback; property contents and syscall results are artificial; branch differences do not prove a verdict",
+  "entry": "0xd39dc",
+  "syscall_responses": {
+    "56": -13,
+    "79": -2,
+    "113": 0
+  },
+  "cases": [
+    {
+      "case": "properties_empty",
+      "seed": 0,
+      "property_values": {},
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "properties_empty",
+      "seed": 1,
+      "property_values": {},
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "properties_empty",
+      "seed": 2,
+      "property_values": {},
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "debuggable_1",
+      "seed": 0,
+      "property_values": {
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "debuggable_1",
+      "seed": 1,
+      "property_values": {
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "debuggable_1",
+      "seed": 2,
+      "property_values": {
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 0,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "native_bridge_houdini",
+      "seed": 0,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libhoudini.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libhoudini.so",
+          "return_length": 13,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "native_bridge_houdini",
+      "seed": 1,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libhoudini.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libhoudini.so",
+          "return_length": 13,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "native_bridge_houdini",
+      "seed": 2,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libhoudini.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 79,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libhoudini.so",
+          "return_length": 13,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "native_bridge_zygisk",
+      "seed": 0,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 153,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 3
+    },
+    {
+      "case": "native_bridge_zygisk",
+      "seed": 1,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 153,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 3
+    },
+    {
+      "case": "native_bridge_zygisk",
+      "seed": 2,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 153,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        }
+      ],
+      "mapped_pages": 3
+    },
+    {
+      "case": "both_zygisk_and_debuggable",
+      "seed": 0,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so",
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 156,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 3
+    },
+    {
+      "case": "both_zygisk_and_debuggable",
+      "seed": 1,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so",
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 156,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 3
+    },
+    {
+      "case": "both_zygisk_and_debuggable",
+      "seed": 2,
+      "property_values": {
+        "ro.dalvik.vm.native.bridge": "libzygisk.so",
+        "ro.debuggable": "1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 156,
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "libzygisk.so",
+          "return_length": 12,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "1",
+          "return_length": 1,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "strstr_calls": 1,
+      "syscall_paths": [
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 56,
+          "text": "/system/build.prop"
+        }
+      ],
+      "mapped_pages": 3
+    }
+  ]
+}

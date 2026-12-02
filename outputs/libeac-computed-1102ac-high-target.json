@@ -1,0 +1,24 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1102ac",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions under manually validated config bindings; side effects and runtime reachability not proven",
+  "cases": {
+    "0xe4f2ca5dd0b8baab": {
+      "remaining_boolean_selectors": [
+        "v66"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcaa70"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xcaa70"
+        }
+      ]
+    }
+  }
+}

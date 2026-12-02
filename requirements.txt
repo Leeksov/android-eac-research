@@ -1,0 +1,5 @@
+capstone
+pyelftools
+pycparser
+unicorn
+z3-solver

@@ -1,0 +1,17 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x4dc38",
+  "source": "work/ida_decompile_stable/0x4dc38_0x4dc38.c",
+  "output": "work/proof_4dc38_pairs.json",
+  "target_inlines": [],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": [],
+  "common_bindings": {
+    "v11": "$delta",
+    "v6": "$state"
+  },
+  "cases": [
+    {"state": "0x87aba44880f5b77b", "bindings": {"v10": 0, "v9": 0, "v8": 0}},
+    {"state": "0xea4ce20dcb92f759", "bindings": {"v10": 1, "v9": "bool", "v8eq": "bool", "v8": "expr:0x6A891205FDEFB85F * v8eq"}}
+  ]
+}

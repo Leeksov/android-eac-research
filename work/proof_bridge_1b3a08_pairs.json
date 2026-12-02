@@ -1,0 +1,138 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1b3a08",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions under manually validated config bindings; side effects and runtime reachability not proven",
+  "cases": {
+    "0x25704d6ba4bbfcc7": {
+      "remaining_boolean_selectors": [
+        "v135gate",
+        "v141",
+        "v166"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x286ba0d787c7b5ff",
+          "target": "0xd4258"
+        },
+        {
+          "next_state": "0x515d38e151bfafa9",
+          "target": "0xcf294"
+        },
+        {
+          "next_state": "0xca27baee42910fff",
+          "target": "0xd1e04"
+        },
+        {
+          "next_state": "0xd6fb682db2ff4d41",
+          "target": "0xd0e00"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xd6fb682db2ff4d41",
+          "target": "0xd0e00"
+        }
+      ]
+    },
+    "0x515d38e151bfafa9": {
+      "remaining_boolean_selectors": [
+        "v118",
+        "v124",
+        "v135gate",
+        "v141",
+        "v166",
+        "v177"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x12043a3242d3dfd5",
+          "target": "0xcc7c8"
+        },
+        {
+          "next_state": "0x12043a3242d3dfd5",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x286ba0d787c7b5ff",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xca418"
+        },
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x515d38e151bfafa9",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0xca27baee42910fff",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0xd6fb682db2ff4d41",
+          "target": "0xd69b8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xca418"
+        }
+      ]
+    },
+    "0xca27baee42910fff": {
+      "remaining_boolean_selectors": [
+        "v118",
+        "v124",
+        "v135gate",
+        "v141",
+        "v166",
+        "v177"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x12043a3242d3dfd5",
+          "target": "0xcc7c8"
+        },
+        {
+          "next_state": "0x12043a3242d3dfd5",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x286ba0d787c7b5ff",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xca418"
+        },
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0x515d38e151bfafa9",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0xca27baee42910fff",
+          "target": "0xd69b8"
+        },
+        {
+          "next_state": "0xd6fb682db2ff4d41",
+          "target": "0xd69b8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x407c125813e67d63",
+          "target": "0xca418"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "sample_file": "work/handler_1102ac_computed_samples.json",
+  "handler": "0x1102ac",
+  "source": "work/ida_decompile_stable/0x1102ac_0x1102ac.c",
+  "target_inlines": [],
+  "common_bindings": {
+    "v168": "$delta",
+    "v66": "bool",
+    "v2": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x96d5e9b54ccdf4f9",
+      "bindings": {
+        "v142": 1,
+        "v140": 0
+      }
+    }
+  ],
+  "output": "work/proof_1102ac_literal_pair.json",
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": []
+}

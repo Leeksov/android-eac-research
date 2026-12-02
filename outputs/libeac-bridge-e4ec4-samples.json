@@ -1,0 +1,132 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "six standalone synthetic contexts per bridge input state; separate from continuous-context path samples",
+  "entries": [
+    {
+      "handler": "0xe4ec4",
+      "state": "0x23060d93a2f7e195",
+      "runs": [
+        {
+          "seed": 0,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 1,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 2,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 3,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 4,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        },
+        {
+          "seed": 5,
+          "target": "0xc9a84",
+          "next_state": "0x4d2793f8277e51fb",
+          "mapped_pages": 1
+        }
+      ]
+    },
+    {
+      "handler": "0xe4ec4",
+      "state": "0xe7e529ad94812dad",
+      "runs": [
+        {
+          "seed": 0,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 1,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 2,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 3,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 4,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 5,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        }
+      ]
+    },
+    {
+      "handler": "0xe4ec4",
+      "state": "0xd3affef6ac109c05",
+      "runs": [
+        {
+          "seed": 0,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 1,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 2,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 3,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 4,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        },
+        {
+          "seed": 5,
+          "target": "0xd781c",
+          "next_state": "0x3d99b385d75d91f7",
+          "mapped_pages": 0
+        }
+      ]
+    }
+  ]
+}

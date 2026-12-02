@@ -1,0 +1,92 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x22b20c",
+  "source": "work/ida_decompile_stable/0x22b20c_0x22b20c.c",
+  "output": "work/proof_22b20c_pairs.json",
+  "target_inlines": [
+    "v84",
+    "v86",
+    "v87",
+    "v88",
+    "v92",
+    "v94",
+    "v98",
+    "v101",
+    "v105"
+  ],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": [
+    "v84",
+    "v86",
+    "v89",
+    "v97",
+    "v102",
+    "v104"
+  ],
+  "common_bindings": {
+    "v3": "$state",
+    "v76": "$delta",
+    "v108": "$delta",
+    "v67": "bool",
+    "v69": "bool",
+    "v71": "expr:v67 && v69"
+  },
+  "cases": [
+    {
+      "state": "0x26d732f1bdeb1ff9",
+      "bindings": {
+        "v26": 0,
+        "v112": 0,
+        "v114": 0,
+        "v60": 0,
+        "v64": 0,
+        "v81": 0,
+        "v78": 0,
+        "v75": 0,
+        "v90": 0
+      }
+    },
+    {
+      "state": "0xbec3df17f3c5bfe9",
+      "bindings": {
+        "v26": 1,
+        "v112": 1,
+        "v114": "bool",
+        "v60": 0,
+        "v64": 0,
+        "v81": "bool",
+        "v78": 0,
+        "v75": 1,
+        "v90": 1
+      }
+    },
+    {
+      "state": "0x9b35db86b936480b",
+      "bindings": {
+        "v26": 1,
+        "v112": 0,
+        "v114": 0,
+        "v60": 0,
+        "v64": 0,
+        "v81": "bool",
+        "v78": 0,
+        "v75": 0,
+        "v90": 1
+      }
+    },
+    {
+      "state": "0xff787859a5b47567",
+      "bindings": {
+        "v26": 1,
+        "v112": 1,
+        "v114": "bool",
+        "v60": 1,
+        "v64": "bool",
+        "v81": "bool",
+        "v78": 1,
+        "v75": 1,
+        "v90": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "six-seed offline audit of bridge function entry states vs preceding handler state; no runtime reachability proof",
+  "summary": {
+    "paths_replayed": 6822,
+    "sites_audited": 18,
+    "paired_bridge_entry_write_events": 1870,
+    "unpaired_bridge_writes": 0,
+    "bridge_entries_without_site_write": 12,
+    "unpaired_entry_or_write_events": 12,
+    "events_where_prior_exit_differs_from_bridge_entry": 556,
+    "events_with_bridge_entry_state_outside_proof_cases": 0,
+    "events_with_written_state_outside_paired_proof": 0
+  },
+  "sites": [
+    {
+      "site": "0xde84c",
+      "bridge_function_start": "0xddde8",
+      "paired_entry_write_events": 264,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "prior_handler_exit_states": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0xabc3d364782a73d7",
+          "written_state": "0x2e6487ca86235db9",
+          "events": 126
+        },
+        {
+          "bridge_entry_state": "0xdde3d44b110faf07",
+          "written_state": "0x7f8fb95a17990bcf",
+          "events": 138
+        }
+      ]
+    },
+    {
+      "site": "0xe6734",
+      "bridge_function_start": "0xe4ec4",
+      "paired_entry_write_events": 198,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05"
+      ],
+      "prior_handler_exit_states": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05",
+        "0xe7e529ad94812dad"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 174,
+      "proof_case_states": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05",
+        "0xe7e529ad94812dad"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x23060d93a2f7e195",
+          "written_state": "0x4d2793f8277e51fb",
+          "events": 18
+        },
+        {
+          "bridge_entry_state": "0xd3affef6ac109c05",
+          "written_state": "0x3d99b385d75d91f7",
+          "events": 180
+        }
+      ]
+    },
+    {
+      "site": "0x1b4784",
+      "bridge_function_start": "0x1b3a08",
+      "paired_entry_write_events": 192,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9"
+      ],
+      "prior_handler_exit_states": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9",
+        "0xca27baee42910fff"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 168,
+      "proof_case_states": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9",
+        "0xca27baee42910fff"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x25704d6ba4bbfcc7",
+          "written_state": "0xd6fb682db2ff4d41",
+          "events": 12
+        },
+        {
+          "bridge_entry_state": "0x515d38e151bfafa9",
+          "written_state": "0x407c125813e67d63",
+          "events": 180
+        }
+      ]
+    },
+    {
+      "site": "0x289358",
+      "bridge_function_start": "0x2888ec",
+      "paired_entry_write_events": 146,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "prior_handler_exit_states": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x3731804523978299",
+          "written_state": "0xc21a5ae65ba04585",
+          "events": 12
+        },
+        {
+          "bridge_entry_state": "0x6723834018e84b5",
+          "written_state": "0xfd44280f7295d3e7",
+          "events": 84
+        },
+        {
+          "bridge_entry_state": "0x939b055220a7f527",
+          "written_state": "0xa6f7696d03e93c7f",
+          "events": 4
+        },
+        {
+          "bridge_entry_state": "0xcf98067b56e26ac5",
+          "written_state": "0x5b78ad7e770a9a3d",
+          "events": 46
+        }
+      ]
+    },
+    {
+      "site": "0x18f8e0",
+      "bridge_function_start": "0x18e8ac",
+      "paired_entry_write_events": 90,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0xbfa93d5f433b8977"
+      ],
+      "prior_handler_exit_states": [
+        "0xbfa93d5f433b8977"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0xbfa93d5f433b8977"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0xbfa93d5f433b8977",
+          "written_state": "0x5b2cf68e8ddd145f",
+          "events": 90
+        }
+      ]
+    },
+    {
+      "site": "0x1ababc",
+      "bridge_function_start": "0x1a9ac8",
+      "paired_entry_write_events": 84,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x8af57acc31bea2b7",
+        "0xea332789123694c3"
+      ],
+      "prior_handler_exit_states": [
+        "0x8af57acc31bea2b7",
+        "0xa3e86ebcb1e01fea",
+        "0xea332789123694c3"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 72,
+      "proof_case_states": [
+        "0x8af57acc31bea2b7",
+        "0xea332789123694c3"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x8af57acc31bea2b7",
+          "written_state": "0xb4a50",
+          "events": 6
+        },
+        {
+          "bridge_entry_state": "0xea332789123694c3",
+          "written_state": "0xe556dfd8f734c969",
+          "events": 78
+        }
+      ]
+    },
+    {
+      "site": "0x2ef194",
+      "bridge_function_start": "0x2edd30",
+      "paired_entry_write_events": 484,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 6,
+      "unpaired_entry_or_write_events": 6,
+      "actual_bridge_entry_states": [
+        "0x5b78ad7e770a9a3d"
+      ],
+      "prior_handler_exit_states": [
+        "0x5b78ad7e770a9a3d",
+        "0xcf98067b56e26ac5"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 46,
+      "proof_case_states": [
+        "0x5b78ad7e770a9a3d"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x5b78ad7e770a9a3d",
+          "written_state": "0x5b78ad7e770a9a3d",
+          "events": 438
+        },
+        {
+          "bridge_entry_state": "0x5b78ad7e770a9a3d",
+          "written_state": "0xb43c1dad67639e65",
+          "events": 46
+        }
+      ]
+    },
+    {
+      "site": "0x22f28c",
+      "bridge_function_start": "0x22de74",
+      "paired_entry_write_events": 24,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "prior_handler_exit_states": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x5a87f9a9592c30bd",
+          "written_state": "0xe0edc2442cf19e55",
+          "events": 18
+        },
+        {
+          "bridge_entry_state": "0xe1d3e5725be39289",
+          "written_state": "0x72980",
+          "events": 6
+        }
+      ]
+    },
+    {
+      "site": "0x2423d4",
+      "bridge_function_start": "0x2412a4",
+      "paired_entry_write_events": 186,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "prior_handler_exit_states": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x9fdaa9f6131ccb9f",
+          "written_state": "0xd76a736a979b7c99",
+          "events": 12
+        },
+        {
+          "bridge_entry_state": "0xe7e529ad94812dad",
+          "written_state": "0xd3affef6ac109c05",
+          "events": 174
+        }
+      ]
+    },
+    {
+      "site": "0x271110",
+      "bridge_function_start": "0x2701b4",
+      "paired_entry_write_events": 24,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "prior_handler_exit_states": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x31a28ab51d8ac565",
+          "written_state": "0x93ca34d809a3ace1",
+          "events": 12
+        },
+        {
+          "bridge_entry_state": "0x5b7e7a1c46ae70fb",
+          "written_state": "0x45ad0",
+          "events": 12
+        }
+      ]
+    },
+    {
+      "site": "0xe4eb4",
+      "bridge_function_start": "0xdfe78",
+      "paired_entry_write_events": 96,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 6,
+      "unpaired_entry_or_write_events": 6,
+      "actual_bridge_entry_states": [
+        "0x648fc7947108bec1",
+        "0xf4fb47bda3d75efb"
+      ],
+      "prior_handler_exit_states": [
+        "0x648fc7947108bec1",
+        "0xffc24fabd6d0da09"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 90,
+      "proof_case_states": [
+        "0x648fc7947108bec1",
+        "0xf4fb47bda3d75efb"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x648fc7947108bec1",
+          "written_state": "0xfba833c536f3c24d",
+          "events": 6
+        },
+        {
+          "bridge_entry_state": "0xf4fb47bda3d75efb",
+          "written_state": "0xffc24fabd6d0da09",
+          "events": 90
+        }
+      ]
+    },
+    {
+      "site": "0x1489c8",
+      "bridge_function_start": "0x1478b4",
+      "paired_entry_write_events": 12,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "prior_handler_exit_states": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x10c512b52a278ae9",
+          "written_state": "0xa570657bf72e7f9f",
+          "events": 6
+        },
+        {
+          "bridge_entry_state": "0x94e4296284a4d207",
+          "written_state": "0xa570657bf72e7f9f",
+          "events": 6
+        }
+      ]
+    },
+    {
+      "site": "0x21889c",
+      "bridge_function_start": "0x216800",
+      "paired_entry_write_events": 26,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "prior_handler_exit_states": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x236655b3971b938b",
+          "written_state": "0x10ccdd7a72b3859f",
+          "events": 9
+        },
+        {
+          "bridge_entry_state": "0x8b12325bbfd03d25",
+          "written_state": "0x3f2342b3a5d3f6c3",
+          "events": 2
+        },
+        {
+          "bridge_entry_state": "0xbc5259f60eddd0f5",
+          "written_state": "0xa8ca27e40b36215f",
+          "events": 6
+        },
+        {
+          "bridge_entry_state": "0xdf18804618089355",
+          "written_state": "0xb4aa0",
+          "events": 9
+        }
+      ]
+    },
+    {
+      "site": "0x2193ec",
+      "bridge_function_start": "0x218914",
+      "paired_entry_write_events": 12,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x216ae1e042f2b129"
+      ],
+      "prior_handler_exit_states": [
+        "0x216ae1e042f2b129",
+        "0xbf8e7be7236b1491"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 6,
+      "proof_case_states": [
+        "0x216ae1e042f2b129"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x216ae1e042f2b129",
+          "written_state": "0xd50a550bf7935c0f",
+          "events": 12
+        }
+      ]
+    },
+    {
+      "site": "0x2012cc",
+      "bridge_function_start": "0x2003f0",
+      "paired_entry_write_events": 10,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "prior_handler_exit_states": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x2df977ce9f9308c9",
+          "written_state": "0xc9192aa776c6afb3",
+          "events": 6
+        },
+        {
+          "bridge_entry_state": "0xdf4d825a02828e89",
+          "written_state": "0x494bcfd4f9a5c08b",
+          "events": 4
+        }
+      ]
+    },
+    {
+      "site": "0x224b98",
+      "bridge_function_start": "0x2225f8",
+      "paired_entry_write_events": 10,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x2ef4bccb21a6c373"
+      ],
+      "prior_handler_exit_states": [
+        "0x2ef4bccb21a6c373"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x2ef4bccb21a6c373",
+          "written_state": "0x9475de17f68762c1",
+          "events": 10
+        }
+      ]
+    },
+    {
+      "site": "0xdfe6c",
+      "bridge_function_start": "0xde858",
+      "paired_entry_write_events": 6,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0x987c4eb11b69b72f"
+      ],
+      "prior_handler_exit_states": [
+        "0x987c4eb11b69b72f"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0x987c4eb11b69b72f"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0x987c4eb11b69b72f",
+          "written_state": "0xf4328bed400581d3",
+          "events": 6
+        }
+      ]
+    },
+    {
+      "site": "0x1169d8",
+      "bridge_function_start": "0x11470c",
+      "paired_entry_write_events": 6,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "unpaired_entry_or_write_events": 0,
+      "actual_bridge_entry_states": [
+        "0xc08c9f58111afc73"
+      ],
+      "prior_handler_exit_states": [
+        "0xc08c9f58111afc73"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "proof_case_states": [
+        "0xc08c9f58111afc73"
+      ],
+      "events_with_bridge_entry_state_outside_proof_cases": 0,
+      "events_with_written_state_outside_paired_proof": 0,
+      "observed_entry_write_pairs": [
+        {
+          "bridge_entry_state": "0xc08c9f58111afc73",
+          "written_state": "0xca1df97017470257",
+          "events": 6
+        }
+      ]
+    }
+  ]
+}

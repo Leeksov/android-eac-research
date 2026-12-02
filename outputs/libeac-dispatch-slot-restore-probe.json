@@ -1,0 +1,48 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline save/restore of original ELF; no Android runtime or protected handler",
+  "save_span": [
+    "0xc816c",
+    "0xc82c8"
+  ],
+  "restore_span": [
+    "0xc800c",
+    "0xc8130"
+  ],
+  "cases": [
+    {
+      "changed_slot_group": "dispatch_copies",
+      "before": {
+        "0x310": "0x1122334455667788",
+        "0x318": "0x99aabbccddeeff00",
+        "0x1d8": "0x1122334455667788",
+        "0x1c0": "0x99aabbccddeeff00"
+      },
+      "changed_offsets": [
+        "0x310",
+        "0x318"
+      ],
+      "restored_x0": "0x1122334455667788",
+      "restored_x1": "0x99aabbccddeeff00",
+      "expected_x0": "0x1122334455667788",
+      "expected_x1": "0x99aabbccddeeff00"
+    },
+    {
+      "changed_slot_group": "restored_gprs",
+      "before": {
+        "0x310": "0x1122334455667788",
+        "0x318": "0x99aabbccddeeff00",
+        "0x1d8": "0x1122334455667788",
+        "0x1c0": "0x99aabbccddeeff00"
+      },
+      "changed_offsets": [
+        "0x1d8",
+        "0x1c0"
+      ],
+      "restored_x0": "0xa1b2c3d4e5f60718",
+      "restored_x1": "0x1827364554637281",
+      "expected_x0": "0xa1b2c3d4e5f60718",
+      "expected_x1": "0x1827364554637281"
+    }
+  ]
+}

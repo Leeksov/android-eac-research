@@ -1,0 +1,1903 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "conservative tail-expression preparation; no branch or effect proof",
+  "results": [
+    {
+      "handler": "0x100a7c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v136",
+        "v137",
+        "v161",
+        "v201",
+        "v212",
+        "v215",
+        "v221",
+        "v228",
+        "v236",
+        "v238"
+      ],
+      "free_variables_after": [
+        "v136",
+        "v137",
+        "v161",
+        "v196",
+        "v201",
+        "v203",
+        "v205",
+        "v253",
+        "v254",
+        "v275"
+      ],
+      "inlined": [
+        "v238",
+        "v236",
+        "v228",
+        "v224",
+        "v221",
+        "v216",
+        "v215",
+        "v212",
+        "v209"
+      ],
+      "skipped": [
+        [
+          "v205",
+          "unsupported AST node: FuncCall"
+        ]
+      ],
+      "ast_nodes_after": 59
+    },
+    {
+      "handler": "0x10ed04",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v115",
+        "v116",
+        "v119",
+        "v121",
+        "v122",
+        "v125",
+        "v137",
+        "v62",
+        "v78",
+        "v87"
+      ],
+      "free_variables_after": [
+        "v100",
+        "v101",
+        "v102",
+        "v106",
+        "v107",
+        "v129",
+        "v130",
+        "v137",
+        "v62",
+        "v78",
+        "v81",
+        "v87"
+      ],
+      "inlined": [
+        "v125",
+        "v122",
+        "v121",
+        "v119",
+        "v117",
+        "v116",
+        "v115",
+        "v114",
+        "v111"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 90
+    },
+    {
+      "handler": "0x1199b4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v41",
+        "v46",
+        "v57",
+        "v65",
+        "v78",
+        "v86",
+        "v91",
+        "v93",
+        "v98"
+      ],
+      "free_variables_after": [
+        "v102",
+        "v103",
+        "v4",
+        "v41",
+        "v44",
+        "v46",
+        "v48",
+        "v55",
+        "v57",
+        "v64",
+        "v65",
+        "v98"
+      ],
+      "inlined": [
+        "v93",
+        "v91",
+        "v86",
+        "v82",
+        "v78",
+        "v77",
+        "v75",
+        "v71"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 73
+    },
+    {
+      "handler": "0x11cff4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v132",
+        "v158",
+        "v159",
+        "v163",
+        "v165",
+        "v166"
+      ],
+      "free_variables_after": [
+        "v119",
+        "v177",
+        "v183",
+        "v186",
+        "v187",
+        "v189",
+        "v190",
+        "v191",
+        "v193",
+        "v194",
+        "v196",
+        "v2"
+      ],
+      "inlined": [
+        "v166",
+        "v165",
+        "v163",
+        "v161",
+        "v159",
+        "v158",
+        "v156",
+        "v154",
+        "v138",
+        "v136",
+        "v135",
+        "v133",
+        "v132",
+        "v128"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 73
+    },
+    {
+      "handler": "0x124120",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v47",
+        "v57",
+        "v69",
+        "v71",
+        "v76",
+        "v82",
+        "v88"
+      ],
+      "free_variables_after": [
+        "v47",
+        "v57",
+        "v69",
+        "v71",
+        "v74",
+        "v76",
+        "v88"
+      ],
+      "inlined": [
+        "v82"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 26
+    },
+    {
+      "handler": "0x12d450",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v163",
+        "v166",
+        "v169",
+        "v186",
+        "v194",
+        "v84"
+      ],
+      "free_variables_after": [
+        "v114",
+        "v163",
+        "v169",
+        "v186",
+        "v194",
+        "v84"
+      ],
+      "inlined": [
+        "v166"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 27
+    },
+    {
+      "handler": "0x133158",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v162",
+        "v211",
+        "v212"
+      ],
+      "free_variables_after": [
+        "v121",
+        "v133",
+        "v162",
+        "v164",
+        "v165",
+        "v173",
+        "v180",
+        "v181",
+        "v184",
+        "v218",
+        "v254"
+      ],
+      "inlined": [
+        "v212",
+        "v211",
+        "v210",
+        "v203",
+        "v201",
+        "v195",
+        "v192",
+        "v188"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 40
+    },
+    {
+      "handler": "0x1360dc",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v104",
+        "v114",
+        "v121",
+        "v122",
+        "v125",
+        "v129",
+        "v131",
+        "v45",
+        "v57",
+        "v94",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v104",
+        "v114",
+        "v121",
+        "v122",
+        "v125",
+        "v129",
+        "v131",
+        "v45",
+        "v57",
+        "v94",
+        "v99"
+      ],
+      "inlined": [],
+      "skipped": [],
+      "ast_nodes_after": 41
+    },
+    {
+      "handler": "0x13e09c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v33",
+        "v35",
+        "v37",
+        "v41",
+        "v43",
+        "v60",
+        "v61",
+        "v64",
+        "v66",
+        "v75",
+        "v78"
+      ],
+      "free_variables_after": [
+        "v20",
+        "v33",
+        "v35",
+        "v37",
+        "v41",
+        "v43",
+        "v51",
+        "v58",
+        "v60",
+        "v61",
+        "v78"
+      ],
+      "inlined": [
+        "v75",
+        "v66",
+        "v64"
+      ],
+      "skipped": [
+        [
+          "v61",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 51
+    },
+    {
+      "handler": "0x142e08",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v119"
+      ],
+      "free_variables_after": [
+        "v130",
+        "v132",
+        "v135",
+        "v136",
+        "v138",
+        "v149",
+        "v16",
+        "v34",
+        "v50",
+        "v70",
+        "v73",
+        "v88"
+      ],
+      "inlined": [
+        "v119",
+        "v116",
+        "v114",
+        "v113",
+        "v111",
+        "v110",
+        "v108",
+        "v107",
+        "v105",
+        "v95"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 72
+    },
+    {
+      "handler": "0x15ba10",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v393",
+        "v394",
+        "v433",
+        "v434",
+        "v436",
+        "v439",
+        "v440",
+        "v562",
+        "v573",
+        "v574"
+      ],
+      "free_variables_after": [
+        "v228",
+        "v391",
+        "v393",
+        "v394",
+        "v416",
+        "v423",
+        "v554",
+        "v562",
+        "v573",
+        "v574"
+      ],
+      "inlined": [
+        "v440",
+        "v439",
+        "v436",
+        "v435",
+        "v434",
+        "v433",
+        "v432",
+        "v429",
+        "v427",
+        "v425"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 75
+    },
+    {
+      "handler": "0x16ced4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v110",
+        "v126",
+        "v132",
+        "v133",
+        "v134",
+        "v136"
+      ],
+      "free_variables_after": [
+        "v101",
+        "v104",
+        "v110",
+        "v145",
+        "v146",
+        "v148",
+        "v149",
+        "v151"
+      ],
+      "inlined": [
+        "v136",
+        "v134",
+        "v133",
+        "v132",
+        "v131",
+        "v126",
+        "v124",
+        "v121"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 46
+    },
+    {
+      "handler": "0x16f25c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v136",
+        "v138",
+        "v150",
+        "v154",
+        "v160",
+        "v164",
+        "v174",
+        "v175",
+        "v181",
+        "v193",
+        "v194"
+      ],
+      "free_variables_after": [
+        "v133",
+        "v136",
+        "v138",
+        "v174",
+        "v175",
+        "v176",
+        "v181",
+        "v193",
+        "v194"
+      ],
+      "inlined": [
+        "v164",
+        "v160",
+        "v156",
+        "v154",
+        "v151",
+        "v150"
+      ],
+      "skipped": [
+        [
+          "v138",
+          "RHS exceeds 400 characters"
+        ]
+      ],
+      "ast_nodes_after": 54
+    },
+    {
+      "handler": "0x1730c8",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v132",
+        "v140",
+        "v145",
+        "v147",
+        "v151",
+        "v152",
+        "v154",
+        "v163",
+        "v74",
+        "v87"
+      ],
+      "free_variables_after": [
+        "v132",
+        "v140",
+        "v141",
+        "v163",
+        "v165",
+        "v166",
+        "v30",
+        "v74",
+        "v87"
+      ],
+      "inlined": [
+        "v154",
+        "v152",
+        "v151",
+        "v149",
+        "v147",
+        "v146",
+        "v145"
+      ],
+      "skipped": [
+        [
+          "v141",
+          "RHS exceeds 400 characters"
+        ]
+      ],
+      "ast_nodes_after": 47
+    },
+    {
+      "handler": "0x185770",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v317",
+        "v318",
+        "v339",
+        "v340",
+        "v351",
+        "v431"
+      ],
+      "free_variables_after": [
+        "v241",
+        "v315",
+        "v318",
+        "v339",
+        "v340",
+        "v351",
+        "v431"
+      ],
+      "inlined": [
+        "v317"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 31
+    },
+    {
+      "handler": "0x19335c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v30",
+        "v45",
+        "v48",
+        "v51",
+        "v62",
+        "v63",
+        "v68",
+        "v73"
+      ],
+      "free_variables_after": [
+        "v19",
+        "v30",
+        "v38",
+        "v44",
+        "v45",
+        "v47",
+        "v68",
+        "v73",
+        "v77"
+      ],
+      "inlined": [
+        "v63",
+        "v62",
+        "v51",
+        "v48"
+      ],
+      "skipped": [
+        [
+          "v47",
+          "RHS exceeds 400 characters"
+        ]
+      ],
+      "ast_nodes_after": 49
+    },
+    {
+      "handler": "0x195fd4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v174",
+        "v197",
+        "v210",
+        "v225",
+        "v233",
+        "v241",
+        "v247",
+        "v249",
+        "v284",
+        "v295",
+        "v313"
+      ],
+      "free_variables_after": [
+        "v174",
+        "v197",
+        "v210",
+        "v225",
+        "v233",
+        "v241",
+        "v243",
+        "v247",
+        "v284",
+        "v295",
+        "v313"
+      ],
+      "inlined": [
+        "v249"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 40
+    },
+    {
+      "handler": "0x1a1410",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v121",
+        "v126",
+        "v129",
+        "v130",
+        "v132",
+        "v142",
+        "v85",
+        "v90",
+        "v91",
+        "v93"
+      ],
+      "free_variables_after": [
+        "v142",
+        "v81",
+        "v85",
+        "v88",
+        "v89",
+        "v90",
+        "v91",
+        "v93"
+      ],
+      "inlined": [
+        "v132",
+        "v130",
+        "v129",
+        "v127",
+        "v126",
+        "v123",
+        "v121"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 50
+    },
+    {
+      "handler": "0x1b506c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v105",
+        "v115",
+        "v126",
+        "v130",
+        "v131",
+        "v134",
+        "v43",
+        "v60",
+        "v90",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v105",
+        "v138",
+        "v140",
+        "v146",
+        "v43",
+        "v60",
+        "v90",
+        "v96",
+        "v99"
+      ],
+      "inlined": [
+        "v134",
+        "v131",
+        "v130",
+        "v127",
+        "v126",
+        "v115",
+        "v114",
+        "v111"
+      ],
+      "skipped": [
+        [
+          "v105",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 55
+    },
+    {
+      "handler": "0x1ba56c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v101",
+        "v102",
+        "v115",
+        "v121",
+        "v124",
+        "v127",
+        "v130",
+        "v136",
+        "v58",
+        "v85"
+      ],
+      "free_variables_after": [
+        "v127",
+        "v128",
+        "v131",
+        "v135",
+        "v20",
+        "v46",
+        "v52",
+        "v58",
+        "v66",
+        "v67",
+        "v75",
+        "v9"
+      ],
+      "inlined": [
+        "v124",
+        "v121",
+        "v115",
+        "v113",
+        "v136",
+        "v109",
+        "v106",
+        "v130",
+        "v102",
+        "v101",
+        "v100",
+        "v99",
+        "v98",
+        "v85"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 70
+    },
+    {
+      "handler": "0x1bb068",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v103",
+        "v105",
+        "v30",
+        "v71",
+        "v80",
+        "v86",
+        "v93",
+        "v94",
+        "v96",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v20",
+        "v30",
+        "v55",
+        "v71",
+        "v75",
+        "v80",
+        "v82",
+        "v84",
+        "v86"
+      ],
+      "inlined": [
+        "v105",
+        "v103",
+        "v99",
+        "v96",
+        "v95",
+        "v94",
+        "v93",
+        "v91"
+      ],
+      "skipped": [
+        [
+          "v86",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 56
+    },
+    {
+      "handler": "0x1cb868",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v188",
+        "v195",
+        "v213",
+        "v216",
+        "v218",
+        "v219",
+        "v235",
+        "v242",
+        "v247",
+        "v249"
+      ],
+      "free_variables_after": [
+        "v188",
+        "v192",
+        "v193",
+        "v2",
+        "v235",
+        "v242",
+        "v245",
+        "v247",
+        "v249"
+      ],
+      "inlined": [
+        "v219",
+        "v218",
+        "v216",
+        "v215",
+        "v213",
+        "v197",
+        "v195"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 61
+    },
+    {
+      "handler": "0x1ce788",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v21",
+        "v27",
+        "v37",
+        "v52",
+        "v53",
+        "v54",
+        "v56",
+        "v62",
+        "v9"
+      ],
+      "free_variables_after": [
+        "v21",
+        "v26",
+        "v27",
+        "v37",
+        "v40",
+        "v47",
+        "v49",
+        "v9"
+      ],
+      "inlined": [
+        "v62",
+        "v56",
+        "v54",
+        "v53",
+        "v52"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 60
+    },
+    {
+      "handler": "0x1e23a4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v161",
+        "v164",
+        "v175",
+        "v181",
+        "v187",
+        "v196",
+        "v198",
+        "v33",
+        "v39",
+        "v41"
+      ],
+      "free_variables_after": [
+        "v160",
+        "v161",
+        "v164",
+        "v175",
+        "v181",
+        "v187",
+        "v192",
+        "v33",
+        "v39",
+        "v41"
+      ],
+      "inlined": [
+        "v198",
+        "v196"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 41
+    },
+    {
+      "handler": "0x1e8080",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v123",
+        "v125",
+        "v127",
+        "v128",
+        "v129",
+        "v167",
+        "v168",
+        "v174",
+        "v175"
+      ],
+      "free_variables_after": [
+        "v116",
+        "v123",
+        "v125",
+        "v127",
+        "v128",
+        "v129",
+        "v182",
+        "v200"
+      ],
+      "inlined": [
+        "v175",
+        "v174",
+        "v170",
+        "v168",
+        "v167"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 46
+    },
+    {
+      "handler": "0x1f7fd4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v199"
+      ],
+      "free_variables_after": [
+        "v168",
+        "v169",
+        "v171",
+        "v173",
+        "v216",
+        "v218",
+        "v219",
+        "v231"
+      ],
+      "inlined": [
+        "v199",
+        "v195",
+        "v194",
+        "v193",
+        "v192",
+        "v184"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 46
+    },
+    {
+      "handler": "0x21f7f0",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v107",
+        "v108",
+        "v110",
+        "v112",
+        "v115",
+        "v127",
+        "v132",
+        "v77",
+        "v86",
+        "v94"
+      ],
+      "free_variables_after": [
+        "v115",
+        "v119",
+        "v127",
+        "v132",
+        "v22",
+        "v38",
+        "v55",
+        "v59",
+        "v66",
+        "v70",
+        "v73",
+        "v77"
+      ],
+      "inlined": [
+        "v112",
+        "v110",
+        "v108",
+        "v107",
+        "v94",
+        "v86",
+        "v85",
+        "v83",
+        "v80",
+        "v78"
+      ],
+      "skipped": [
+        [
+          "v77",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 68
+    },
+    {
+      "handler": "0x229214",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v25",
+        "v33",
+        "v48",
+        "v54",
+        "v77",
+        "v80",
+        "v81",
+        "v98"
+      ],
+      "free_variables_after": [
+        "v25",
+        "v33",
+        "v48",
+        "v54",
+        "v69",
+        "v70",
+        "v73",
+        "v98"
+      ],
+      "inlined": [
+        "v81",
+        "v80",
+        "v77",
+        "v76",
+        "v74"
+      ],
+      "skipped": [
+        [
+          "v73",
+          ":3:70: before: )"
+        ]
+      ],
+      "ast_nodes_after": 55
+    },
+    {
+      "handler": "0x2448dc",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v159",
+        "v167",
+        "v213",
+        "v216",
+        "v219",
+        "v221",
+        "v236",
+        "v245",
+        "v272",
+        "v276"
+      ],
+      "free_variables_after": [
+        "v159",
+        "v167",
+        "v227",
+        "v236",
+        "v245",
+        "v246",
+        "v272",
+        "v276"
+      ],
+      "inlined": [
+        "v221",
+        "v219",
+        "v216",
+        "v215",
+        "v213"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 49
+    },
+    {
+      "handler": "0x24e338",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v168"
+      ],
+      "free_variables_after": [
+        "v122",
+        "v124",
+        "v126",
+        "v150",
+        "v198",
+        "v199",
+        "v74",
+        "v86"
+      ],
+      "inlined": [
+        "v168",
+        "v164",
+        "v161",
+        "v158",
+        "v155",
+        "v152",
+        "v151"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 41
+    },
+    {
+      "handler": "0x25c058",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v597",
+        "v598",
+        "v617",
+        "v628",
+        "v630",
+        "v727",
+        "v732",
+        "v735",
+        "v742"
+      ],
+      "free_variables_after": [
+        "v617",
+        "v628",
+        "v630",
+        "v708",
+        "v727",
+        "v732",
+        "v735",
+        "v742"
+      ],
+      "inlined": [
+        "v598",
+        "v597"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 44
+    },
+    {
+      "handler": "0x2982f0",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v103",
+        "v108",
+        "v109",
+        "v16",
+        "v17",
+        "v51",
+        "v80",
+        "v93",
+        "v96",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v103",
+        "v107",
+        "v108",
+        "v109",
+        "v16",
+        "v17",
+        "v51",
+        "v80"
+      ],
+      "inlined": [
+        "v99",
+        "v96",
+        "v94",
+        "v93"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 51
+    },
+    {
+      "handler": "0x298d20",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v173",
+        "v201",
+        "v203",
+        "v205",
+        "v243",
+        "v247",
+        "v250",
+        "v251"
+      ],
+      "free_variables_after": [
+        "v173",
+        "v201",
+        "v203",
+        "v205",
+        "v243",
+        "v247"
+      ],
+      "inlined": [
+        "v251",
+        "v250"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 37
+    },
+    {
+      "handler": "0x29b46c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v103",
+        "v107",
+        "v110",
+        "v112",
+        "v115",
+        "v145",
+        "v164",
+        "v166",
+        "v167",
+        "v68"
+      ],
+      "free_variables_after": [
+        "v142",
+        "v145",
+        "v164",
+        "v166",
+        "v167",
+        "v68",
+        "v69",
+        "v72"
+      ],
+      "inlined": [
+        "v115",
+        "v112",
+        "v110",
+        "v108",
+        "v107",
+        "v105",
+        "v103"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 50
+    },
+    {
+      "handler": "0x29ebc8",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v100",
+        "v112",
+        "v125",
+        "v128",
+        "v129",
+        "v131",
+        "v74",
+        "v89",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v100",
+        "v112",
+        "v140",
+        "v74",
+        "v86",
+        "v89",
+        "v94",
+        "v99"
+      ],
+      "inlined": [
+        "v131",
+        "v129",
+        "v128",
+        "v127",
+        "v125"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 45
+    },
+    {
+      "handler": "0x2afdac",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v181",
+        "v183",
+        "v187",
+        "v219",
+        "v220"
+      ],
+      "free_variables_after": [
+        "v180",
+        "v181",
+        "v183",
+        "v184",
+        "v185",
+        "v187",
+        "v238"
+      ],
+      "inlined": [
+        "v220",
+        "v219",
+        "v217",
+        "v216",
+        "v215",
+        "v203"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 51
+    },
+    {
+      "handler": "0x2bdab0",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v104",
+        "v111",
+        "v114",
+        "v118",
+        "v133",
+        "v59",
+        "v68",
+        "v96",
+        "v98"
+      ],
+      "free_variables_after": [
+        "v104",
+        "v111",
+        "v114",
+        "v118",
+        "v133",
+        "v59",
+        "v68",
+        "v96",
+        "v98"
+      ],
+      "inlined": [],
+      "skipped": [],
+      "ast_nodes_after": 26
+    },
+    {
+      "handler": "0x2c397c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v127"
+      ],
+      "free_variables_after": [
+        "v130",
+        "v133",
+        "v137",
+        "v138",
+        "v142",
+        "v36",
+        "v44",
+        "v72",
+        "v74",
+        "v77",
+        "v79",
+        "v81"
+      ],
+      "inlined": [
+        "v127",
+        "v124",
+        "v123",
+        "v121",
+        "v119",
+        "v114",
+        "v110",
+        "v105",
+        "v99",
+        "v98",
+        "v96",
+        "v95",
+        "v83"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 62
+    },
+    {
+      "handler": "0x2dffac",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v118",
+        "v120",
+        "v121",
+        "v68",
+        "v73",
+        "v75",
+        "v88",
+        "v90"
+      ],
+      "free_variables_after": [
+        "v10",
+        "v114",
+        "v118",
+        "v120",
+        "v121",
+        "v59",
+        "v60",
+        "v64",
+        "v68"
+      ],
+      "inlined": [
+        "v90",
+        "v88",
+        "v75",
+        "v73"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 59
+    },
+    {
+      "handler": "0x2e0d58",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v131",
+        "v133",
+        "v134",
+        "v158",
+        "v169",
+        "v171",
+        "v173",
+        "v205"
+      ],
+      "free_variables_after": [
+        "v129",
+        "v130",
+        "v131",
+        "v133",
+        "v134",
+        "v158",
+        "v205"
+      ],
+      "inlined": [
+        "v173",
+        "v171",
+        "v170",
+        "v169"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 38
+    },
+    {
+      "handler": "0x2e6390",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v1047",
+        "v1087",
+        "v1098",
+        "v1113",
+        "v1135",
+        "v894",
+        "v898",
+        "v901",
+        "v903",
+        "v904"
+      ],
+      "free_variables_after": [
+        "v1047",
+        "v1087",
+        "v1098",
+        "v1112",
+        "v1113",
+        "v1118",
+        "v1134",
+        "v1135"
+      ],
+      "inlined": [
+        "v904",
+        "v903",
+        "v901",
+        "v900",
+        "v898",
+        "v896",
+        "v894",
+        "v892"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 49
+    },
+    {
+      "handler": "0x2f0774",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v631",
+        "v633",
+        "v634",
+        "v635"
+      ],
+      "free_variables_after": [
+        "v576",
+        "v588",
+        "v708",
+        "v721",
+        "v731",
+        "v732",
+        "v733"
+      ],
+      "inlined": [
+        "v635",
+        "v634",
+        "v633",
+        "v631",
+        "v629",
+        "v628",
+        "v627",
+        "v622",
+        "v619"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 32
+    },
+    {
+      "handler": "0x2f87ec",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v102",
+        "v105",
+        "v150",
+        "v154",
+        "v156",
+        "v165",
+        "v52",
+        "v92",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v102",
+        "v105",
+        "v165",
+        "v50",
+        "v52",
+        "v92",
+        "v99"
+      ],
+      "inlined": [
+        "v156",
+        "v154",
+        "v152",
+        "v150"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 38
+    },
+    {
+      "handler": "0x3c330",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v108",
+        "v123",
+        "v128",
+        "v143",
+        "v149",
+        "v152",
+        "v155",
+        "v157",
+        "v93"
+      ],
+      "free_variables_after": [
+        "v166",
+        "v167",
+        "v168",
+        "v169",
+        "v171",
+        "v174",
+        "v178",
+        "v37",
+        "v87",
+        "v89",
+        "v93"
+      ],
+      "inlined": [
+        "v157",
+        "v155",
+        "v152",
+        "v149",
+        "v146",
+        "v143",
+        "v141",
+        "v128",
+        "v124",
+        "v123",
+        "v113",
+        "v109",
+        "v108",
+        "v107",
+        "v104",
+        "v98"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 65
+    },
+    {
+      "handler": "0x4e7f0",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v35",
+        "v36",
+        "v61",
+        "v62",
+        "v67",
+        "v70",
+        "v73",
+        "v75",
+        "v77",
+        "v82"
+      ],
+      "free_variables_after": [
+        "v12",
+        "v19",
+        "v2",
+        "v23",
+        "v26",
+        "v27",
+        "v35",
+        "v36",
+        "v44",
+        "v45",
+        "v82"
+      ],
+      "inlined": [
+        "v77",
+        "v75",
+        "v73",
+        "v72",
+        "v70",
+        "v68",
+        "v67",
+        "v62",
+        "v61",
+        "v56",
+        "v52"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 64
+    },
+    {
+      "handler": "0x74164",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v235",
+        "v268",
+        "v269",
+        "v272",
+        "v275",
+        "v295",
+        "v296",
+        "v300",
+        "v306"
+      ],
+      "free_variables_after": [
+        "v235",
+        "v237",
+        "v238",
+        "v295",
+        "v296",
+        "v300",
+        "v306",
+        "v4"
+      ],
+      "inlined": [
+        "v275",
+        "v272",
+        "v270",
+        "v269",
+        "v268",
+        "v266",
+        "v265",
+        "v263",
+        "v261",
+        "v254",
+        "v251",
+        "v248",
+        "v247",
+        "v246",
+        "v243"
+      ],
+      "skipped": [
+        [
+          "v238",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 103
+    },
+    {
+      "handler": "0xdb5fc",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v105",
+        "v110",
+        "v128",
+        "v131",
+        "v136",
+        "v138",
+        "v155",
+        "v160",
+        "v165",
+        "v166",
+        "v167"
+      ],
+      "free_variables_after": [
+        "v105",
+        "v110",
+        "v117",
+        "v155",
+        "v160",
+        "v165",
+        "v166",
+        "v167"
+      ],
+      "inlined": [
+        "v138",
+        "v136",
+        "v133",
+        "v131",
+        "v129",
+        "v128"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 56
+    },
+    {
+      "handler": "0xeeba8",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v109"
+      ],
+      "free_variables_after": [
+        "v114",
+        "v20",
+        "v38",
+        "v54",
+        "v65",
+        "v66",
+        "v67",
+        "v69"
+      ],
+      "inlined": [
+        "v109",
+        "v98",
+        "v96",
+        "v94",
+        "v91",
+        "v85",
+        "v84",
+        "v82",
+        "v70"
+      ],
+      "skipped": [
+        [
+          "v69",
+          "unsupported AST node: ArrayRef"
+        ]
+      ],
+      "ast_nodes_after": 48
+    },
+    {
+      "handler": "0xf408c",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v17",
+        "v22",
+        "v37",
+        "v56",
+        "v59",
+        "v61",
+        "v63",
+        "v66",
+        "v67"
+      ],
+      "free_variables_after": [
+        "v1",
+        "v17",
+        "v21",
+        "v22",
+        "v33",
+        "v37",
+        "v41",
+        "v43",
+        "v49"
+      ],
+      "inlined": [
+        "v67",
+        "v66",
+        "v63",
+        "v61",
+        "v59",
+        "v58",
+        "v56"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 63
+    },
+    {
+      "handler": "0xf8ea4",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v710"
+      ],
+      "free_variables_after": [
+        "v662",
+        "v664",
+        "v671",
+        "v694",
+        "v755",
+        "v756",
+        "v759"
+      ],
+      "inlined": [
+        "v710",
+        "v708",
+        "v707",
+        "v704",
+        "v702",
+        "v701",
+        "v699",
+        "v697",
+        "v696"
+      ],
+      "skipped": [],
+      "ast_nodes_after": 36
+    },
+    {
+      "handler": "0xfeecc",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v106",
+        "v110",
+        "v114",
+        "v115",
+        "v132",
+        "v133",
+        "v75"
+      ],
+      "free_variables_after": [
+        "v100",
+        "v132",
+        "v133",
+        "v50",
+        "v51",
+        "v75",
+        "v76",
+        "v90",
+        "v96"
+      ],
+      "inlined": [
+        "v115",
+        "v114",
+        "v110",
+        "v109",
+        "v106",
+        "v104",
+        "v102",
+        "v101"
+      ],
+      "skipped": [
+        [
+          "v100",
+          "unsupported AST node: FuncCall"
+        ]
+      ],
+      "ast_nodes_after": 56
+    },
+    {
+      "handler": "0xff9b0",
+      "status": "tail candidates processed",
+      "free_variables_before": [
+        "v122",
+        "v143",
+        "v146",
+        "v147",
+        "v158",
+        "v165",
+        "v197",
+        "v57",
+        "v99"
+      ],
+      "free_variables_after": [
+        "v122",
+        "v143",
+        "v146",
+        "v147",
+        "v158",
+        "v165",
+        "v197",
+        "v57",
+        "v99"
+      ],
+      "inlined": [],
+      "skipped": [],
+      "ast_nodes_after": 33
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x7ecec",
+  "source": "work/ida_decompile_stable/0x7ecec_0x7ecec.c",
+  "output": "work/proof_7ecec_pairs.json",
+  "target_inlines": [
+    "v38",
+    "v42",
+    "v43"
+  ],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": [
+    "v32",
+    "v35",
+    "v44"
+  ],
+  "common_bindings": {
+    "v30": "$delta",
+    "v4": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x3c7153e9c99b2683",
+      "bindings": {
+        "v33": 0,
+        "v40": 0,
+        "v41": 0,
+        "v24": 0
+      }
+    },
+    {
+      "state": "0xcdbc943ffea3c6d9",
+      "bindings": {
+        "v33": 1,
+        "v40": 1,
+        "v41": 1,
+        "v24": "bool"
+      }
+    },
+    {
+      "state": "0x841693f35493ed01",
+      "bindings": {
+        "v33": 1,
+        "v40": 1,
+        "v41": 0,
+        "v24": 0
+      }
+    },
+    {
+      "state": "0x70941905aba2d3c1",
+      "bindings": {
+        "v33": 1,
+        "v40": 0,
+        "v41": 0,
+        "v24": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+  "scope": "direct EOS SDK implementation classification only; nested helpers, callback delivery, and runtime raw-table dispatch may remain open",
+  "methods": [
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyMessageToServer",
+      "implementation": "0x996938",
+      "category": "EOS-local notification registry",
+      "evidence": "service+0x1C0",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyMessageToServer",
+      "implementation": "0x996d74",
+      "category": "EOS-local notification registry",
+      "evidence": "service+0x1C0",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyMessageToPeer",
+      "implementation": "0x99707c",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x18",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyMessageToPeer",
+      "implementation": "0x9974bc",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x18",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyPeerActionRequired",
+      "implementation": "0x99768c",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x28",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyPeerActionRequired",
+      "implementation": "0x997acc",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x28",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged",
+      "implementation": "0x997c9c",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x38",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged",
+      "implementation": "0x9980dc",
+      "category": "EOS-local notification registry",
+      "evidence": "*(service+0x300)+0x38",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyClientIntegrityViolated",
+      "implementation": "0x9982ac",
+      "category": "EOS-local notification registry",
+      "evidence": "service+0x1E0",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated",
+      "implementation": "0x9986e8",
+      "category": "EOS-local notification registry",
+      "evidence": "service+0x1E0",
+      "raw_libeac_mapping": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_PollStatus",
+      "implementation": "0x99ccf0",
+      "category": "EOS-local status/event processing",
+      "evidence": "sub_99D0F4",
+      "raw_libeac_mapping": "raw poll-like bridge +0x8 may be used elsewhere; direct relation unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetPersistentSetting",
+      "implementation": "0x99e828",
+      "category": "fixed status for API version 1",
+      "evidence": "sub_99B6B0",
+      "raw_libeac_mapping": "direct implementation returns 16 on version-1 branch"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_SetPersistentSetting",
+      "implementation": "0x99eabc",
+      "category": "fixed status for API version 1",
+      "evidence": "sub_99B6B0",
+      "raw_libeac_mapping": "direct implementation returns 16 on version-1 branch"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RegisterPeer",
+      "implementation": "0x99f4c0",
+      "category": "peer-subsystem setup and bookkeeping",
+      "evidence": "a1 + 752",
+      "raw_libeac_mapping": "nested helper effects and raw slot relation unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_UnregisterPeer",
+      "implementation": "0x9a012c",
+      "category": "peer-subsystem lookup/removal",
+      "evidence": "sub_9DD60C",
+      "raw_libeac_mapping": "uses service+0x300 peer subsystem and +0x48 registry offset"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ReceiveMessageFromPeer",
+      "implementation": "0x9a04e4",
+      "category": "peer-subsystem message handling",
+      "evidence": "sub_9A0784",
+      "raw_libeac_mapping": "helper validates peer/message state; raw slot relation unresolved"
+    }
+  ]
+}

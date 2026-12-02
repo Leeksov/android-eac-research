@@ -1,0 +1,3190 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "writes to synthetic context state between observed handler exits, under six offline seeds per literal input; no runtime reachability or universal bridge semantics proven",
+  "summary": {
+    "synthetic_runs": 6822,
+    "sequential_handler_links": 5778,
+    "links_with_changed_next_handler_input": 1077,
+    "changed_links_explained_by_full_bridge_write": 1077,
+    "context_pointer_changes_on_changed_links": 0,
+    "observed_bridge_state_writes": 3334,
+    "audited_bridge_sites": 18,
+    "audited_events_where_prior_exit_differs_from_bridge_entry": 556,
+    "audited_unpaired_entry_or_write_events": 12,
+    "audited_unpaired_bridge_writes": 0,
+    "audited_bridge_entries_without_site_write": 12,
+    "distinct_bridge_write_sites": 36,
+    "sites_causing_changed_next_handler_input": 18,
+    "sites_in_exact_thunk_store_catalogue": 0,
+    "sites_in_other_thunk_store_catalogue": 0,
+    "sites_with_ida_owner_function": 26,
+    "sites_with_paired_proofs_for_observed_inputs": 10,
+    "changed_links_at_sites_with_paired_proofs_for_observed_inputs": 758,
+    "sites_with_mixed_depth_proofs_for_observed_inputs": 1,
+    "sites_with_target_only_proofs_for_observed_inputs": 6,
+    "sites_with_exit_proofs_for_all_observed_inputs": 17,
+    "changed_links_at_sites_with_exit_proofs_for_all_observed_inputs": 1067
+  },
+  "sites": [
+    {
+      "pc": "0xcaa94",
+      "instruction_from_exact_elf": "stp x3, x4, [x0, #-0x10]!",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 104,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 7,
+      "observed_written_states": [
+        "0x0",
+        "0x2d3d854e061b9030",
+        "0x3f5082492d83a823",
+        "0x633a50eee0f9e038",
+        "0x8d723104f77383c1",
+        "0x8d88348a7eed8d14",
+        "0xf5cae3bf3729c619"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x0",
+        "0x2d3d854e061b9030",
+        "0x3f5082492d83a823",
+        "0x633a50eee0f9e038",
+        "0x8d723104f77383c1",
+        "0x8d88348a7eed8d14",
+        "0xf5cae3bf3729c619"
+      ],
+      "previous_handler_exit_states": [
+        "0x0",
+        "0x2d3d854e061b9030",
+        "0x3f5082492d83a823",
+        "0x633a50eee0f9e038",
+        "0x8d723104f77383c1",
+        "0x8d88348a7eed8d14",
+        "0xc4bcfb5e25738bcd",
+        "0xe68a3df08407eba9",
+        "0xf5cae3bf3729c619"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 12,
+      "predecessor_handlers": [
+        "0x607b8",
+        "0x7298c",
+        "0x1102ac",
+        "0x112068",
+        "0x1db2a8",
+        "0x1f4b0c",
+        "0x228850",
+        "0x255d80",
+        "0x25edd0",
+        "0x286de4",
+        "0x2f0774",
+        "0x2fae78"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x286de4",
+          "initial_literal": "0xdefc34e92f58c009",
+          "seed": 0,
+          "after_handler": "0x286de4",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x0",
+          "state_immediately_before_write": "0x0",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x286de4",
+          "initial_literal": "0xdefc34e92f58c009",
+          "seed": 1,
+          "after_handler": "0x286de4",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x0",
+          "state_immediately_before_write": "0x0",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x286de4",
+          "initial_literal": "0xdefc34e92f58c009",
+          "seed": 2,
+          "after_handler": "0x286de4",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x0",
+          "state_immediately_before_write": "0x0",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0xd9acc",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 12,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xb4a70"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x2a72d8ee27afa36f"
+      ],
+      "previous_handler_exit_states": [
+        "0x2a72d8ee27afa36f"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x120768",
+        "0x1db2a8"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xa3c8b9871841104f",
+          "seed": 0,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2a72d8ee27afa36f",
+          "state_immediately_before_write": "0x2a72d8ee27afa36f",
+          "written_state": "0xb4a70",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xa3c8b9871841104f",
+          "seed": 1,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2a72d8ee27afa36f",
+          "state_immediately_before_write": "0x2a72d8ee27afa36f",
+          "written_state": "0xb4a70",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xa3c8b9871841104f",
+          "seed": 2,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2a72d8ee27afa36f",
+          "state_immediately_before_write": "0x2a72d8ee27afa36f",
+          "written_state": "0xb4a70",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0xdb5f0",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0xdabd0",
+      "ida_owner_name": "sub_DABD0",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 72,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xc9961bccd3f955c1"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xa3e86ebcb1e01fea"
+      ],
+      "previous_handler_exit_states": [
+        "0xa3e86ebcb1e01fea"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x188a48"
+      ],
+      "successor_handlers": [
+        "0x188a48"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xa3e86ebcb1e01fea",
+          "written_state": "0xc9961bccd3f955c1",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xa3e86ebcb1e01fea",
+          "written_state": "0xc9961bccd3f955c1",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 3,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xa3e86ebcb1e01fea",
+          "written_state": "0xc9961bccd3f955c1",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        }
+      ]
+    },
+    {
+      "pc": "0xde84c",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0xddde8",
+      "ida_owner_name": "sub_DDDE8",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-ddde8-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-ddde8-low.json",
+        "libeac-proof-bridge-ddde8-high.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-ddde8-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-ddde8-low.json",
+        "libeac-proof-bridge-ddde8-high.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 264,
+      "links_with_changed_next_handler_input_attributed_here": 264,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x2e6487ca86235db9",
+        "0x7f8fb95a17990bcf"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "previous_handler_exit_states": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "actual_bridge_entry_states": [
+        "0xabc3d364782a73d7",
+        "0xdde3d44b110faf07"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 4,
+      "predecessor_handlers": [
+        "0xe7e8c",
+        "0x172888",
+        "0x19b2c4",
+        "0x2f4a94"
+      ],
+      "successor_handlers": [
+        "0x182018"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2f4a94",
+          "initial_literal": "0x3ac46f9bdce99693",
+          "seed": 0,
+          "after_handler": "0x2f4a94",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdde3d44b110faf07",
+          "state_immediately_before_write": "0xdde3d44b110faf07",
+          "written_state": "0x7f8fb95a17990bcf",
+          "size": 8,
+          "next_handler": "0x182018",
+          "next_handler_input_state": "0x7f8fb95a17990bcf"
+        },
+        {
+          "initial_handler": "0x2f4a94",
+          "initial_literal": "0x3ac46f9bdce99693",
+          "seed": 0,
+          "after_handler": "0xe7e8c",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xdde3d44b110faf07",
+          "state_immediately_before_write": "0xdde3d44b110faf07",
+          "written_state": "0x7f8fb95a17990bcf",
+          "size": 8,
+          "next_handler": "0x182018",
+          "next_handler_input_state": "0x7f8fb95a17990bcf"
+        },
+        {
+          "initial_handler": "0x2f4a94",
+          "initial_literal": "0x3ac46f9bdce99693",
+          "seed": 0,
+          "after_handler": "0xe7e8c",
+          "after_transition_index": 4,
+          "previous_handler_exit_state": "0xdde3d44b110faf07",
+          "state_immediately_before_write": "0xdde3d44b110faf07",
+          "written_state": "0x7f8fb95a17990bcf",
+          "size": 8,
+          "next_handler": "0x182018",
+          "next_handler_input_state": "0x7f8fb95a17990bcf"
+        }
+      ]
+    },
+    {
+      "pc": "0xdfe6c",
+      "instruction_from_exact_elf": "str x9, [x20, #0x310]",
+      "ida_owner_function": "0xde858",
+      "ida_owner_name": "sub_DE858",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-de858-targets.md",
+      "exit_proof_report": "libeac-bridge-de858-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-de858-targets.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 6,
+      "links_with_changed_next_handler_input_attributed_here": 6,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xf4328bed400581d3"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x987c4eb11b69b72f"
+      ],
+      "previous_handler_exit_states": [
+        "0x987c4eb11b69b72f"
+      ],
+      "actual_bridge_entry_states": [
+        "0x987c4eb11b69b72f"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0xfde8c"
+      ],
+      "successor_handlers": [
+        "0x229214"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0xfde8c",
+          "initial_literal": "0x200a7986dc06e2f3",
+          "seed": 0,
+          "after_handler": "0xfde8c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x987c4eb11b69b72f",
+          "state_immediately_before_write": "0x987c4eb11b69b72f",
+          "written_state": "0xf4328bed400581d3",
+          "size": 8,
+          "next_handler": "0x229214",
+          "next_handler_input_state": "0xf4328bed400581d3"
+        },
+        {
+          "initial_handler": "0xfde8c",
+          "initial_literal": "0x200a7986dc06e2f3",
+          "seed": 1,
+          "after_handler": "0xfde8c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x987c4eb11b69b72f",
+          "state_immediately_before_write": "0x987c4eb11b69b72f",
+          "written_state": "0xf4328bed400581d3",
+          "size": 8,
+          "next_handler": "0x229214",
+          "next_handler_input_state": "0xf4328bed400581d3"
+        },
+        {
+          "initial_handler": "0xfde8c",
+          "initial_literal": "0x200a7986dc06e2f3",
+          "seed": 2,
+          "after_handler": "0xfde8c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x987c4eb11b69b72f",
+          "state_immediately_before_write": "0x987c4eb11b69b72f",
+          "written_state": "0xf4328bed400581d3",
+          "size": 8,
+          "next_handler": "0x229214",
+          "next_handler_input_state": "0xf4328bed400581d3"
+        }
+      ]
+    },
+    {
+      "pc": "0xe4eb4",
+      "instruction_from_exact_elf": "str x8, [x7, #0x310]",
+      "ida_owner_function": "0xdfe78",
+      "ida_owner_name": "sub_DFE78",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-dfe78-targets.md",
+      "exit_proof_report": "libeac-bridge-dfe78-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-dfe78-targets.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 96,
+      "links_with_changed_next_handler_input_attributed_here": 6,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0xfba833c536f3c24d",
+        "0xffc24fabd6d0da09"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x648fc7947108bec1",
+        "0xf4fb47bda3d75efb"
+      ],
+      "previous_handler_exit_states": [
+        "0x648fc7947108bec1",
+        "0xffc24fabd6d0da09"
+      ],
+      "actual_bridge_entry_states": [
+        "0x648fc7947108bec1",
+        "0xf4fb47bda3d75efb"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 90,
+      "unpaired_bridge_entry_or_write_events": 6,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 6,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0xe9dc8",
+        "0x10b400"
+      ],
+      "successor_handlers": [
+        "0x2056d0"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xf4fb47bda3d75efb",
+          "written_state": "0xffc24fabd6d0da09",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xf4fb47bda3d75efb",
+          "written_state": "0xffc24fabd6d0da09",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xf4fb47bda3d75efb",
+          "written_state": "0xffc24fabd6d0da09",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0xe6734",
+      "instruction_from_exact_elf": "str x9, [x20, #0x310]",
+      "ida_owner_function": "0xe4ec4",
+      "ida_owner_name": "sub_E4EC4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-e4ec4-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-e4ec4-low.json",
+        "libeac-proof-bridge-e4ec4-high.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-e4ec4-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-e4ec4-low.json",
+        "libeac-proof-bridge-e4ec4-high.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 198,
+      "links_with_changed_next_handler_input_attributed_here": 198,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x3d99b385d75d91f7",
+        "0x4d2793f8277e51fb"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05"
+      ],
+      "previous_handler_exit_states": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05",
+        "0xe7e529ad94812dad"
+      ],
+      "actual_bridge_entry_states": [
+        "0x23060d93a2f7e195",
+        "0xd3affef6ac109c05"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 174,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 5,
+      "predecessor_handlers": [
+        "0x1dd8ac",
+        "0x289eb4",
+        "0x29b46c",
+        "0x2be674",
+        "0x2cec14"
+      ],
+      "successor_handlers": [
+        "0xf683c",
+        "0x2cec14"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2be674",
+          "initial_literal": "0x1844ce75e4cd762d",
+          "seed": 0,
+          "after_handler": "0x2be674",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x23060d93a2f7e195",
+          "state_immediately_before_write": "0x23060d93a2f7e195",
+          "written_state": "0x4d2793f8277e51fb",
+          "size": 8,
+          "next_handler": "0xf683c",
+          "next_handler_input_state": "0x4d2793f8277e51fb"
+        },
+        {
+          "initial_handler": "0x2be674",
+          "initial_literal": "0x1844ce75e4cd762d",
+          "seed": 1,
+          "after_handler": "0x2be674",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x23060d93a2f7e195",
+          "state_immediately_before_write": "0x23060d93a2f7e195",
+          "written_state": "0x4d2793f8277e51fb",
+          "size": 8,
+          "next_handler": "0xf683c",
+          "next_handler_input_state": "0x4d2793f8277e51fb"
+        },
+        {
+          "initial_handler": "0x2be674",
+          "initial_literal": "0x1844ce75e4cd762d",
+          "seed": 2,
+          "after_handler": "0x2be674",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x23060d93a2f7e195",
+          "state_immediately_before_write": "0x23060d93a2f7e195",
+          "written_state": "0x4d2793f8277e51fb",
+          "size": 8,
+          "next_handler": "0xf683c",
+          "next_handler_input_state": "0x4d2793f8277e51fb"
+        }
+      ]
+    },
+    {
+      "pc": "0x1169d8",
+      "instruction_from_exact_elf": "str x8, [x2, #0x310]",
+      "ida_owner_function": "0x11470c",
+      "ida_owner_name": "sub_11470C",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-11470c-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-11470c-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-11470c-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-11470c-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 6,
+      "links_with_changed_next_handler_input_attributed_here": 6,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xca1df97017470257"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xc08c9f58111afc73"
+      ],
+      "previous_handler_exit_states": [
+        "0xc08c9f58111afc73"
+      ],
+      "actual_bridge_entry_states": [
+        "0xc08c9f58111afc73"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x258f64"
+      ],
+      "successor_handlers": [
+        "0x213dd0"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x258f64",
+          "initial_literal": "0x79cb5ec7bea07567",
+          "seed": 0,
+          "after_handler": "0x258f64",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xc08c9f58111afc73",
+          "state_immediately_before_write": "0xc08c9f58111afc73",
+          "written_state": "0xca1df97017470257",
+          "size": 8,
+          "next_handler": "0x213dd0",
+          "next_handler_input_state": "0xca1df97017470257"
+        },
+        {
+          "initial_handler": "0x258f64",
+          "initial_literal": "0x79cb5ec7bea07567",
+          "seed": 1,
+          "after_handler": "0x258f64",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xc08c9f58111afc73",
+          "state_immediately_before_write": "0xc08c9f58111afc73",
+          "written_state": "0xca1df97017470257",
+          "size": 8,
+          "next_handler": "0x213dd0",
+          "next_handler_input_state": "0xca1df97017470257"
+        },
+        {
+          "initial_handler": "0x258f64",
+          "initial_literal": "0x79cb5ec7bea07567",
+          "seed": 2,
+          "after_handler": "0x258f64",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xc08c9f58111afc73",
+          "state_immediately_before_write": "0xc08c9f58111afc73",
+          "written_state": "0xca1df97017470257",
+          "size": 8,
+          "next_handler": "0x213dd0",
+          "next_handler_input_state": "0xca1df97017470257"
+        }
+      ]
+    },
+    {
+      "pc": "0x13249c",
+      "instruction_from_exact_elf": "str x8, [x30, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 36,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 3,
+      "observed_written_states": [
+        "0x40abc",
+        "0x458c4",
+        "0xb4a50"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x46dfaa64a0121793",
+        "0x621699a3016243fd",
+        "0x9091714801056f1d"
+      ],
+      "previous_handler_exit_states": [
+        "0x46dfaa64a0121793",
+        "0x621699a3016243fd",
+        "0x9091714801056f1d"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 3,
+      "predecessor_handlers": [
+        "0x10dbe8",
+        "0x17b03c",
+        "0x193c00"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x1bf970",
+          "initial_literal": "0x51f1c330bae2f8ff",
+          "seed": 0,
+          "after_handler": "0x193c00",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x621699a3016243fd",
+          "state_immediately_before_write": "0x621699a3016243fd",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1bf970",
+          "initial_literal": "0x51f1c330bae2f8ff",
+          "seed": 1,
+          "after_handler": "0x193c00",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x621699a3016243fd",
+          "state_immediately_before_write": "0x621699a3016243fd",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1bf970",
+          "initial_literal": "0x51f1c330bae2f8ff",
+          "seed": 2,
+          "after_handler": "0x193c00",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x621699a3016243fd",
+          "state_immediately_before_write": "0x621699a3016243fd",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x138e98",
+      "instruction_from_exact_elf": "str x8, [x3, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 6,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xfe7db1d7906e7705"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xdb84cab8e53471e5"
+      ],
+      "previous_handler_exit_states": [
+        "0xdb84cab8e53471e5"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x107554"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 0,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xdb84cab8e53471e5",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 1,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xdb84cab8e53471e5",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 2,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xdb84cab8e53471e5",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x1489c8",
+      "instruction_from_exact_elf": "str x8, [x3, #0x310]",
+      "ida_owner_function": "0x1478b4",
+      "ida_owner_name": "sub_1478B4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-1478b4-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-1478b4-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-1478b4-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-1478b4-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 12,
+      "links_with_changed_next_handler_input_attributed_here": 6,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xa570657bf72e7f9f"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "previous_handler_exit_states": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "actual_bridge_entry_states": [
+        "0x10c512b52a278ae9",
+        "0x94e4296284a4d207"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x2631c0"
+      ],
+      "successor_handlers": [
+        "0x1b5bf0"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x1ef71c",
+          "initial_literal": "0xc4c269f31c2c3289",
+          "seed": 0,
+          "after_handler": "0x2631c0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x94e4296284a4d207",
+          "state_immediately_before_write": "0x94e4296284a4d207",
+          "written_state": "0xa570657bf72e7f9f",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1ef71c",
+          "initial_literal": "0xc4c269f31c2c3289",
+          "seed": 1,
+          "after_handler": "0x2631c0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x94e4296284a4d207",
+          "state_immediately_before_write": "0x94e4296284a4d207",
+          "written_state": "0xa570657bf72e7f9f",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1ef71c",
+          "initial_literal": "0xc4c269f31c2c3289",
+          "seed": 2,
+          "after_handler": "0x2631c0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x94e4296284a4d207",
+          "state_immediately_before_write": "0x94e4296284a4d207",
+          "written_state": "0xa570657bf72e7f9f",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x154624",
+      "instruction_from_exact_elf": "str x8, [x4, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 38,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x410a0",
+        "0x216ae1e042f2b129"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x6af3e56d8ec745e7",
+        "0xbf8e7be7236b1491"
+      ],
+      "previous_handler_exit_states": [
+        "0x6af3e56d8ec745e7",
+        "0xbf8e7be7236b1491"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 4,
+      "predecessor_handlers": [
+        "0x3e3b8",
+        "0x112a7c",
+        "0x16c0d8",
+        "0x17b03c"
+      ],
+      "successor_handlers": [
+        "0x193c00"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x1f7fd4",
+          "initial_literal": "0x78b3a454ad4a07cb",
+          "seed": 0,
+          "after_handler": "0x17b03c",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0x6af3e56d8ec745e7",
+          "state_immediately_before_write": "0x6af3e56d8ec745e7",
+          "written_state": "0x410a0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1f7fd4",
+          "initial_literal": "0x78b3a454ad4a07cb",
+          "seed": 2,
+          "after_handler": "0x17b03c",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0x6af3e56d8ec745e7",
+          "state_immediately_before_write": "0x6af3e56d8ec745e7",
+          "written_state": "0x410a0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x112a7c",
+          "initial_literal": "0x22eb26bc9a69c1a7",
+          "seed": 0,
+          "after_handler": "0x112a7c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x6af3e56d8ec745e7",
+          "state_immediately_before_write": "0x6af3e56d8ec745e7",
+          "written_state": "0x410a0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x160578",
+      "instruction_from_exact_elf": "str x8, [x29, #0x310]",
+      "ida_owner_function": "0x15e750",
+      "ida_owner_name": "sub_15E750",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 10,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xb0"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xa6d631c38b202b13"
+      ],
+      "previous_handler_exit_states": [
+        "0xa6d631c38b202b13"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x3d760",
+        "0x124120"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x124120",
+          "initial_literal": "0xe54f68f982200715",
+          "seed": 0,
+          "after_handler": "0x124120",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xa6d631c38b202b13",
+          "state_immediately_before_write": "0xa6d631c38b202b13",
+          "written_state": "0xb0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x124120",
+          "initial_literal": "0xe54f68f982200715",
+          "seed": 2,
+          "after_handler": "0x124120",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xa6d631c38b202b13",
+          "state_immediately_before_write": "0xa6d631c38b202b13",
+          "written_state": "0xb0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x124120",
+          "initial_literal": "0xe54f68f982200715",
+          "seed": 3,
+          "after_handler": "0x124120",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xa6d631c38b202b13",
+          "state_immediately_before_write": "0xa6d631c38b202b13",
+          "written_state": "0xb0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x1629e4",
+      "instruction_from_exact_elf": "str x8, [x23, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 26,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x0",
+        "0xe68a3df08407eba9"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xc4bcfb5e25738bcd",
+        "0xe68a3df08407eba9"
+      ],
+      "previous_handler_exit_states": [
+        "0xc4bcfb5e25738bcd",
+        "0xe68a3df08407eba9"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 3,
+      "predecessor_handlers": [
+        "0x1db2a8",
+        "0x228850",
+        "0x2f0774"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xd3488f495eaac94f",
+          "seed": 0,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xe68a3df08407eba9",
+          "state_immediately_before_write": "0xe68a3df08407eba9",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xd3488f495eaac94f",
+          "seed": 1,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xe68a3df08407eba9",
+          "state_immediately_before_write": "0xe68a3df08407eba9",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1db2a8",
+          "initial_literal": "0xd3488f495eaac94f",
+          "seed": 2,
+          "after_handler": "0x1db2a8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xe68a3df08407eba9",
+          "state_immediately_before_write": "0xe68a3df08407eba9",
+          "written_state": "0x0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x16f250",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 88,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xdf279cdc9910e687"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xa79e485ac740265f"
+      ],
+      "previous_handler_exit_states": [
+        "0xa79e485ac740265f"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 4,
+      "predecessor_handlers": [
+        "0x19c4f0",
+        "0x1a1fe4",
+        "0x1b8400",
+        "0x2d3970"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 0,
+          "after_handler": "0x1b8400",
+          "after_transition_index": 5,
+          "previous_handler_exit_state": "0xa79e485ac740265f",
+          "state_immediately_before_write": "0xa79e485ac740265f",
+          "written_state": "0xdf279cdc9910e687",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 1,
+          "after_handler": "0x1b8400",
+          "after_transition_index": 5,
+          "previous_handler_exit_state": "0xa79e485ac740265f",
+          "state_immediately_before_write": "0xa79e485ac740265f",
+          "written_state": "0xdf279cdc9910e687",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 2,
+          "after_handler": "0x1b8400",
+          "after_transition_index": 5,
+          "previous_handler_exit_state": "0xa79e485ac740265f",
+          "state_immediately_before_write": "0xa79e485ac740265f",
+          "written_state": "0xdf279cdc9910e687",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x172878",
+      "instruction_from_exact_elf": "str x8, [x5, #0x310]",
+      "ida_owner_function": "0x170424",
+      "ida_owner_name": "sub_170424",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 6,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xd2d1f68cdd2682f7"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x96e728d0a08aff45"
+      ],
+      "previous_handler_exit_states": [
+        "0x96e728d0a08aff45"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x28a8dc"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 0,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0x96e728d0a08aff45",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 1,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0x96e728d0a08aff45",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 2,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0x96e728d0a08aff45",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x18f8e0",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x18e8ac",
+      "ida_owner_name": "sub_18E8AC",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-18e8ac-targets.md",
+      "exit_proof_report": "libeac-bridge-18e8ac-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-18e8ac-targets.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 90,
+      "links_with_changed_next_handler_input_attributed_here": 90,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0x5b2cf68e8ddd145f"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xbfa93d5f433b8977"
+      ],
+      "previous_handler_exit_states": [
+        "0xbfa93d5f433b8977"
+      ],
+      "actual_bridge_entry_states": [
+        "0xbfa93d5f433b8977"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x22f4d8"
+      ],
+      "successor_handlers": [
+        "0x22f4d8"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x22f4d8",
+          "initial_literal": "0x9754ae771436b081",
+          "seed": 0,
+          "after_handler": "0x22f4d8",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xbfa93d5f433b8977",
+          "state_immediately_before_write": "0xbfa93d5f433b8977",
+          "written_state": "0x5b2cf68e8ddd145f",
+          "size": 8,
+          "next_handler": "0x22f4d8",
+          "next_handler_input_state": "0x5b2cf68e8ddd145f"
+        },
+        {
+          "initial_handler": "0x22f4d8",
+          "initial_literal": "0x9754ae771436b081",
+          "seed": 0,
+          "after_handler": "0x22f4d8",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xbfa93d5f433b8977",
+          "state_immediately_before_write": "0xbfa93d5f433b8977",
+          "written_state": "0x5b2cf68e8ddd145f",
+          "size": 8,
+          "next_handler": "0x22f4d8",
+          "next_handler_input_state": "0x5b2cf68e8ddd145f"
+        },
+        {
+          "initial_handler": "0x22f4d8",
+          "initial_literal": "0x9754ae771436b081",
+          "seed": 0,
+          "after_handler": "0x22f4d8",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xbfa93d5f433b8977",
+          "state_immediately_before_write": "0xbfa93d5f433b8977",
+          "written_state": "0x5b2cf68e8ddd145f",
+          "size": 8,
+          "next_handler": "0x22f4d8",
+          "next_handler_input_state": "0x5b2cf68e8ddd145f"
+        }
+      ]
+    },
+    {
+      "pc": "0x19fc44",
+      "instruction_from_exact_elf": "str x8, [x5, #0x310]",
+      "ida_owner_function": "0x19d4f4",
+      "ida_owner_name": "sub_19D4F4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 228,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xfe7db1d7906e7705"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xfe7db1d7906e7705"
+      ],
+      "previous_handler_exit_states": [
+        "0xdb84cab8e53471e5"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x107554"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 0,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xfe7db1d7906e7705",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 0,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xfe7db1d7906e7705",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x107554",
+          "initial_literal": "0xe77bfffa14dfc0a3",
+          "seed": 0,
+          "after_handler": "0x107554",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdb84cab8e53471e5",
+          "state_immediately_before_write": "0xfe7db1d7906e7705",
+          "written_state": "0xfe7db1d7906e7705",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x1ababc",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x1a9ac8",
+      "ida_owner_name": "sub_1A9AC8",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-1a9ac8-targets.md",
+      "exit_proof_report": "libeac-bridge-1a9ac8-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-1a9ac8-targets.json"
+      ],
+      "triage_report": "libeac-bridge-1a9ac8-triage.md",
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 84,
+      "links_with_changed_next_handler_input_attributed_here": 72,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0xb4a50",
+        "0xe556dfd8f734c969"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x8af57acc31bea2b7",
+        "0xea332789123694c3"
+      ],
+      "previous_handler_exit_states": [
+        "0x8af57acc31bea2b7",
+        "0xa3e86ebcb1e01fea",
+        "0xea332789123694c3"
+      ],
+      "actual_bridge_entry_states": [
+        "0x8af57acc31bea2b7",
+        "0xea332789123694c3"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 72,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 3,
+      "predecessor_handlers": [
+        "0x102010",
+        "0x188a48",
+        "0x2fae78"
+      ],
+      "successor_handlers": [
+        "0x188a48"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x102010",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xea332789123694c3",
+          "state_immediately_before_write": "0xea332789123694c3",
+          "written_state": "0xe556dfd8f734c969",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xea332789123694c3",
+          "written_state": "0xe556dfd8f734c969",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xea332789123694c3",
+          "written_state": "0xe556dfd8f734c969",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        }
+      ]
+    },
+    {
+      "pc": "0x1b33d0",
+      "instruction_from_exact_elf": "str x8, [x24, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 222,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xd2d1f68cdd2682f7"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xd2d1f68cdd2682f7"
+      ],
+      "previous_handler_exit_states": [
+        "0x96e728d0a08aff45"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x28a8dc"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 0,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0xd2d1f68cdd2682f7",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 0,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0xd2d1f68cdd2682f7",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x28a8dc",
+          "initial_literal": "0xc65d816ada0b4731",
+          "seed": 0,
+          "after_handler": "0x28a8dc",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x96e728d0a08aff45",
+          "state_immediately_before_write": "0xd2d1f68cdd2682f7",
+          "written_state": "0xd2d1f68cdd2682f7",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x1b4784",
+      "instruction_from_exact_elf": "str x9, [x20, #0x310]",
+      "ida_owner_function": "0x1b3a08",
+      "ida_owner_name": "sub_1B3A08",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-1b3a08-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-1b3a08-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-1b3a08-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-1b3a08-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 192,
+      "links_with_changed_next_handler_input_attributed_here": 192,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x407c125813e67d63",
+        "0xd6fb682db2ff4d41"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9"
+      ],
+      "previous_handler_exit_states": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9",
+        "0xca27baee42910fff"
+      ],
+      "actual_bridge_entry_states": [
+        "0x25704d6ba4bbfcc7",
+        "0x515d38e151bfafa9"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 168,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 4,
+      "predecessor_handlers": [
+        "0x10f7c0",
+        "0x158d94",
+        "0x1e33b8",
+        "0x2addb0"
+      ],
+      "successor_handlers": [
+        "0x10f7c0",
+        "0x1e33b8"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2addb0",
+          "initial_literal": "0x1d620345d689a1bb",
+          "seed": 0,
+          "after_handler": "0x2addb0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x25704d6ba4bbfcc7",
+          "state_immediately_before_write": "0x25704d6ba4bbfcc7",
+          "written_state": "0xd6fb682db2ff4d41",
+          "size": 8,
+          "next_handler": "0x1e33b8",
+          "next_handler_input_state": "0xd6fb682db2ff4d41"
+        },
+        {
+          "initial_handler": "0x2addb0",
+          "initial_literal": "0x1d620345d689a1bb",
+          "seed": 1,
+          "after_handler": "0x2addb0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x25704d6ba4bbfcc7",
+          "state_immediately_before_write": "0x25704d6ba4bbfcc7",
+          "written_state": "0xd6fb682db2ff4d41",
+          "size": 8,
+          "next_handler": "0x1e33b8",
+          "next_handler_input_state": "0xd6fb682db2ff4d41"
+        },
+        {
+          "initial_handler": "0x2addb0",
+          "initial_literal": "0x1d620345d689a1bb",
+          "seed": 2,
+          "after_handler": "0x2addb0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x25704d6ba4bbfcc7",
+          "state_immediately_before_write": "0x25704d6ba4bbfcc7",
+          "written_state": "0xd6fb682db2ff4d41",
+          "size": 8,
+          "next_handler": "0x1e33b8",
+          "next_handler_input_state": "0xd6fb682db2ff4d41"
+        }
+      ]
+    },
+    {
+      "pc": "0x1ba560",
+      "instruction_from_exact_elf": "str x9, [x25, #0x310]",
+      "ida_owner_function": "0x1b934c",
+      "ida_owner_name": "sub_1B934C",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 96,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xf4fb47bda3d75efb"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xffc24fabd6d0da09"
+      ],
+      "previous_handler_exit_states": [
+        "0xffc24fabd6d0da09"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x10b400"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xffc24fabd6d0da09",
+          "written_state": "0xf4fb47bda3d75efb",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xffc24fabd6d0da09",
+          "written_state": "0xf4fb47bda3d75efb",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x10b400",
+          "initial_literal": "0x59dbc1b9e5521223",
+          "seed": 0,
+          "after_handler": "0x10b400",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xffc24fabd6d0da09",
+          "state_immediately_before_write": "0xffc24fabd6d0da09",
+          "written_state": "0xf4fb47bda3d75efb",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x2012cc",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x2003f0",
+      "ida_owner_name": "sub_2003F0",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-2003f0-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-2003f0-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-2003f0-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-2003f0-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 10,
+      "links_with_changed_next_handler_input_attributed_here": 10,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x494bcfd4f9a5c08b",
+        "0xc9192aa776c6afb3"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "previous_handler_exit_states": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "actual_bridge_entry_states": [
+        "0x2df977ce9f9308c9",
+        "0xdf4d825a02828e89"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0xff9b0",
+        "0x240060"
+      ],
+      "successor_handlers": [
+        "0x240060"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0xff9b0",
+          "initial_literal": "0x5da4fceaeb99b3f5",
+          "seed": 0,
+          "after_handler": "0xff9b0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdf4d825a02828e89",
+          "state_immediately_before_write": "0xdf4d825a02828e89",
+          "written_state": "0x494bcfd4f9a5c08b",
+          "size": 8,
+          "next_handler": "0x240060",
+          "next_handler_input_state": "0x494bcfd4f9a5c08b"
+        },
+        {
+          "initial_handler": "0xff9b0",
+          "initial_literal": "0x5da4fceaeb99b3f5",
+          "seed": 2,
+          "after_handler": "0xff9b0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdf4d825a02828e89",
+          "state_immediately_before_write": "0xdf4d825a02828e89",
+          "written_state": "0x494bcfd4f9a5c08b",
+          "size": 8,
+          "next_handler": "0x240060",
+          "next_handler_input_state": "0x494bcfd4f9a5c08b"
+        },
+        {
+          "initial_handler": "0xff9b0",
+          "initial_literal": "0x5da4fceaeb99b3f5",
+          "seed": 3,
+          "after_handler": "0xff9b0",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xdf4d825a02828e89",
+          "state_immediately_before_write": "0xdf4d825a02828e89",
+          "written_state": "0x494bcfd4f9a5c08b",
+          "size": 8,
+          "next_handler": "0x240060",
+          "next_handler_input_state": "0x494bcfd4f9a5c08b"
+        }
+      ]
+    },
+    {
+      "pc": "0x21067c",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 168,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0x515d38e151bfafa9"
+      ],
+      "observed_states_immediately_before_write": [
+        "0xca27baee42910fff"
+      ],
+      "previous_handler_exit_states": [
+        "0xca27baee42910fff"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x10f7c0"
+      ],
+      "successor_handlers": [
+        "0x10f7c0"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x158d94",
+          "initial_literal": "0x12043a3242d3dfd5",
+          "seed": 0,
+          "after_handler": "0x10f7c0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xca27baee42910fff",
+          "state_immediately_before_write": "0xca27baee42910fff",
+          "written_state": "0x515d38e151bfafa9",
+          "size": 8,
+          "next_handler": "0x10f7c0",
+          "next_handler_input_state": "0x407c125813e67d63"
+        },
+        {
+          "initial_handler": "0x158d94",
+          "initial_literal": "0x12043a3242d3dfd5",
+          "seed": 0,
+          "after_handler": "0x10f7c0",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xca27baee42910fff",
+          "state_immediately_before_write": "0xca27baee42910fff",
+          "written_state": "0x515d38e151bfafa9",
+          "size": 8,
+          "next_handler": "0x10f7c0",
+          "next_handler_input_state": "0x407c125813e67d63"
+        },
+        {
+          "initial_handler": "0x158d94",
+          "initial_literal": "0x12043a3242d3dfd5",
+          "seed": 0,
+          "after_handler": "0x10f7c0",
+          "after_transition_index": 3,
+          "previous_handler_exit_state": "0xca27baee42910fff",
+          "state_immediately_before_write": "0xca27baee42910fff",
+          "written_state": "0x515d38e151bfafa9",
+          "size": 8,
+          "next_handler": "0x10f7c0",
+          "next_handler_input_state": "0x407c125813e67d63"
+        }
+      ]
+    },
+    {
+      "pc": "0x2134e4",
+      "instruction_from_exact_elf": "str x8, [x1, #0x310]",
+      "ida_owner_function": null,
+      "ida_owner_name": null,
+      "ida_owner_lookup_error": "Not a function",
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 100,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xb4a50"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x36f5809ebbf800ed",
+        "0xdf279cdc9910e687"
+      ],
+      "previous_handler_exit_states": [
+        "0x36f5809ebbf800ed",
+        "0xa79e485ac740265f",
+        "0xdf279cdc9910e687"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 6,
+      "predecessor_handlers": [
+        "0x19c4f0",
+        "0x1a1fe4",
+        "0x1a2aa8",
+        "0x1b8400",
+        "0x2c7598",
+        "0x2d3970"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x187280ad0bea01d7",
+          "seed": 0,
+          "after_handler": "0x2c7598",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x36f5809ebbf800ed",
+          "state_immediately_before_write": "0x36f5809ebbf800ed",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x187280ad0bea01d7",
+          "seed": 1,
+          "after_handler": "0x2c7598",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x36f5809ebbf800ed",
+          "state_immediately_before_write": "0x36f5809ebbf800ed",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x187280ad0bea01d7",
+          "seed": 2,
+          "after_handler": "0x2c7598",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x36f5809ebbf800ed",
+          "state_immediately_before_write": "0x36f5809ebbf800ed",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x21889c",
+      "instruction_from_exact_elf": "str x8, [x7, #0x310]",
+      "ida_owner_function": "0x216800",
+      "ida_owner_name": "sub_216800",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-216800-targets.md",
+      "exit_proof_report": "libeac-bridge-216800-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-216800-targets.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 26,
+      "links_with_changed_next_handler_input_attributed_here": 17,
+      "distinct_written_states": 4,
+      "observed_written_states": [
+        "0xb4aa0",
+        "0x10ccdd7a72b3859f",
+        "0x3f2342b3a5d3f6c3",
+        "0xa8ca27e40b36215f"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "previous_handler_exit_states": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "actual_bridge_entry_states": [
+        "0x236655b3971b938b",
+        "0x8b12325bbfd03d25",
+        "0xbc5259f60eddd0f5",
+        "0xdf18804618089355"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 5,
+      "predecessor_handlers": [
+        "0x13cfe0",
+        "0x195fd4",
+        "0x1bbb18",
+        "0x242470",
+        "0x2448dc"
+      ],
+      "successor_handlers": [
+        "0xfafdc",
+        "0x2372f0",
+        "0x292ee4"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x1e23a4",
+          "initial_literal": "0xb7ea9b17d174d061",
+          "seed": 1,
+          "after_handler": "0x13cfe0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xdf18804618089355",
+          "state_immediately_before_write": "0xdf18804618089355",
+          "written_state": "0xb4aa0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1e23a4",
+          "initial_literal": "0xb7ea9b17d174d061",
+          "seed": 4,
+          "after_handler": "0x13cfe0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xdf18804618089355",
+          "state_immediately_before_write": "0xdf18804618089355",
+          "written_state": "0xb4aa0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x1e23a4",
+          "initial_literal": "0xb7ea9b17d174d061",
+          "seed": 5,
+          "after_handler": "0x13cfe0",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xdf18804618089355",
+          "state_immediately_before_write": "0xdf18804618089355",
+          "written_state": "0xb4aa0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x2193ec",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x218914",
+      "ida_owner_name": "sub_218914",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-218914-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-218914-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-218914-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-218914-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 12,
+      "links_with_changed_next_handler_input_attributed_here": 12,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xd50a550bf7935c0f"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x216ae1e042f2b129"
+      ],
+      "previous_handler_exit_states": [
+        "0x216ae1e042f2b129",
+        "0xbf8e7be7236b1491"
+      ],
+      "actual_bridge_entry_states": [
+        "0x216ae1e042f2b129"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 6,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x112a7c",
+        "0x16c0d8"
+      ],
+      "successor_handlers": [
+        "0x193c00"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x112a7c",
+          "initial_literal": "0x9a07291e0975d8eb",
+          "seed": 0,
+          "after_handler": "0x112a7c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x216ae1e042f2b129",
+          "state_immediately_before_write": "0x216ae1e042f2b129",
+          "written_state": "0xd50a550bf7935c0f",
+          "size": 8,
+          "next_handler": "0x193c00",
+          "next_handler_input_state": "0xd50a550bf7935c0f"
+        },
+        {
+          "initial_handler": "0x112a7c",
+          "initial_literal": "0x9a07291e0975d8eb",
+          "seed": 1,
+          "after_handler": "0x112a7c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x216ae1e042f2b129",
+          "state_immediately_before_write": "0x216ae1e042f2b129",
+          "written_state": "0xd50a550bf7935c0f",
+          "size": 8,
+          "next_handler": "0x193c00",
+          "next_handler_input_state": "0xd50a550bf7935c0f"
+        },
+        {
+          "initial_handler": "0x112a7c",
+          "initial_literal": "0x9a07291e0975d8eb",
+          "seed": 2,
+          "after_handler": "0x112a7c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x216ae1e042f2b129",
+          "state_immediately_before_write": "0x216ae1e042f2b129",
+          "written_state": "0xd50a550bf7935c0f",
+          "size": 8,
+          "next_handler": "0x193c00",
+          "next_handler_input_state": "0xd50a550bf7935c0f"
+        }
+      ]
+    },
+    {
+      "pc": "0x224b98",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x2225f8",
+      "ida_owner_name": "sub_2225F8",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": "libeac-bridge-2225f8-triage.md",
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 10,
+      "links_with_changed_next_handler_input_attributed_here": 10,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0x9475de17f68762c1"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x2ef4bccb21a6c373"
+      ],
+      "previous_handler_exit_states": [
+        "0x2ef4bccb21a6c373"
+      ],
+      "actual_bridge_entry_states": [
+        "0x2ef4bccb21a6c373"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x142e08",
+        "0x1eac84"
+      ],
+      "successor_handlers": [
+        "0x1eac84"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x1eac84",
+          "initial_literal": "0x28e70d2e6b941cd5",
+          "seed": 0,
+          "after_handler": "0x1eac84",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2ef4bccb21a6c373",
+          "state_immediately_before_write": "0x2ef4bccb21a6c373",
+          "written_state": "0x9475de17f68762c1",
+          "size": 8,
+          "next_handler": "0x1eac84",
+          "next_handler_input_state": "0x9475de17f68762c1"
+        },
+        {
+          "initial_handler": "0x1eac84",
+          "initial_literal": "0x28e70d2e6b941cd5",
+          "seed": 1,
+          "after_handler": "0x1eac84",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2ef4bccb21a6c373",
+          "state_immediately_before_write": "0x2ef4bccb21a6c373",
+          "written_state": "0x9475de17f68762c1",
+          "size": 8,
+          "next_handler": "0x1eac84",
+          "next_handler_input_state": "0x9475de17f68762c1"
+        },
+        {
+          "initial_handler": "0x1eac84",
+          "initial_literal": "0x28e70d2e6b941cd5",
+          "seed": 2,
+          "after_handler": "0x1eac84",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0x2ef4bccb21a6c373",
+          "state_immediately_before_write": "0x2ef4bccb21a6c373",
+          "written_state": "0x9475de17f68762c1",
+          "size": 8,
+          "next_handler": "0x1eac84",
+          "next_handler_input_state": "0x9475de17f68762c1"
+        }
+      ]
+    },
+    {
+      "pc": "0x22f28c",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x22de74",
+      "ida_owner_name": "sub_22DE74",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": "libeac-bridge-22de74-targets.md",
+      "exit_proof_report": "libeac-bridge-22de74-targets.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-22de74-targets.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 24,
+      "links_with_changed_next_handler_input_attributed_here": 18,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x72980",
+        "0xe0edc2442cf19e55"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "previous_handler_exit_states": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "actual_bridge_entry_states": [
+        "0x5a87f9a9592c30bd",
+        "0xe1d3e5725be39289"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x107554",
+        "0x16f25c"
+      ],
+      "successor_handlers": [
+        "0x2c18c8"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2754ac",
+          "initial_literal": "0xebf4e7696e8d5b1d",
+          "seed": 0,
+          "after_handler": "0x107554",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xe1d3e5725be39289",
+          "state_immediately_before_write": "0xe1d3e5725be39289",
+          "written_state": "0x72980",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2754ac",
+          "initial_literal": "0xebf4e7696e8d5b1d",
+          "seed": 1,
+          "after_handler": "0x107554",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xe1d3e5725be39289",
+          "state_immediately_before_write": "0xe1d3e5725be39289",
+          "written_state": "0x72980",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x2754ac",
+          "initial_literal": "0xebf4e7696e8d5b1d",
+          "seed": 2,
+          "after_handler": "0x107554",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xe1d3e5725be39289",
+          "state_immediately_before_write": "0xe1d3e5725be39289",
+          "written_state": "0x72980",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x2423d4",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x2412a4",
+      "ida_owner_name": "sub_2412A4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-2412a4-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-2412a4-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-2412a4-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-2412a4-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 186,
+      "links_with_changed_next_handler_input_attributed_here": 12,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0xd3affef6ac109c05",
+        "0xd76a736a979b7c99"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "previous_handler_exit_states": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "actual_bridge_entry_states": [
+        "0x9fdaa9f6131ccb9f",
+        "0xe7e529ad94812dad"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 4,
+      "predecessor_handlers": [
+        "0x1f09d8",
+        "0x2056d0",
+        "0x29b46c",
+        "0x2cec14"
+      ],
+      "successor_handlers": [
+        "0x1f09d8",
+        "0x2cec14"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x29b46c",
+          "initial_literal": "0x273739f8cceb1729",
+          "seed": 0,
+          "after_handler": "0x29b46c",
+          "after_transition_index": 0,
+          "previous_handler_exit_state": "0xe7e529ad94812dad",
+          "state_immediately_before_write": "0xe7e529ad94812dad",
+          "written_state": "0xd3affef6ac109c05",
+          "size": 8,
+          "next_handler": "0x2cec14",
+          "next_handler_input_state": "0x3d99b385d75d91f7"
+        },
+        {
+          "initial_handler": "0x29b46c",
+          "initial_literal": "0x273739f8cceb1729",
+          "seed": 0,
+          "after_handler": "0x2cec14",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xe7e529ad94812dad",
+          "state_immediately_before_write": "0xe7e529ad94812dad",
+          "written_state": "0xd3affef6ac109c05",
+          "size": 8,
+          "next_handler": "0x2cec14",
+          "next_handler_input_state": "0x3d99b385d75d91f7"
+        },
+        {
+          "initial_handler": "0x29b46c",
+          "initial_literal": "0x273739f8cceb1729",
+          "seed": 0,
+          "after_handler": "0x2cec14",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xe7e529ad94812dad",
+          "state_immediately_before_write": "0xe7e529ad94812dad",
+          "written_state": "0xd3affef6ac109c05",
+          "size": 8,
+          "next_handler": "0x2cec14",
+          "next_handler_input_state": "0x3d99b385d75d91f7"
+        }
+      ]
+    },
+    {
+      "pc": "0x2575d8",
+      "instruction_from_exact_elf": "str x9, [x20, #0x310]",
+      "ida_owner_function": "0x2561f4",
+      "ida_owner_name": "sub_2561F4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 210,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 3,
+      "observed_written_states": [
+        "0x77a8a3f3ce3af91b",
+        "0xc9961bccd3f955c1",
+        "0xea332789123694c3"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x77a8a3f3ce3af91b",
+        "0xc9961bccd3f955c1"
+      ],
+      "previous_handler_exit_states": [
+        "0xa3e86ebcb1e01fea"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 1,
+      "predecessor_handlers": [
+        "0x188a48"
+      ],
+      "successor_handlers": [
+        "0x188a48"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xc9961bccd3f955c1",
+          "written_state": "0x77a8a3f3ce3af91b",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0x77a8a3f3ce3af91b",
+          "written_state": "0xea332789123694c3",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        },
+        {
+          "initial_handler": "0x102010",
+          "initial_literal": "0x93b4e260d436ed09",
+          "seed": 0,
+          "after_handler": "0x188a48",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xa3e86ebcb1e01fea",
+          "state_immediately_before_write": "0xc9961bccd3f955c1",
+          "written_state": "0xc9961bccd3f955c1",
+          "size": 8,
+          "next_handler": "0x188a48",
+          "next_handler_input_state": "0xe556dfd8f734c969"
+        }
+      ]
+    },
+    {
+      "pc": "0x25bf60",
+      "instruction_from_exact_elf": "str x8, [x21, #0x310]",
+      "ida_owner_function": "0x25ad08",
+      "ida_owner_name": "sub_25AD08",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 18,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0xb4a50"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x368587dbfd9c5445"
+      ],
+      "previous_handler_exit_states": [
+        "0x368587dbfd9c5445"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x19fc54",
+        "0x1c4a44"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x226244",
+          "initial_literal": "0xfe8e6f6dc6f97469",
+          "seed": 0,
+          "after_handler": "0x1c4a44",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x368587dbfd9c5445",
+          "state_immediately_before_write": "0x368587dbfd9c5445",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x226244",
+          "initial_literal": "0xfe8e6f6dc6f97469",
+          "seed": 1,
+          "after_handler": "0x1c4a44",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x368587dbfd9c5445",
+          "state_immediately_before_write": "0x368587dbfd9c5445",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x226244",
+          "initial_literal": "0xfe8e6f6dc6f97469",
+          "seed": 2,
+          "after_handler": "0x1c4a44",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x368587dbfd9c5445",
+          "state_immediately_before_write": "0x368587dbfd9c5445",
+          "written_state": "0xb4a50",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x271110",
+      "instruction_from_exact_elf": "str x9, [x20, #0x310]",
+      "ida_owner_function": "0x2701b4",
+      "ida_owner_name": "sub_2701B4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-2701b4-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-2701b4-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-2701b4-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-2701b4-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 24,
+      "links_with_changed_next_handler_input_attributed_here": 12,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x45ad0",
+        "0x93ca34d809a3ace1"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "previous_handler_exit_states": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "actual_bridge_entry_states": [
+        "0x31a28ab51d8ac565",
+        "0x5b7e7a1c46ae70fb"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 3,
+      "predecessor_handlers": [
+        "0x100a7c",
+        "0x18a168",
+        "0x19c4f0"
+      ],
+      "successor_handlers": [
+        "0x2f64ac"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x272ec0",
+          "initial_literal": "0x8d2708e4b195790f",
+          "seed": 0,
+          "after_handler": "0x100a7c",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x5b7e7a1c46ae70fb",
+          "state_immediately_before_write": "0x5b7e7a1c46ae70fb",
+          "written_state": "0x45ad0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x272ec0",
+          "initial_literal": "0x8d2708e4b195790f",
+          "seed": 1,
+          "after_handler": "0x100a7c",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x5b7e7a1c46ae70fb",
+          "state_immediately_before_write": "0x5b7e7a1c46ae70fb",
+          "written_state": "0x45ad0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x272ec0",
+          "initial_literal": "0x8d2708e4b195790f",
+          "seed": 2,
+          "after_handler": "0x100a7c",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x5b7e7a1c46ae70fb",
+          "state_immediately_before_write": "0x5b7e7a1c46ae70fb",
+          "written_state": "0x45ad0",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x289358",
+      "instruction_from_exact_elf": "str x8, [x20, #0x310]",
+      "ida_owner_function": "0x2888ec",
+      "ida_owner_name": "sub_2888EC",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": "libeac-bridge-2888ec-mixed.md",
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-2888ec-mixed.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-2888ec-targets.json",
+        "libeac-proof-bridge-2888ec-high-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 146,
+      "links_with_changed_next_handler_input_attributed_here": 100,
+      "distinct_written_states": 4,
+      "observed_written_states": [
+        "0x5b78ad7e770a9a3d",
+        "0xa6f7696d03e93c7f",
+        "0xc21a5ae65ba04585",
+        "0xfd44280f7295d3e7"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "previous_handler_exit_states": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "actual_bridge_entry_states": [
+        "0x6723834018e84b5",
+        "0x3731804523978299",
+        "0x939b055220a7f527",
+        "0xcf98067b56e26ac5"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 0,
+      "unpaired_bridge_entry_or_write_events": 0,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 0,
+      "distinct_predecessor_handlers": 5,
+      "predecessor_handlers": [
+        "0x105120",
+        "0x1cb868",
+        "0x1dc588",
+        "0x265204",
+        "0x2d3970"
+      ],
+      "successor_handlers": [
+        "0x10b400",
+        "0x12a9d8",
+        "0x194d00",
+        "0x197d9c"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 0,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0xcf98067b56e26ac5",
+          "written_state": "0x5b78ad7e770a9a3d",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 1,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0xcf98067b56e26ac5",
+          "written_state": "0x5b78ad7e770a9a3d",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 2,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0xcf98067b56e26ac5",
+          "written_state": "0x5b78ad7e770a9a3d",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        }
+      ]
+    },
+    {
+      "pc": "0x2bd630",
+      "instruction_from_exact_elf": "str x8, [x18, #0x310]",
+      "ida_owner_function": "0x2b7db4",
+      "ida_owner_name": "sub_2B7DB4",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": null,
+      "paired_proof_result_files": [],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": null,
+      "exit_proof_result_files": [],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 24,
+      "links_with_changed_next_handler_input_attributed_here": 0,
+      "distinct_written_states": 1,
+      "observed_written_states": [
+        "0x40abc"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x339d3ed65a70f3b9"
+      ],
+      "previous_handler_exit_states": [
+        "0x339d3ed65a70f3b9"
+      ],
+      "actual_bridge_entry_states": null,
+      "events_where_prior_exit_differs_from_bridge_entry": null,
+      "unpaired_bridge_entry_or_write_events": null,
+      "unpaired_bridge_writes": null,
+      "bridge_entries_without_site_write": null,
+      "distinct_predecessor_handlers": 2,
+      "predecessor_handlers": [
+        "0x1bf970",
+        "0x2f64ac"
+      ],
+      "successor_handlers": [],
+      "examples": [
+        {
+          "initial_handler": "0x193c00",
+          "initial_literal": "0xf4de0e983061319f",
+          "seed": 0,
+          "after_handler": "0x2f64ac",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x339d3ed65a70f3b9",
+          "state_immediately_before_write": "0x339d3ed65a70f3b9",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x193c00",
+          "initial_literal": "0xf4de0e983061319f",
+          "seed": 1,
+          "after_handler": "0x2f64ac",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x339d3ed65a70f3b9",
+          "state_immediately_before_write": "0x339d3ed65a70f3b9",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        },
+        {
+          "initial_handler": "0x193c00",
+          "initial_literal": "0xf4de0e983061319f",
+          "seed": 2,
+          "after_handler": "0x2f64ac",
+          "after_transition_index": 1,
+          "previous_handler_exit_state": "0x339d3ed65a70f3b9",
+          "state_immediately_before_write": "0x339d3ed65a70f3b9",
+          "written_state": "0x40abc",
+          "size": 8,
+          "next_handler": null,
+          "next_handler_input_state": null
+        }
+      ]
+    },
+    {
+      "pc": "0x2ef194",
+      "instruction_from_exact_elf": "str x9, [x26, #0x310]",
+      "ida_owner_function": "0x2edd30",
+      "ida_owner_name": "sub_2EDD30",
+      "ida_owner_lookup_error": null,
+      "paired_proof_report": "libeac-bridge-2edd30-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-proof-bridge-2edd30-pairs.json"
+      ],
+      "mixed_depth_proof_report": null,
+      "target_only_proof_report": null,
+      "exit_proof_report": "libeac-bridge-2edd30-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-proof-bridge-2edd30-pairs.json"
+      ],
+      "triage_report": null,
+      "exact_nine_instruction_thunk_store": false,
+      "other_catalogued_thunk_store": false,
+      "observed_writes": 484,
+      "links_with_changed_next_handler_input_attributed_here": 46,
+      "distinct_written_states": 2,
+      "observed_written_states": [
+        "0x5b78ad7e770a9a3d",
+        "0xb43c1dad67639e65"
+      ],
+      "observed_states_immediately_before_write": [
+        "0x5b78ad7e770a9a3d"
+      ],
+      "previous_handler_exit_states": [
+        "0x5b78ad7e770a9a3d",
+        "0xcf98067b56e26ac5"
+      ],
+      "actual_bridge_entry_states": [
+        "0x5b78ad7e770a9a3d"
+      ],
+      "events_where_prior_exit_differs_from_bridge_entry": 46,
+      "unpaired_bridge_entry_or_write_events": 6,
+      "unpaired_bridge_writes": 0,
+      "bridge_entries_without_site_write": 6,
+      "distinct_predecessor_handlers": 3,
+      "predecessor_handlers": [
+        "0x12a9d8",
+        "0x265204",
+        "0x2d3970"
+      ],
+      "successor_handlers": [
+        "0x194d00"
+      ],
+      "examples": [
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 0,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0x5b78ad7e770a9a3d",
+          "written_state": "0xb43c1dad67639e65",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 1,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0x5b78ad7e770a9a3d",
+          "written_state": "0xb43c1dad67639e65",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        },
+        {
+          "initial_handler": "0x2c7598",
+          "initial_literal": "0x86d176df273d457f",
+          "seed": 2,
+          "after_handler": "0x2d3970",
+          "after_transition_index": 2,
+          "previous_handler_exit_state": "0xcf98067b56e26ac5",
+          "state_immediately_before_write": "0x5b78ad7e770a9a3d",
+          "written_state": "0xb43c1dad67639e65",
+          "size": 8,
+          "next_handler": "0x194d00",
+          "next_handler_input_state": "0xb43c1dad67639e65"
+        }
+      ]
+    }
+  ]
+}

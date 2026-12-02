@@ -1,0 +1,196 @@
+{
+  "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+  "scope": "public wrapper and inspected implementation map; raw fallback conditional on null inner object; other nested delivery paths and runtime reachability remain open",
+  "method_count": 27,
+  "methods": [
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyMessageToServer",
+      "wrapper_address": "0xf0423c",
+      "implementation_address": "0x996938",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyMessageToServer",
+      "wrapper_address": "0xf042a8",
+      "implementation_address": "0x996d74",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyMessageToPeer",
+      "wrapper_address": "0xf042fc",
+      "implementation_address": "0x99707c",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyMessageToPeer",
+      "wrapper_address": "0xf04368",
+      "implementation_address": "0x9974bc",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyPeerActionRequired",
+      "wrapper_address": "0xf043bc",
+      "implementation_address": "0x99768c",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyPeerActionRequired",
+      "wrapper_address": "0xf04428",
+      "implementation_address": "0x997acc",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged",
+      "wrapper_address": "0xf0447c",
+      "implementation_address": "0x997c9c",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged",
+      "wrapper_address": "0xf044e8",
+      "implementation_address": "0x9980dc",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddNotifyClientIntegrityViolated",
+      "wrapper_address": "0xf0453c",
+      "implementation_address": "0x9982ac",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated",
+      "wrapper_address": "0xf045a8",
+      "implementation_address": "0x9986e8",
+      "category": "EOS-local notification registry",
+      "detail": "no direct call in inspected implementation; later delivery unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_BeginSession",
+      "wrapper_address": "0xf045fc",
+      "implementation_address": "0x9989f0",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x10 -> 0x4b57c via 0x9a3f78"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_EndSession",
+      "wrapper_address": "0xf04664",
+      "implementation_address": "0x99c790",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x18 -> 0x4b684 via 0x9a3fa0"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_PollStatus",
+      "wrapper_address": "0xf046cc",
+      "implementation_address": "0x99ccf0",
+      "category": "EOS-local status/event processing",
+      "detail": "raw poll-like bridge +0x8 may be used elsewhere; direct relation unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetSystemConfig",
+      "wrapper_address": "0xf0473c",
+      "implementation_address": "0x99dccc",
+      "category": "direct_fallback_call",
+      "detail": "raw 0xd0 -> 0x4bb40 via 0x9a4124"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_Reserved02",
+      "wrapper_address": "0xf047a8",
+      "implementation_address": "0x99df74",
+      "category": "presence_check_then_queue",
+      "detail": "raw 0xd8 -> 0x4bb48 via 0x9a415c"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetModuleBuildId",
+      "wrapper_address": "0xf04810",
+      "implementation_address": "0x99e29c",
+      "category": "direct_fallback_call",
+      "detail": "raw 0xe0 -> 0x4bb50 via 0x9a45e8"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetSystemRequirementStatus",
+      "wrapper_address": "0xf0487c",
+      "implementation_address": "0x99e544",
+      "category": "direct_fallback_call",
+      "detail": "raw 0xe8 -> 0x4bb70 via 0x9a4620"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetPersistentSetting",
+      "wrapper_address": "0xf048ec",
+      "implementation_address": "0x99e828",
+      "category": "fixed status for API version 1",
+      "detail": "direct implementation returns 16 on version-1 branch"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_SetPersistentSetting",
+      "wrapper_address": "0xf04958",
+      "implementation_address": "0x99eabc",
+      "category": "fixed status for API version 1",
+      "detail": "direct implementation returns 16 on version-1 branch"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_AddExternalIntegrityCatalog",
+      "wrapper_address": "0xf049c0",
+      "implementation_address": "0x99ed50",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x28 -> 0x4b760 via 0x9a3ff0"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ReceiveMessageFromServer",
+      "wrapper_address": "0xf04a28",
+      "implementation_address": "0x99eff8",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x30 -> 0x4b768 via 0x9a4014"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_GetProtectMessageOutputLength",
+      "wrapper_address": "0xf04a90",
+      "implementation_address": "0x99f2e0",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x38 -> 0x4b7d4 via 0x9a4038"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ProtectMessage",
+      "wrapper_address": "0xf04afc",
+      "implementation_address": "0x99f340",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x40 -> 0x4b810 via 0x9a4060"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_UnprotectMessage",
+      "wrapper_address": "0xf04b6c",
+      "implementation_address": "0x99f400",
+      "category": "direct_fallback_call",
+      "detail": "raw 0x48 -> 0x4b980 via 0x9a408c"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_RegisterPeer",
+      "wrapper_address": "0xf04bdc",
+      "implementation_address": "0x99f4c0",
+      "category": "peer-subsystem setup and bookkeeping",
+      "detail": "nested helper effects and raw slot relation unresolved"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_UnregisterPeer",
+      "wrapper_address": "0xf04c44",
+      "implementation_address": "0x9a012c",
+      "category": "peer-subsystem lookup/removal",
+      "detail": "uses service+0x300 peer subsystem and +0x48 registry offset"
+    },
+    {
+      "public_api": "EOS_AntiCheatClient_ReceiveMessageFromPeer",
+      "wrapper_address": "0xf04cac",
+      "implementation_address": "0x9a04e4",
+      "category": "peer-subsystem message handling",
+      "detail": "helper validates peer/message state; raw slot relation unresolved"
+    }
+  ]
+}

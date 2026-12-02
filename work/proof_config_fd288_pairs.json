@@ -1,0 +1,52 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0xfd288",
+  "source": "work/ida_decompile_stable/0xfd288_0xfd288.c",
+  "output": "work/proof_fd288_pairs.json",
+  "target_inlines": [
+    "v143",
+    "v145",
+    "v152",
+    "v155",
+    "v159",
+    "v161",
+    "v170"
+  ],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": [],
+  "common_bindings": {
+    "v182": "$delta"
+  },
+  "cases": [
+    {
+      "state": "0x257b13642b8a6ac9",
+      "bindings": {
+        "v76": 0,
+        "v134": 0,
+        "v195": 0,
+        "v151": 0,
+        "v153": 0,
+        "v144": 0,
+        "v135": 0,
+        "v190": 0,
+        "v189": 0,
+        "v136": 0
+      }
+    },
+    {
+      "state": "0xfd12aadd24b941a7",
+      "bindings": {
+        "v76": 1,
+        "v134": 1,
+        "v195": 1,
+        "v151": "bool",
+        "v135": "bool",
+        "v190": "bool",
+        "v189": "bool",
+        "v136": "bool",
+        "v144": "expr:v189 & v136",
+        "v153": "expr:v135 && v190"
+      }
+    }
+  ]
+}

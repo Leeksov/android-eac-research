@@ -1,0 +1,23 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1cb868",
+  "source": "work/ida_decompile_divergent/0x1cb868_0x1cb868.c",
+  "output": "work/proof_1cb868.json",
+  "target_inlines": ["v213", "v215", "v216", "v218", "v219"],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": ["v206", "v209", "v211"],
+  "common_bindings": {
+    "v249": "$delta",
+    "v2": "$state",
+    "v183": "$state",
+    "v235": "bool",
+    "v188": "bool",
+    "v242": 0,
+    "v247": 0,
+    "v195": 0,
+    "v197": 0
+  },
+  "cases": [
+    {"state": "0x4cf551ea40e53e8d", "bindings": {}}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2361d4",
+  "source": "work/ida_decompile_stable/0x2361d4_0x2361d4.c",
+  "output": "work/proof_2361d4_pairs.json",
+  "target_inlines": ["v220"],
+  "next_state_assignment": "v4[98]",
+  "next_state_inlines": ["v229"],
+  "common_bindings": {
+    "v256": "$delta",
+    "v81": "bool",
+    "v219": "bool",
+    "v210": 0,
+    "v259": 0,
+    "v249": 0,
+    "v254": 0,
+    "v255": 0,
+    "v223": 0,
+    "v225": 0,
+    "v228": 0,
+    "v231": 0,
+    "v233": 0
+  },
+  "cases": [
+    {"state": "0xafa928c3477fb7ef", "bindings": {}}
+  ]
+}

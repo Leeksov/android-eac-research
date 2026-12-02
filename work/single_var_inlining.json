@@ -1,0 +1,87 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "one safe textual inlining step for single-return-variable Hex-Rays exits; not semantic proof",
+  "results": [
+    {
+      "handler": "0x142e08",
+      "outer_variable": "v119",
+      "status": "inlined",
+      "free_variables_after": [
+        "v108",
+        "v111",
+        "v113",
+        "v114",
+        "v116",
+        "v132"
+      ],
+      "free_variable_count_after": 6
+    },
+    {
+      "handler": "0x1f7fd4",
+      "outer_variable": "v199",
+      "status": "inlined",
+      "free_variables_after": [
+        "v169",
+        "v184",
+        "v192",
+        "v194",
+        "v195",
+        "v216",
+        "v218",
+        "v219",
+        "v231"
+      ],
+      "free_variable_count_after": 9
+    },
+    {
+      "handler": "0x24e338",
+      "outer_variable": "v168",
+      "status": "inlined",
+      "free_variables_after": [
+        "v124",
+        "v126",
+        "v161",
+        "v164"
+      ],
+      "free_variable_count_after": 4
+    },
+    {
+      "handler": "0x2c397c",
+      "outer_variable": "v127",
+      "status": "inlined",
+      "free_variables_after": [
+        "v123",
+        "v124",
+        "v74",
+        "v77"
+      ],
+      "free_variable_count_after": 4
+    },
+    {
+      "handler": "0xeeba8",
+      "outer_variable": "v109",
+      "status": "inlined",
+      "free_variables_after": [
+        "v114",
+        "v54",
+        "v67",
+        "v85",
+        "v94",
+        "v96",
+        "v98"
+      ],
+      "free_variable_count_after": 7
+    },
+    {
+      "handler": "0xf8ea4",
+      "outer_variable": "v710",
+      "status": "inlined",
+      "free_variables_after": [
+        "v664",
+        "v707",
+        "v708"
+      ],
+      "free_variable_count_after": 3
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1ce788",
+  "scope": "conservative paired state/target sets from parsed Hex-Rays expressions under manually checked Boolean/threshold constraints; other side effects and runtime reachability not proven",
+  "states": {
+    "0x9848067847ff1fb3": {
+      "selectors": [],
+      "transitions": [
+        {
+          "next_state": "0xffffffffffffffc0",
+          "target": "0xc833c"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xffffffffffffffc0",
+          "target": "0xc833c"
+        }
+      ]
+    },
+    "0xf0953eab86c3cf5f": {
+      "selectors": [
+        "v40"
+      ],
+      "transitions": [
+        {
+          "next_state": "0xca448",
+          "target": "0xcf0e4"
+        },
+        {
+          "next_state": "0xf3d2698f949a5619",
+          "target": "0xcba2c"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xca448",
+          "target": "0xcf0e4"
+        }
+      ]
+    },
+    "0xf29f811ca2763763": {
+      "selectors": [
+        "v27",
+        "v37"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x4d2ac",
+          "target": "0xd439c"
+        },
+        {
+          "next_state": "0x4d2ac",
+          "target": "0xd4580"
+        },
+        {
+          "next_state": "0x4f6bc",
+          "target": "0xca780"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x4d2ac",
+          "target": "0xd4580"
+        },
+        {
+          "next_state": "0x4f6bc",
+          "target": "0xca780"
+        }
+      ]
+    },
+    "0x50862954812b471f": {
+      "selectors": [
+        "v52"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x38c9e2e33d53c814",
+          "target": "0xc833c"
+        },
+        {
+          "next_state": "0x38c9e2e33d53c814",
+          "target": "0xcb1a8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x38c9e2e33d53c814",
+          "target": "0xcb1a8"
+        }
+      ]
+    }
+  }
+}

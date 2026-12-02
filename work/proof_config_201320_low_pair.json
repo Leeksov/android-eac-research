@@ -1,0 +1,13 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x201320",
+  "source": "work/ida_decompile_stable/0x201320_0x201320.c",
+  "output": "work/proof_201320_low_pair.json",
+  "target_inlines": ["v106"],
+  "next_state_assignment": "v6[98]",
+  "next_state_inlines": [],
+  "common_bindings": {"v31": "$delta", "v123": "$state"},
+  "cases": [
+    {"state": "0x791e32325e560683", "bindings": {"v9": 0, "v98": 0}}
+  ]
+}

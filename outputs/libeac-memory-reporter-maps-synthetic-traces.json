@@ -1,0 +1,607 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline memory-reporter callback with artificial /proc/self/maps contents, libc and syscall results; no runtime integrity verdict",
+  "entry": "0x3bda8",
+  "cases": [
+    {
+      "case": "open_denied",
+      "seed": 0,
+      "input_maps_utf8": null,
+      "syscall_responses": {
+        "56": -13
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 7,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "open_denied",
+      "seed": 1,
+      "input_maps_utf8": null,
+      "syscall_responses": {
+        "56": -13
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 7,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "open_denied",
+      "seed": 2,
+      "input_maps_utf8": null,
+      "syscall_responses": {
+        "56": -13
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 7,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "empty_maps",
+      "seed": 0,
+      "input_maps_utf8": "",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 9,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "empty_maps",
+      "seed": 1,
+      "input_maps_utf8": "",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 9,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "empty_maps",
+      "seed": 2,
+      "input_maps_utf8": "",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 9,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "case": "one_system_mapping",
+      "seed": 0,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 85,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 10,
+        "memcpy": 3,
+        "memchr": 1,
+        "memmove": 2,
+        "sscanf": 1,
+        "free": 7,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    },
+    {
+      "case": "one_system_mapping",
+      "seed": 1,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 85,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 10,
+        "memcpy": 3,
+        "memchr": 1,
+        "memmove": 2,
+        "sscanf": 1,
+        "free": 7,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    },
+    {
+      "case": "one_system_mapping",
+      "seed": 2,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 85,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 10,
+        "memcpy": 3,
+        "memchr": 1,
+        "memmove": 2,
+        "sscanf": 1,
+        "free": 7,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    },
+    {
+      "case": "two_sample_mappings",
+      "seed": 0,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n7f000000-7f001000 r-xp 00000000 00:00 0 /data/local/tmp/libsample.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 138,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 14,
+        "memcpy": 3,
+        "memchr": 2,
+        "memmove": 5,
+        "sscanf": 2,
+        "free": 11,
+        "memcmp": 1,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    },
+    {
+      "case": "two_sample_mappings",
+      "seed": 1,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n7f000000-7f001000 r-xp 00000000 00:00 0 /data/local/tmp/libsample.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 138,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 14,
+        "memcpy": 3,
+        "memchr": 2,
+        "memmove": 5,
+        "sscanf": 2,
+        "free": 11,
+        "memcmp": 1,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    },
+    {
+      "case": "two_sample_mappings",
+      "seed": 2,
+      "input_maps_utf8": "00400000-00452000 r-xp 00000000 00:00 0 /system/lib64/libc.so\n7f000000-7f001000 r-xp 00000000 00:00 0 /data/local/tmp/libsample.so\n",
+      "syscall_responses": {
+        "56": 3,
+        "57": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 138,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg0": "0xffffffffffffff9c",
+          "arg1_text": "/proc/self/maps"
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 63,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg0": "0x3",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "arg0": "0x0",
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 2,
+        "malloc": 14,
+        "memcpy": 3,
+        "memchr": 2,
+        "memmove": 5,
+        "sscanf": 2,
+        "free": 11,
+        "memcmp": 1,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1
+      },
+      "mapped_pages": 3
+    }
+  ]
+}

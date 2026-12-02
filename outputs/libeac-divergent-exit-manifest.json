@@ -1,0 +1,937 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "Hex-Rays exit-expression parsing for 52 handlers with divergent two-seed samples; eleven newly proven handlers at different levels, remaining expressions require variable definitions and path constraints",
+  "parsed_handlers": 52,
+  "handlers": [
+    {
+      "handler": "0x100a7c",
+      "first_terminal": "0x10200c",
+      "literal_inputs": 1,
+      "decompiled_lines": 838,
+      "exit_expression_sha256": "c92d1e5ecb7ee6c1f9062dc9ba755be4984441ee8a3c68ba5ba023a506e6a48d",
+      "free_variables": [
+        "v136",
+        "v137",
+        "v161",
+        "v201",
+        "v212",
+        "v215",
+        "v221",
+        "v228",
+        "v236",
+        "v238"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x10ed04",
+      "first_terminal": "0x10f7bc",
+      "literal_inputs": 2,
+      "decompiled_lines": 400,
+      "exit_expression_sha256": "e34fd609079124fcc54f66a2ef1d750a2aefcaab7816b54c2c908541b7026d07",
+      "free_variables": [
+        "v115",
+        "v116",
+        "v119",
+        "v121",
+        "v122",
+        "v125",
+        "v137",
+        "v62",
+        "v78",
+        "v87"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1199b4",
+      "first_terminal": "0x11a288",
+      "literal_inputs": 4,
+      "decompiled_lines": 287,
+      "exit_expression_sha256": "ef6cfe3691b99b305e718aad435f83dcfdec92d53842b63d14ab495721275ad3",
+      "free_variables": [
+        "v41",
+        "v46",
+        "v57",
+        "v65",
+        "v78",
+        "v86",
+        "v91",
+        "v93",
+        "v98"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x11cff4",
+      "first_terminal": "0x11df8c",
+      "literal_inputs": 1,
+      "decompiled_lines": 593,
+      "exit_expression_sha256": "40e75911dddee4246b5417f1aa01520bb22c3920a0487bc51baafca0ad446eec",
+      "free_variables": [
+        "v132",
+        "v158",
+        "v159",
+        "v163",
+        "v165",
+        "v166"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x124120",
+      "first_terminal": "0x124c18",
+      "literal_inputs": 4,
+      "decompiled_lines": 286,
+      "exit_expression_sha256": "48dc1f1e0ea7d28e86dd1cf2e6a5351982779cf5433dce3d82f85fac256c692b",
+      "free_variables": [
+        "v47",
+        "v57",
+        "v69",
+        "v71",
+        "v76",
+        "v82",
+        "v88"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x12d450",
+      "first_terminal": "0x12e160",
+      "literal_inputs": 1,
+      "decompiled_lines": 607,
+      "exit_expression_sha256": "bbd61c2c2baf91e1616efc0d28d62ca29dfe652aeb12278bcb73c5c41e2d127a",
+      "free_variables": [
+        "v163",
+        "v166",
+        "v169",
+        "v186",
+        "v194",
+        "v84"
+      ],
+      "status": "target_sets_proven_for_identified_literals; next state and side effects open"
+    },
+    {
+      "handler": "0x133158",
+      "first_terminal": "0x1343a0",
+      "literal_inputs": 1,
+      "decompiled_lines": 754,
+      "exit_expression_sha256": "162b0a268c293799a387c0246f4ffb5c313671b34b30787350afc04f64702d30",
+      "free_variables": [
+        "v162",
+        "v211",
+        "v212"
+      ],
+      "status": "target_sets_proven_for_identified_literals; next state and side effects open"
+    },
+    {
+      "handler": "0x1360dc",
+      "first_terminal": "0x136cd4",
+      "literal_inputs": 3,
+      "decompiled_lines": 420,
+      "exit_expression_sha256": "5f819e1f3e236a80c64c241437ce2901d54fd102f072fcd3164625a624ab34e0",
+      "free_variables": [
+        "v104",
+        "v114",
+        "v121",
+        "v122",
+        "v125",
+        "v129",
+        "v131",
+        "v45",
+        "v57",
+        "v94",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x13e09c",
+      "first_terminal": "0x13e8a4",
+      "literal_inputs": 3,
+      "decompiled_lines": 265,
+      "exit_expression_sha256": "002510e883194110b9488e3c31eda8299e0445a9241252ec77a7c65c8d93ae7e",
+      "free_variables": [
+        "v33",
+        "v35",
+        "v37",
+        "v41",
+        "v43",
+        "v60",
+        "v61",
+        "v64",
+        "v66",
+        "v75",
+        "v78"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x142e08",
+      "first_terminal": "0x143b94",
+      "literal_inputs": 2,
+      "decompiled_lines": 461,
+      "exit_expression_sha256": "8f652d49986c534c0ed6135b9c6b5f962b58fd38c36490ec649fec7f7d7235f3",
+      "free_variables": [
+        "v119"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x15ba10",
+      "first_terminal": "0x15defc",
+      "literal_inputs": 2,
+      "decompiled_lines": 1590,
+      "exit_expression_sha256": "ea0d527dc5b207516d4ccdabf22773d77c5d787d200273de4fe564d3030a2c90",
+      "free_variables": [
+        "v393",
+        "v394",
+        "v433",
+        "v434",
+        "v436",
+        "v439",
+        "v440",
+        "v562",
+        "v573",
+        "v574"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x16ced4",
+      "first_terminal": "0x16dc94",
+      "literal_inputs": 3,
+      "decompiled_lines": 517,
+      "exit_expression_sha256": "42a048c6285e0ab6dd667bd8aa58e037d86f5b0db48382ac10112b9b4495bd4b",
+      "free_variables": [
+        "v110",
+        "v126",
+        "v132",
+        "v133",
+        "v134",
+        "v136"
+      ],
+      "status": "target_sets_proven_for_identified_literals; next state and side effects open"
+    },
+    {
+      "handler": "0x16f25c",
+      "first_terminal": "0x170420",
+      "literal_inputs": 1,
+      "decompiled_lines": 595,
+      "exit_expression_sha256": "fc915edad22958bb84d2d1ca3829723e4fff6b8b4fa9e01163e1482eb4b24ed7",
+      "free_variables": [
+        "v136",
+        "v138",
+        "v150",
+        "v154",
+        "v160",
+        "v164",
+        "v174",
+        "v175",
+        "v181",
+        "v193",
+        "v194"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1730c8",
+      "first_terminal": "0x173ddc",
+      "literal_inputs": 1,
+      "decompiled_lines": 513,
+      "exit_expression_sha256": "f2b21353852eca6849de6869a3f7d74b7e8d333b0f8e5f1309dc297b9feb76e9",
+      "free_variables": [
+        "v132",
+        "v140",
+        "v145",
+        "v147",
+        "v151",
+        "v152",
+        "v154",
+        "v163",
+        "v74",
+        "v87"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x185770",
+      "first_terminal": "0x1870b4",
+      "literal_inputs": 1,
+      "decompiled_lines": 1206,
+      "exit_expression_sha256": "302d44eec34504acf6b2d5d1f7e2b275e4c020f669129123cfa0997307380873",
+      "free_variables": [
+        "v317",
+        "v318",
+        "v339",
+        "v340",
+        "v351",
+        "v431"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x19335c",
+      "first_terminal": "0x193bfc",
+      "literal_inputs": 3,
+      "decompiled_lines": 278,
+      "exit_expression_sha256": "f62cbf8e60837c57fe747b706e7362f3673202224462b0b03afadbf3e8438a19",
+      "free_variables": [
+        "v30",
+        "v45",
+        "v48",
+        "v51",
+        "v62",
+        "v63",
+        "v68",
+        "v73"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x195fd4",
+      "first_terminal": "0x1974bc",
+      "literal_inputs": 3,
+      "decompiled_lines": 910,
+      "exit_expression_sha256": "6850e4c724057cc294372d7c795b67dca688dbe75fea48418e052e7f6170f6f7",
+      "free_variables": [
+        "v174",
+        "v197",
+        "v210",
+        "v225",
+        "v233",
+        "v241",
+        "v247",
+        "v249",
+        "v284",
+        "v295",
+        "v313"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1a1410",
+      "first_terminal": "0x1a1fe0",
+      "literal_inputs": 3,
+      "decompiled_lines": 438,
+      "exit_expression_sha256": "a800ce6b0ef68d868ec15c367525b16df3660d28dba305351e7a86afa2f6dbcd",
+      "free_variables": [
+        "v121",
+        "v126",
+        "v129",
+        "v130",
+        "v132",
+        "v142",
+        "v85",
+        "v90",
+        "v91",
+        "v93"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1b506c",
+      "first_terminal": "0x1b5bec",
+      "literal_inputs": 3,
+      "decompiled_lines": 444,
+      "exit_expression_sha256": "65955b792566612918338a6f7fce8da96e42dd8b1cc500f173f00f6efdd4364f",
+      "free_variables": [
+        "v105",
+        "v115",
+        "v126",
+        "v130",
+        "v131",
+        "v134",
+        "v43",
+        "v60",
+        "v90",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1ba56c",
+      "first_terminal": "0x1bb064",
+      "literal_inputs": 3,
+      "decompiled_lines": 401,
+      "exit_expression_sha256": "1ec42fbd25cf031edfdacd5aeb104dcd5c263463be35806f1ad64e1f7da4db15",
+      "free_variables": [
+        "v101",
+        "v102",
+        "v115",
+        "v121",
+        "v124",
+        "v127",
+        "v130",
+        "v136",
+        "v58",
+        "v85"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1bb068",
+      "first_terminal": "0x1bbb14",
+      "literal_inputs": 3,
+      "decompiled_lines": 394,
+      "exit_expression_sha256": "737ec452d8f8fd251c8c6a5f128dc4ed8e3ff8132ddaef6a67f1f4219903028c",
+      "free_variables": [
+        "v103",
+        "v105",
+        "v30",
+        "v71",
+        "v80",
+        "v86",
+        "v93",
+        "v94",
+        "v96",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1cb868",
+      "first_terminal": "0x1ccc00",
+      "literal_inputs": 1,
+      "decompiled_lines": 756,
+      "exit_expression_sha256": "8d28798c93cb5094b306e62ebc163e77f23b402f0c9180b243b620596a2e1a58",
+      "free_variables": [
+        "v188",
+        "v195",
+        "v213",
+        "v216",
+        "v218",
+        "v219",
+        "v235",
+        "v242",
+        "v247",
+        "v249"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x1ce788",
+      "first_terminal": "0x1ceecc",
+      "literal_inputs": 4,
+      "decompiled_lines": 190,
+      "exit_expression_sha256": "2e54da7b6bac20e37ad284d465461531862dc6fe48f03393e6bdd712d455e3d5",
+      "free_variables": [
+        "v21",
+        "v27",
+        "v37",
+        "v52",
+        "v53",
+        "v54",
+        "v56",
+        "v62",
+        "v9"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x1e23a4",
+      "first_terminal": "0x1e33b4",
+      "literal_inputs": 2,
+      "decompiled_lines": 712,
+      "exit_expression_sha256": "f171a547cbbd2da83f0aca1701c6df44680d67a76ff19efbbdc9a4c847023c0a",
+      "free_variables": [
+        "v161",
+        "v164",
+        "v175",
+        "v181",
+        "v187",
+        "v196",
+        "v198",
+        "v33",
+        "v39",
+        "v41"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1e8080",
+      "first_terminal": "0x1e902c",
+      "literal_inputs": 2,
+      "decompiled_lines": 598,
+      "exit_expression_sha256": "f52a9766fbef7e976b1df3fe4ab51df57ac6dd788bd5bab2e5770c03adee4a29",
+      "free_variables": [
+        "v123",
+        "v125",
+        "v127",
+        "v128",
+        "v129",
+        "v167",
+        "v168",
+        "v174",
+        "v175"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x1f7fd4",
+      "first_terminal": "0x1f9090",
+      "literal_inputs": 3,
+      "decompiled_lines": 628,
+      "exit_expression_sha256": "5d919639b62af5d6d7ea179ab08ad0a43c0b77236036e12ab014a986f73db82f",
+      "free_variables": [
+        "v199"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x21f7f0",
+      "first_terminal": "0x2204f4",
+      "literal_inputs": 3,
+      "decompiled_lines": 432,
+      "exit_expression_sha256": "1c8462745e24e3a8b526bd4297222d6bed942ffd780865332c1aac55f7ab65b7",
+      "free_variables": [
+        "v107",
+        "v108",
+        "v110",
+        "v112",
+        "v115",
+        "v127",
+        "v132",
+        "v77",
+        "v86",
+        "v94"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x229214",
+      "first_terminal": "0x229d84",
+      "literal_inputs": 1,
+      "decompiled_lines": 349,
+      "exit_expression_sha256": "cfad4738d6d5028328380b4057b367cb42e0180b340af36300cf810d7978ded2",
+      "free_variables": [
+        "v25",
+        "v33",
+        "v48",
+        "v54",
+        "v77",
+        "v80",
+        "v81",
+        "v98"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2448dc",
+      "first_terminal": "0x246014",
+      "literal_inputs": 2,
+      "decompiled_lines": 842,
+      "exit_expression_sha256": "d03255be217e08cc3fe9596484a1f7cceb3f980311f6610505565567addbda5d",
+      "free_variables": [
+        "v159",
+        "v167",
+        "v213",
+        "v216",
+        "v219",
+        "v221",
+        "v236",
+        "v245",
+        "v272",
+        "v276"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x24e338",
+      "first_terminal": "0x24f338",
+      "literal_inputs": 2,
+      "decompiled_lines": 606,
+      "exit_expression_sha256": "96e1ab79f8f00bf47aef3f777878b51a76fc8f5106d4e073dbd8f7c4ea9b0a4a",
+      "free_variables": [
+        "v168"
+      ],
+      "status": "paired_transition_set_proven_for_one_literal; target_set_only_for_other_literal; side effects open"
+    },
+    {
+      "handler": "0x25c058",
+      "first_terminal": "0x25ed18",
+      "literal_inputs": 2,
+      "decompiled_lines": 2039,
+      "exit_expression_sha256": "7ba3c138550a2c907277e550c46b391f028ecf48835dca0fce4d9956ea993444",
+      "free_variables": [
+        "v597",
+        "v598",
+        "v617",
+        "v628",
+        "v630",
+        "v727",
+        "v732",
+        "v735",
+        "v742"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2982f0",
+      "first_terminal": "0x298cf8",
+      "literal_inputs": 2,
+      "decompiled_lines": 366,
+      "exit_expression_sha256": "c2911b5c89d06e9c40392265d4b2617c74be06f447c3e310ecb62ed31eb5a7ac",
+      "free_variables": [
+        "v103",
+        "v108",
+        "v109",
+        "v16",
+        "v17",
+        "v51",
+        "v80",
+        "v93",
+        "v96",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x298d20",
+      "first_terminal": "0x29a080",
+      "literal_inputs": 2,
+      "decompiled_lines": 805,
+      "exit_expression_sha256": "7ddf4aeb057418f387fc9b267873676d5e776a9563fa3791aa398f0d509efc47",
+      "free_variables": [
+        "v173",
+        "v201",
+        "v203",
+        "v205",
+        "v243",
+        "v247",
+        "v250",
+        "v251"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x29b46c",
+      "first_terminal": "0x29c420",
+      "literal_inputs": 2,
+      "decompiled_lines": 563,
+      "exit_expression_sha256": "7527791a29b093d9f360236cd84be8cc04d20ec86e7c54a809de6392673fada3",
+      "free_variables": [
+        "v103",
+        "v107",
+        "v110",
+        "v112",
+        "v115",
+        "v145",
+        "v164",
+        "v166",
+        "v167",
+        "v68"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x29ebc8",
+      "first_terminal": "0x29f8e0",
+      "literal_inputs": 2,
+      "decompiled_lines": 493,
+      "exit_expression_sha256": "00a4f28bb612975700a91faaf2589a46c356df10df251f1aef73cb59d195418a",
+      "free_variables": [
+        "v100",
+        "v112",
+        "v125",
+        "v128",
+        "v129",
+        "v131",
+        "v74",
+        "v89",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2afdac",
+      "first_terminal": "0x2b0e00",
+      "literal_inputs": 2,
+      "decompiled_lines": 688,
+      "exit_expression_sha256": "894de5df03a0636a10be4e6221c15e9258eec9bfeb8ca372a167fc91dd97da73",
+      "free_variables": [
+        "v181",
+        "v183",
+        "v187",
+        "v219",
+        "v220"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x2bdab0",
+      "first_terminal": "0x2be670",
+      "literal_inputs": 3,
+      "decompiled_lines": 380,
+      "exit_expression_sha256": "3fcd86726f546f7595fe721ec3cdc82454409bd4e358e977ff331ab22f91e0c8",
+      "free_variables": [
+        "v104",
+        "v111",
+        "v114",
+        "v118",
+        "v133",
+        "v59",
+        "v68",
+        "v96",
+        "v98"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2c397c",
+      "first_terminal": "0x2c45f0",
+      "literal_inputs": 3,
+      "decompiled_lines": 456,
+      "exit_expression_sha256": "7dc40acb823bc3f7b15d9c557d2c5cb3569bd6cd173292a9239973a5275e1239",
+      "free_variables": [
+        "v127"
+      ],
+      "status": "target_sets_proven_for_identified_literals; next state and side effects open"
+    },
+    {
+      "handler": "0x2dffac",
+      "first_terminal": "0x2e0ca0",
+      "literal_inputs": 4,
+      "decompiled_lines": 431,
+      "exit_expression_sha256": "9a52e37ef7c76b42825b188a9e25c1b6314e38985064cbe301440537ee30626d",
+      "free_variables": [
+        "v118",
+        "v120",
+        "v121",
+        "v68",
+        "v73",
+        "v75",
+        "v88",
+        "v90"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2e0d58",
+      "first_terminal": "0x2e1e30",
+      "literal_inputs": 2,
+      "decompiled_lines": 611,
+      "exit_expression_sha256": "fc85db5debad1b7e4185975e44fc262bd7b576999219a0a20937fb5704c16bae",
+      "free_variables": [
+        "v131",
+        "v133",
+        "v134",
+        "v158",
+        "v169",
+        "v171",
+        "v173",
+        "v205"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2e6390",
+      "first_terminal": "0x2ea1f0",
+      "literal_inputs": 3,
+      "decompiled_lines": 3286,
+      "exit_expression_sha256": "1f913b6a2907ffc72d435823bfb311d8544f02502b43cf8d501c65164cb47716",
+      "free_variables": [
+        "v1047",
+        "v1087",
+        "v1098",
+        "v1113",
+        "v1135",
+        "v894",
+        "v898",
+        "v901",
+        "v903",
+        "v904"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2f0774",
+      "first_terminal": "0x2f341c",
+      "literal_inputs": 2,
+      "decompiled_lines": 2167,
+      "exit_expression_sha256": "1906ba3bde327570c1d27a3f66496716ace54147034f9b34345a9231b6ed8259",
+      "free_variables": [
+        "v631",
+        "v633",
+        "v634",
+        "v635"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x2f87ec",
+      "first_terminal": "0x2f94d4",
+      "literal_inputs": 3,
+      "decompiled_lines": 492,
+      "exit_expression_sha256": "9369b9820bde7e4890f5d93dadf1b4c74acc50559d16562a92a5b2833c180821",
+      "free_variables": [
+        "v102",
+        "v105",
+        "v150",
+        "v154",
+        "v156",
+        "v165",
+        "v52",
+        "v92",
+        "v99"
+      ],
+      "status": "target_sets_proven_for_identified_literals; next state and side effects open"
+    },
+    {
+      "handler": "0x3c330",
+      "first_terminal": "0x3d06c",
+      "literal_inputs": 2,
+      "decompiled_lines": 538,
+      "exit_expression_sha256": "43981689e504de158bfe30f5adf738184b4c43dfc9fc6964868dc70c8901071a",
+      "free_variables": [
+        "v108",
+        "v123",
+        "v128",
+        "v143",
+        "v149",
+        "v152",
+        "v155",
+        "v157",
+        "v93"
+      ],
+      "status": "paired_transition_sets_proven_for_identified_literals; side effects open"
+    },
+    {
+      "handler": "0x4e7f0",
+      "first_terminal": "0x4f108",
+      "literal_inputs": 2,
+      "decompiled_lines": 269,
+      "exit_expression_sha256": "aa6fe7dae5aea4f61dac653f227f03372b2988946f53e64d7e8e17401571260c",
+      "free_variables": [
+        "v35",
+        "v36",
+        "v61",
+        "v62",
+        "v67",
+        "v70",
+        "v73",
+        "v75",
+        "v77",
+        "v82"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0x74164",
+      "first_terminal": "0x754e0",
+      "literal_inputs": 3,
+      "decompiled_lines": 917,
+      "exit_expression_sha256": "ce778ac7fcf08eac6a9b851629ac982fd55a9f68d821536b5a50a3be87a594f8",
+      "free_variables": [
+        "v235",
+        "v268",
+        "v269",
+        "v272",
+        "v275",
+        "v295",
+        "v296",
+        "v300",
+        "v306"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xdb5fc",
+      "first_terminal": "0xdc4d4",
+      "literal_inputs": 2,
+      "decompiled_lines": 541,
+      "exit_expression_sha256": "eade26c5af965fbe5274df5de260a4473bf4206429d0210bf262ca8110afebdf",
+      "free_variables": [
+        "v105",
+        "v110",
+        "v128",
+        "v131",
+        "v136",
+        "v138",
+        "v155",
+        "v160",
+        "v165",
+        "v166",
+        "v167"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xeeba8",
+      "first_terminal": "0xef54c",
+      "literal_inputs": 3,
+      "decompiled_lines": 360,
+      "exit_expression_sha256": "f915f08d51dd6b47a121f846ecc6424eff79df9cb27bdca704146a8f5e3ef096",
+      "free_variables": [
+        "v109"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xf408c",
+      "first_terminal": "0xf48a0",
+      "literal_inputs": 4,
+      "decompiled_lines": 222,
+      "exit_expression_sha256": "38eedca3b1e9ef2f86568b1673238eae83e022e414e8d5d470cd1bef5efb5807",
+      "free_variables": [
+        "v17",
+        "v22",
+        "v37",
+        "v56",
+        "v59",
+        "v61",
+        "v63",
+        "v66",
+        "v67"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xf8ea4",
+      "first_terminal": "0xfafd8",
+      "literal_inputs": 2,
+      "decompiled_lines": 2149,
+      "exit_expression_sha256": "8447e547b5ee26e9969ade73478a5eed43b23664bc12fc5472ef82bea139519f",
+      "free_variables": [
+        "v710"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xfeecc",
+      "first_terminal": "0xff9ac",
+      "literal_inputs": 3,
+      "decompiled_lines": 409,
+      "exit_expression_sha256": "8bdd9e003945e33d7e59cbe041e85ae71c762a02ab95c77b02e09f76366f098c",
+      "free_variables": [
+        "v106",
+        "v110",
+        "v114",
+        "v115",
+        "v132",
+        "v133",
+        "v75"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    },
+    {
+      "handler": "0xff9b0",
+      "first_terminal": "0x100a78",
+      "literal_inputs": 1,
+      "decompiled_lines": 636,
+      "exit_expression_sha256": "b28c45aa62f98b2fe8c76fac013334e1d4a7bed70b57508b39f226a2df54ef80",
+      "free_variables": [
+        "v122",
+        "v143",
+        "v146",
+        "v147",
+        "v158",
+        "v165",
+        "v197",
+        "v57",
+        "v99"
+      ],
+      "status": "parsed_only; no universal control-flow or side-effect proof"
+    }
+  ]
+}

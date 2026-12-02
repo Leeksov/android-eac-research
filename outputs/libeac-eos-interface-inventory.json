@@ -1,0 +1,247 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "table produced by bounded synthetic EOS options; IDA code classification, not a mapping to public EOS API names",
+  "table_size_bytes": "0xf0",
+  "entries": [
+    {
+      "offset": "0x0",
+      "value": "0x6",
+      "ida_name": null,
+      "category": "version",
+      "static_behavior": "requested interface version (6 in baseline)",
+      "pseudocode_file": null
+    },
+    {
+      "offset": "0x8",
+      "value": "0x4b3b8",
+      "ida_name": "sub_4B3B8",
+      "category": "native_method",
+      "static_behavior": "iterates pending records and invokes registered callbacks when global mode is 1/2",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b3b8_0x4b3b8.c"
+    },
+    {
+      "offset": "0x10",
+      "value": "0x4b57c",
+      "ida_name": "sub_4B57C",
+      "category": "protected_gateway",
+      "static_behavior": "protected mode-setup path via 0xCD708/0x60248/0x1324AC; tested arg+0x10 values 1/2 write global mode 1/2",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b57c_0x4b57c.c"
+    },
+    {
+      "offset": "0x18",
+      "value": "0x4b684",
+      "ida_name": "sub_4B684",
+      "category": "native_method",
+      "static_behavior": "when global mode is 1/2, runs cleanup, resets mode/callback globals, returns 0; otherwise returns 12001",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b684_0x4b684.c"
+    },
+    {
+      "offset": "0x20",
+      "value": "0x4b6dc",
+      "ida_name": "sub_4B6DC",
+      "category": "native_method",
+      "static_behavior": "validates three arguments; delegates with a local record",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b6dc_0x4b6dc.c"
+    },
+    {
+      "offset": "0x28",
+      "value": "0x4b760",
+      "ida_name": "sub_4B760",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b760_0x4b760.c"
+    },
+    {
+      "offset": "0x30",
+      "value": "0x4b768",
+      "ida_name": "sub_4B768",
+      "category": "native_method",
+      "static_behavior": "validates buffer arguments and mode; delegates to sub_4CDF0",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b768_0x4b768.c"
+    },
+    {
+      "offset": "0x38",
+      "value": "0x4b7d4",
+      "ida_name": "sub_4B7D4",
+      "category": "native_method",
+      "static_behavior": "queries a mode-dependent integer result",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b7d4_0x4b7d4.c"
+    },
+    {
+      "offset": "0x40",
+      "value": "0x4b810",
+      "ida_name": "sub_4B810",
+      "category": "native_method",
+      "static_behavior": "validates arguments; delegates to sub_62C48 and maps result codes",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b810_0x4b810.c"
+    },
+    {
+      "offset": "0x48",
+      "value": "0x4b980",
+      "ida_name": "sub_4B980",
+      "category": "native_method",
+      "static_behavior": "validates arguments; delegates to sub_62E44 and maps result codes",
+      "pseudocode_file": "work/ida_decompile_interface/0x4b980_0x4b980.c"
+    },
+    {
+      "offset": "0x50",
+      "value": "0x4baf0",
+      "ida_name": "sub_4BAF0",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4baf0_0x4baf0.c"
+    },
+    {
+      "offset": "0x58",
+      "value": "0x4baf8",
+      "ida_name": "sub_4BAF8",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4baf8_0x4baf8.c"
+    },
+    {
+      "offset": "0x60",
+      "value": "0x4bb00",
+      "ida_name": "sub_4BB00",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb00_0x4bb00.c"
+    },
+    {
+      "offset": "0x68",
+      "value": "0x4bb08",
+      "ida_name": "sub_4BB08",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb08_0x4bb08.c"
+    },
+    {
+      "offset": "0x70",
+      "value": "0x4bb10",
+      "ida_name": "sub_4BB10",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb10_0x4bb10.c"
+    },
+    {
+      "offset": "0x78",
+      "value": "0x4bb18",
+      "ida_name": "nullsub_33",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb18_0x4bb18.c"
+    },
+    {
+      "offset": "0x80",
+      "value": "0x4bb1c",
+      "ida_name": "nullsub_34",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb1c_0x4bb1c.c"
+    },
+    {
+      "offset": "0x88",
+      "value": "0x4bb20",
+      "ida_name": "nullsub_35",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb20_0x4bb20.c"
+    },
+    {
+      "offset": "0x90",
+      "value": "0x4bb24",
+      "ida_name": "nullsub_36",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb24_0x4bb24.c"
+    },
+    {
+      "offset": "0x98",
+      "value": "0x4bb28",
+      "ida_name": "nullsub_37",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb28_0x4bb28.c"
+    },
+    {
+      "offset": "0xa0",
+      "value": "0x4bb2c",
+      "ida_name": "nullsub_38",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb2c_0x4bb2c.c"
+    },
+    {
+      "offset": "0xa8",
+      "value": "0x4bb30",
+      "ida_name": "nullsub_39",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb30_0x4bb30.c"
+    },
+    {
+      "offset": "0xb0",
+      "value": "0x4bb34",
+      "ida_name": "nullsub_40",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb34_0x4bb34.c"
+    },
+    {
+      "offset": "0xb8",
+      "value": "0x4bb38",
+      "ida_name": "nullsub_41",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb38_0x4bb38.c"
+    },
+    {
+      "offset": "0xc0",
+      "value": "0x0",
+      "ida_name": null,
+      "category": "null",
+      "static_behavior": "null table entry",
+      "pseudocode_file": null
+    },
+    {
+      "offset": "0xc8",
+      "value": "0x4bb3c",
+      "ida_name": "nullsub_42",
+      "category": "no_op",
+      "static_behavior": "single RET instruction",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb3c_0x4bb3c.c"
+    },
+    {
+      "offset": "0xd0",
+      "value": "0x4bb40",
+      "ida_name": "sub_4BB40",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb40_0x4bb40.c"
+    },
+    {
+      "offset": "0xd8",
+      "value": "0x4bb48",
+      "ida_name": "sub_4BB48",
+      "category": "fixed_status",
+      "static_behavior": "returns constant 16",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb48_0x4bb48.c"
+    },
+    {
+      "offset": "0xe0",
+      "value": "0x4bb50",
+      "ida_name": "sub_4BB50",
+      "category": "native_method",
+      "static_behavior": "writes -1 to an output integer on valid args, then returns 0",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb50_0x4bb50.c"
+    },
+    {
+      "offset": "0xe8",
+      "value": "0x4bb70",
+      "ida_name": "sub_4BB70",
+      "category": "native_method",
+      "static_behavior": "checks whether one bit is set in an input field; returns 16 or 10",
+      "pseudocode_file": "work/ida_decompile_interface/0x4bb70_0x4bb70.c"
+    }
+  ]
+}

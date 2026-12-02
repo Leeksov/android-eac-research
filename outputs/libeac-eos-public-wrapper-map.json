@@ -1,0 +1,169 @@
+{
+  "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+  "scope": "public EOS SDK wrapper -> anti-cheat handle vtable offset; implementation-object vtable and mapping to libeac table remain unresolved",
+  "wrapper_count": 27,
+  "wrappers": [
+    {
+      "name": "EOS_AntiCheatClient_AddNotifyMessageToServer",
+      "export_address": "0xf0423c",
+      "object_vtable_offset": "0xb8",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf0423c_0xf0423c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RemoveNotifyMessageToServer",
+      "export_address": "0xf042a8",
+      "object_vtable_offset": "0xc0",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf042a8_0xf042a8.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_AddNotifyMessageToPeer",
+      "export_address": "0xf042fc",
+      "object_vtable_offset": "0xc8",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf042fc_0xf042fc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RemoveNotifyMessageToPeer",
+      "export_address": "0xf04368",
+      "object_vtable_offset": "0xd0",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04368_0xf04368.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_AddNotifyPeerActionRequired",
+      "export_address": "0xf043bc",
+      "object_vtable_offset": "0xd8",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf043bc_0xf043bc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RemoveNotifyPeerActionRequired",
+      "export_address": "0xf04428",
+      "object_vtable_offset": "0xe0",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04428_0xf04428.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_AddNotifyPeerAuthStatusChanged",
+      "export_address": "0xf0447c",
+      "object_vtable_offset": "0xe8",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf0447c_0xf0447c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RemoveNotifyPeerAuthStatusChanged",
+      "export_address": "0xf044e8",
+      "object_vtable_offset": "0xf0",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf044e8_0xf044e8.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_AddNotifyClientIntegrityViolated",
+      "export_address": "0xf0453c",
+      "object_vtable_offset": "0xf8",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf0453c_0xf0453c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RemoveNotifyClientIntegrityViolated",
+      "export_address": "0xf045a8",
+      "object_vtable_offset": "0x100",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf045a8_0xf045a8.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_BeginSession",
+      "export_address": "0xf045fc",
+      "object_vtable_offset": "0x108",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf045fc_0xf045fc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_EndSession",
+      "export_address": "0xf04664",
+      "object_vtable_offset": "0x110",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04664_0xf04664.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_PollStatus",
+      "export_address": "0xf046cc",
+      "object_vtable_offset": "0x118",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf046cc_0xf046cc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_GetSystemConfig",
+      "export_address": "0xf0473c",
+      "object_vtable_offset": "0x120",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf0473c_0xf0473c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_Reserved02",
+      "export_address": "0xf047a8",
+      "object_vtable_offset": "0x128",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf047a8_0xf047a8.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_GetModuleBuildId",
+      "export_address": "0xf04810",
+      "object_vtable_offset": "0x130",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04810_0xf04810.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_GetSystemRequirementStatus",
+      "export_address": "0xf0487c",
+      "object_vtable_offset": "0x138",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf0487c_0xf0487c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_GetPersistentSetting",
+      "export_address": "0xf048ec",
+      "object_vtable_offset": "0x140",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf048ec_0xf048ec.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_SetPersistentSetting",
+      "export_address": "0xf04958",
+      "object_vtable_offset": "0x148",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04958_0xf04958.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_AddExternalIntegrityCatalog",
+      "export_address": "0xf049c0",
+      "object_vtable_offset": "0x150",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf049c0_0xf049c0.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_ReceiveMessageFromServer",
+      "export_address": "0xf04a28",
+      "object_vtable_offset": "0x158",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04a28_0xf04a28.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_GetProtectMessageOutputLength",
+      "export_address": "0xf04a90",
+      "object_vtable_offset": "0x160",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04a90_0xf04a90.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_ProtectMessage",
+      "export_address": "0xf04afc",
+      "object_vtable_offset": "0x168",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04afc_0xf04afc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_UnprotectMessage",
+      "export_address": "0xf04b6c",
+      "object_vtable_offset": "0x170",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04b6c_0xf04b6c.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_RegisterPeer",
+      "export_address": "0xf04bdc",
+      "object_vtable_offset": "0x178",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04bdc_0xf04bdc.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_UnregisterPeer",
+      "export_address": "0xf04c44",
+      "object_vtable_offset": "0x180",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04c44_0xf04c44.c"
+    },
+    {
+      "name": "EOS_AntiCheatClient_ReceiveMessageFromPeer",
+      "export_address": "0xf04cac",
+      "object_vtable_offset": "0x188",
+      "ida_pseudocode_file": "work/ida_decompile_eos_public/0xf04cac_0xf04cac.c"
+    }
+  ]
+}

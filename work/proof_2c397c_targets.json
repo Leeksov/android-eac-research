@@ -1,0 +1,84 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2c397c",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions under manually validated config bindings; side effects and runtime reachability not proven",
+  "cases": {
+    "0xc1133b99b5482449": {
+      "remaining_boolean_selectors": [
+        "v77",
+        "v83",
+        "v95"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xd3b38"
+        },
+        {
+          "next_state": null,
+          "target": "0xd8290"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd3b38"
+        }
+      ]
+    },
+    "0xb423158cc3fb41b": {
+      "remaining_boolean_selectors": [
+        "v83",
+        "v95"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xd3634"
+        },
+        {
+          "next_state": null,
+          "target": "0xd38a8"
+        },
+        {
+          "next_state": null,
+          "target": "0xd76f8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd38a8"
+        }
+      ]
+    },
+    "0x3c329446b2f03be7": {
+      "remaining_boolean_selectors": [
+        "v138",
+        "v72",
+        "v83",
+        "v95"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc833c"
+        },
+        {
+          "next_state": null,
+          "target": "0xd3634"
+        },
+        {
+          "next_state": null,
+          "target": "0xd6d30"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd6d30"
+        }
+      ]
+    }
+  }
+}

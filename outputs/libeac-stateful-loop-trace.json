@@ -1,0 +1,198 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline continuous-context execution for three synthetic seeds; not proof of runtime reachability or universal behavior",
+  "start_handler": "0x2361d4",
+  "input_state": "0xafa928c3477fb7ef",
+  "traces": [
+    {
+      "seed": 2,
+      "steps": [
+        {
+          "label": "first_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 1,
+          "next_state": "0xd46f16fe3e672d0f",
+          "target": "0xd33a8",
+          "mapped_pages": 0
+        },
+        {
+          "label": "second_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 2,
+          "next_state": "0xe0edc2442cf19e55",
+          "target": "0xd701c",
+          "mapped_pages": 1
+        },
+        {
+          "label": "2c18c8",
+          "terminal": "0x2c3930",
+          "terminal_occurrence": 1,
+          "next_state": "0xaade7aaec26011a7",
+          "target": "0xcc1e0",
+          "mapped_pages": 1
+        },
+        {
+          "label": "14f26c",
+          "terminal": "0x1533e4",
+          "terminal_occurrence": 1,
+          "next_state": "0xaeff4",
+          "target": "0xca980",
+          "mapped_pages": 2
+        }
+      ],
+      "branch_edges": [
+        {
+          "from": "0x2372ec",
+          "to": "0xd33a8"
+        },
+        {
+          "from": "0xd33a8",
+          "to": "0x2361d4"
+        },
+        {
+          "from": "0x2372ec",
+          "to": "0xd701c"
+        },
+        {
+          "from": "0xd701c",
+          "to": "0x2c18c8"
+        },
+        {
+          "from": "0x2c3930",
+          "to": "0xcc1e0"
+        },
+        {
+          "from": "0xcc1e0",
+          "to": "0x14f26c"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "steps": [
+        {
+          "label": "first_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 1,
+          "next_state": "0xd46f16fe3e672d0f",
+          "target": "0xd33a8",
+          "mapped_pages": 0
+        },
+        {
+          "label": "second_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 2,
+          "next_state": "0xe0edc2442cf19e55",
+          "target": "0xd701c",
+          "mapped_pages": 1
+        },
+        {
+          "label": "2c18c8",
+          "terminal": "0x2c3930",
+          "terminal_occurrence": 1,
+          "next_state": "0xaade7aaec26011a7",
+          "target": "0xcc1e0",
+          "mapped_pages": 1
+        },
+        {
+          "label": "14f26c",
+          "terminal": "0x1533e4",
+          "terminal_occurrence": 1,
+          "next_state": "0xaeff4",
+          "target": "0xca980",
+          "mapped_pages": 2
+        }
+      ],
+      "branch_edges": [
+        {
+          "from": "0x2372ec",
+          "to": "0xd33a8"
+        },
+        {
+          "from": "0xd33a8",
+          "to": "0x2361d4"
+        },
+        {
+          "from": "0x2372ec",
+          "to": "0xd701c"
+        },
+        {
+          "from": "0xd701c",
+          "to": "0x2c18c8"
+        },
+        {
+          "from": "0x2c3930",
+          "to": "0xcc1e0"
+        },
+        {
+          "from": "0xcc1e0",
+          "to": "0x14f26c"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "steps": [
+        {
+          "label": "first_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 1,
+          "next_state": "0xd46f16fe3e672d0f",
+          "target": "0xd33a8",
+          "mapped_pages": 0
+        },
+        {
+          "label": "second_2361d4",
+          "terminal": "0x2372ec",
+          "terminal_occurrence": 2,
+          "next_state": "0xe0edc2442cf19e55",
+          "target": "0xd701c",
+          "mapped_pages": 1
+        },
+        {
+          "label": "2c18c8",
+          "terminal": "0x2c3930",
+          "terminal_occurrence": 1,
+          "next_state": "0xaade7aaec26011a7",
+          "target": "0xcc1e0",
+          "mapped_pages": 1
+        },
+        {
+          "label": "14f26c",
+          "terminal": "0x1533e4",
+          "terminal_occurrence": 1,
+          "next_state": "0xaeff4",
+          "target": "0xca980",
+          "mapped_pages": 2
+        }
+      ],
+      "branch_edges": [
+        {
+          "from": "0x2372ec",
+          "to": "0xd33a8"
+        },
+        {
+          "from": "0xd33a8",
+          "to": "0x2361d4"
+        },
+        {
+          "from": "0x2372ec",
+          "to": "0xd701c"
+        },
+        {
+          "from": "0xd701c",
+          "to": "0x2c18c8"
+        },
+        {
+          "from": "0x2c3930",
+          "to": "0xcc1e0"
+        },
+        {
+          "from": "0xcc1e0",
+          "to": "0x14f26c"
+        }
+      ]
+    }
+  ],
+  "final_target_classification": "IDA MCP: 0xCA980 is ADR X17; B 0xC83B8 restore-for-call gateway"
+}

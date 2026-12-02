@@ -1,0 +1,1147 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded synthetic callback from root reporter with artificial syscall/property/libc results; no Android runtime execution or verdict",
+  "entry": "0xd39dc",
+  "scenarios": [
+    {
+      "scenario": "selinux_open_denied_files_missing",
+      "seed": 0,
+      "syscall_responses": {
+        "56": -13,
+        "79": -2
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 18,
+        "__system_property_get": 2
+      },
+      "mapped_pages": 0
+    },
+    {
+      "scenario": "selinux_open_denied_files_missing",
+      "seed": 1,
+      "syscall_responses": {
+        "56": -13,
+        "79": -2
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 18,
+        "__system_property_get": 2
+      },
+      "mapped_pages": 0
+    },
+    {
+      "scenario": "selinux_open_denied_files_missing",
+      "seed": 2,
+      "syscall_responses": {
+        "56": -13,
+        "79": -2
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 76,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 18,
+        "__system_property_get": 2
+      },
+      "mapped_pages": 0
+    },
+    {
+      "scenario": "selinux_open_and_write_success_files_missing",
+      "seed": 0,
+      "syscall_responses": {
+        "56": 3,
+        "64": 13,
+        "57": 0,
+        "79": -2,
+        "63": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 165,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": "u:r:magisk:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": "u:object_r:magisk_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": "u:object_r:magisk_log_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": null
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 63,
+          "name": "read",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 20,
+        "__strlen_chk": 3,
+        "__system_property_get": 2,
+        "malloc": 8,
+        "free": 5,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1,
+        "memcpy": 2
+      },
+      "mapped_pages": 3
+    },
+    {
+      "scenario": "selinux_open_and_write_success_files_missing",
+      "seed": 1,
+      "syscall_responses": {
+        "56": 3,
+        "64": 13,
+        "57": 0,
+        "79": -2,
+        "63": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 165,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": "u:r:magisk:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": "u:object_r:magisk_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": "u:object_r:magisk_log_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": null
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 63,
+          "name": "read",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 20,
+        "__strlen_chk": 3,
+        "__system_property_get": 2,
+        "malloc": 8,
+        "free": 5,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1,
+        "memcpy": 2
+      },
+      "mapped_pages": 3
+    },
+    {
+      "scenario": "selinux_open_and_write_success_files_missing",
+      "seed": 2,
+      "syscall_responses": {
+        "56": 3,
+        "64": 13,
+        "57": 0,
+        "79": -2,
+        "63": 0,
+        "113": 0
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 165,
+      "syscalls": [
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": "u:r:magisk:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7102f00",
+          "arg2": "0xd",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": "u:object_r:magisk_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x19",
+          "arg1_text": null
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7102f00",
+          "arg2": "0x1",
+          "arg1_text": "/sys/fs/selinux/context"
+        },
+        {
+          "number": 64,
+          "name": "write",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": "u:object_r:magisk_log_file:s0"
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7101f00",
+          "arg2": "0x1d",
+          "arg1_text": null
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/sbin/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/debug_ramdisk/.magisk/device/socket"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/magisk"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/data/adb/modules"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/bin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/system/xbin/su"
+        },
+        {
+          "number": 79,
+          "name": "fstatat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101ed0",
+          "arg2": "0x7102f00",
+          "arg1_text": "/vendor/bin/su"
+        },
+        {
+          "number": 56,
+          "name": "openat",
+          "arg0": "0xffffffffffffff9c",
+          "arg1": "0x7101f00",
+          "arg2": "0x0",
+          "arg1_text": "/proc/self/mountinfo"
+        },
+        {
+          "number": 63,
+          "name": "read",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "name": "close",
+          "arg0": "0x3",
+          "arg1": "0x7500000",
+          "arg2": "0x7fff",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        },
+        {
+          "number": 113,
+          "name": "clock_gettime",
+          "arg0": "0x0",
+          "arg1": "0x7101b38",
+          "arg2": "0x1",
+          "arg1_text": null
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.dalvik.vm.native.bridge",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd2840"
+        },
+        {
+          "name": "ro.debuggable",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xcfa14"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 20,
+        "__strlen_chk": 3,
+        "__system_property_get": 2,
+        "malloc": 8,
+        "free": 5,
+        "time": 1,
+        "pthread_mutex_lock": 7,
+        "pthread_mutex_unlock": 7,
+        "syscall": 2,
+        "pthread_mutexattr_init": 1,
+        "pthread_mutexattr_settype": 1,
+        "pthread_mutex_init": 1,
+        "__cxa_atexit": 1,
+        "memcpy": 2
+      },
+      "mapped_pages": 3
+    }
+  ]
+}

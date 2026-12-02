@@ -1,0 +1,55 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1ce788",
+  "scope": "conservative target sets under manually checked Boolean/threshold constraints; next-state effects not proven",
+  "states": {
+    "0x9848067847ff1fb3": {
+      "selectors": [],
+      "targets": [
+        "0xc833c"
+      ],
+      "sampled_targets": [
+        "0xc833c"
+      ]
+    },
+    "0xf0953eab86c3cf5f": {
+      "selectors": [
+        "v40"
+      ],
+      "targets": [
+        "0xcba2c",
+        "0xcf0e4"
+      ],
+      "sampled_targets": [
+        "0xcf0e4"
+      ]
+    },
+    "0xf29f811ca2763763": {
+      "selectors": [
+        "v27",
+        "v37"
+      ],
+      "targets": [
+        "0xca780",
+        "0xd439c",
+        "0xd4580"
+      ],
+      "sampled_targets": [
+        "0xca780",
+        "0xd4580"
+      ]
+    },
+    "0x50862954812b471f": {
+      "selectors": [
+        "v52"
+      ],
+      "targets": [
+        "0xc833c",
+        "0xcb1a8"
+      ],
+      "sampled_targets": [
+        "0xcb1a8"
+      ]
+    }
+  }
+}

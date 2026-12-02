@@ -1,0 +1,20 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "sample_file": "work/bridge_216800_samples.json",
+  "handler": "0x216800",
+  "source": "work/ida_decompile_bridges/0x216800_0x216800.c",
+  "output": "work/proof_bridge_216800_targets.json",
+  "target_inlines": ["v438", "v439", "v441", "v445", "v448", "v458"],
+  "common_bindings": {
+    "v492": "$delta",
+    "v410": "bool",
+    "v483": "bool",
+    "v482": "bool"
+  },
+  "cases": [
+    {"state": "0x236655b3971b938b", "bindings": {"v516": 0, "v509": 0, "v519": 0, "v503": 0, "v411": 0, "v483": 0}},
+    {"state": "0x8b12325bbfd03d25", "bindings": {"v516": 1, "v509": 0, "v519": 0, "v503": 0, "v411": 0}},
+    {"state": "0xbc5259f60eddd0f5", "bindings": {"v516": 1, "v509": 1, "v519": 0, "v503": "bool", "v411": 0}},
+    {"state": "0xdf18804618089355", "bindings": {"v516": 1, "v509": 1, "v519": 1, "v503": "bool", "v411": "bool"}}
+  ]
+}

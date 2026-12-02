@@ -1,0 +1,539 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline GetInterface call with synthetic EOS SDK options, callback, six strings, libc and time; not runtime reachability",
+  "entry": "0x35de0",
+  "options_layout": {
+    "offset_0": "0x600000002",
+    "offset_8": "0xf0",
+    "offset_0x10": "synthetic callback at 0x7300800",
+    "offset_0x18": "six synthetic string pointers at 0x7201000"
+  },
+  "output_buffer": "0x7204000",
+  "runs": [
+    {
+      "seed": 0,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "output_qwords": [
+        {
+          "offset": "0x0",
+          "value": "0x6"
+        },
+        {
+          "offset": "0x8",
+          "value": "0x4b3b8"
+        },
+        {
+          "offset": "0x10",
+          "value": "0x4b57c"
+        },
+        {
+          "offset": "0x18",
+          "value": "0x4b684"
+        },
+        {
+          "offset": "0x20",
+          "value": "0x4b6dc"
+        },
+        {
+          "offset": "0x28",
+          "value": "0x4b760"
+        },
+        {
+          "offset": "0x30",
+          "value": "0x4b768"
+        },
+        {
+          "offset": "0x38",
+          "value": "0x4b7d4"
+        },
+        {
+          "offset": "0x40",
+          "value": "0x4b810"
+        },
+        {
+          "offset": "0x48",
+          "value": "0x4b980"
+        },
+        {
+          "offset": "0x50",
+          "value": "0x4baf0"
+        },
+        {
+          "offset": "0x58",
+          "value": "0x4baf8"
+        },
+        {
+          "offset": "0x60",
+          "value": "0x4bb00"
+        },
+        {
+          "offset": "0x68",
+          "value": "0x4bb08"
+        },
+        {
+          "offset": "0x70",
+          "value": "0x4bb10"
+        },
+        {
+          "offset": "0x78",
+          "value": "0x4bb18"
+        },
+        {
+          "offset": "0x80",
+          "value": "0x4bb1c"
+        },
+        {
+          "offset": "0x88",
+          "value": "0x4bb20"
+        },
+        {
+          "offset": "0x90",
+          "value": "0x4bb24"
+        },
+        {
+          "offset": "0x98",
+          "value": "0x4bb28"
+        },
+        {
+          "offset": "0xa0",
+          "value": "0x4bb2c"
+        },
+        {
+          "offset": "0xa8",
+          "value": "0x4bb30"
+        },
+        {
+          "offset": "0xb0",
+          "value": "0x4bb34"
+        },
+        {
+          "offset": "0xb8",
+          "value": "0x4bb38"
+        },
+        {
+          "offset": "0xc0",
+          "value": "0x0"
+        },
+        {
+          "offset": "0xc8",
+          "value": "0x4bb3c"
+        },
+        {
+          "offset": "0xd0",
+          "value": "0x4bb40"
+        },
+        {
+          "offset": "0xd8",
+          "value": "0x4bb48"
+        },
+        {
+          "offset": "0xe0",
+          "value": "0x4bb50"
+        },
+        {
+          "offset": "0xe8",
+          "value": "0x4bb70"
+        }
+      ],
+      "nonzero_function_pointer_count": 28,
+      "synthetic_callback_entered": false,
+      "output_write_events": [
+        {
+          "pc": "0xd23c8",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x0",
+          "kind": "modeled_memset"
+        },
+        {
+          "pc": "0xc9584",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x7102eb0",
+          "kind": "modeled_memcpy",
+          "source_hex": "0600000000000000b8b30400000000007cb504000000000084b6040000000000dcb604000000000060b704000000000068b7040000000000d4b704000000000010b804000000000080b9040000000000f0ba040000000000f8ba04000000000000bb04000000000008bb04000000000010bb04000000000018bb0400000000001cbb04000000000020bb04000000000024bb04000000000028bb0400000000002cbb04000000000030bb04000000000034bb04000000000038bb04000000000000000000000000003cbb04000000000040bb04000000000048bb04000000000050bb04000000000070bb040000000000"
+        }
+      ],
+      "protected_transitions": 29,
+      "libc_call_counts": {
+        "memset": 2,
+        "memcpy": 2,
+        "strlen": 7,
+        "memmove": 6,
+        "pthread_mutex_lock": 3,
+        "syscall": 1,
+        "pthread_mutex_unlock": 3,
+        "vsnprintf": 1,
+        "malloc": 1
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "seed": 1,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "output_qwords": [
+        {
+          "offset": "0x0",
+          "value": "0x6"
+        },
+        {
+          "offset": "0x8",
+          "value": "0x4b3b8"
+        },
+        {
+          "offset": "0x10",
+          "value": "0x4b57c"
+        },
+        {
+          "offset": "0x18",
+          "value": "0x4b684"
+        },
+        {
+          "offset": "0x20",
+          "value": "0x4b6dc"
+        },
+        {
+          "offset": "0x28",
+          "value": "0x4b760"
+        },
+        {
+          "offset": "0x30",
+          "value": "0x4b768"
+        },
+        {
+          "offset": "0x38",
+          "value": "0x4b7d4"
+        },
+        {
+          "offset": "0x40",
+          "value": "0x4b810"
+        },
+        {
+          "offset": "0x48",
+          "value": "0x4b980"
+        },
+        {
+          "offset": "0x50",
+          "value": "0x4baf0"
+        },
+        {
+          "offset": "0x58",
+          "value": "0x4baf8"
+        },
+        {
+          "offset": "0x60",
+          "value": "0x4bb00"
+        },
+        {
+          "offset": "0x68",
+          "value": "0x4bb08"
+        },
+        {
+          "offset": "0x70",
+          "value": "0x4bb10"
+        },
+        {
+          "offset": "0x78",
+          "value": "0x4bb18"
+        },
+        {
+          "offset": "0x80",
+          "value": "0x4bb1c"
+        },
+        {
+          "offset": "0x88",
+          "value": "0x4bb20"
+        },
+        {
+          "offset": "0x90",
+          "value": "0x4bb24"
+        },
+        {
+          "offset": "0x98",
+          "value": "0x4bb28"
+        },
+        {
+          "offset": "0xa0",
+          "value": "0x4bb2c"
+        },
+        {
+          "offset": "0xa8",
+          "value": "0x4bb30"
+        },
+        {
+          "offset": "0xb0",
+          "value": "0x4bb34"
+        },
+        {
+          "offset": "0xb8",
+          "value": "0x4bb38"
+        },
+        {
+          "offset": "0xc0",
+          "value": "0x0"
+        },
+        {
+          "offset": "0xc8",
+          "value": "0x4bb3c"
+        },
+        {
+          "offset": "0xd0",
+          "value": "0x4bb40"
+        },
+        {
+          "offset": "0xd8",
+          "value": "0x4bb48"
+        },
+        {
+          "offset": "0xe0",
+          "value": "0x4bb50"
+        },
+        {
+          "offset": "0xe8",
+          "value": "0x4bb70"
+        }
+      ],
+      "nonzero_function_pointer_count": 28,
+      "synthetic_callback_entered": false,
+      "output_write_events": [
+        {
+          "pc": "0xd23c8",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x0",
+          "kind": "modeled_memset"
+        },
+        {
+          "pc": "0xc9584",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x7102eb0",
+          "kind": "modeled_memcpy",
+          "source_hex": "0600000000000000b8b30400000000007cb504000000000084b6040000000000dcb604000000000060b704000000000068b7040000000000d4b704000000000010b804000000000080b9040000000000f0ba040000000000f8ba04000000000000bb04000000000008bb04000000000010bb04000000000018bb0400000000001cbb04000000000020bb04000000000024bb04000000000028bb0400000000002cbb04000000000030bb04000000000034bb04000000000038bb04000000000000000000000000003cbb04000000000040bb04000000000048bb04000000000050bb04000000000070bb040000000000"
+        }
+      ],
+      "protected_transitions": 29,
+      "libc_call_counts": {
+        "memset": 2,
+        "memcpy": 2,
+        "strlen": 7,
+        "memmove": 6,
+        "pthread_mutex_lock": 3,
+        "syscall": 1,
+        "pthread_mutex_unlock": 3,
+        "vsnprintf": 1,
+        "malloc": 1
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "seed": 2,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "output_qwords": [
+        {
+          "offset": "0x0",
+          "value": "0x6"
+        },
+        {
+          "offset": "0x8",
+          "value": "0x4b3b8"
+        },
+        {
+          "offset": "0x10",
+          "value": "0x4b57c"
+        },
+        {
+          "offset": "0x18",
+          "value": "0x4b684"
+        },
+        {
+          "offset": "0x20",
+          "value": "0x4b6dc"
+        },
+        {
+          "offset": "0x28",
+          "value": "0x4b760"
+        },
+        {
+          "offset": "0x30",
+          "value": "0x4b768"
+        },
+        {
+          "offset": "0x38",
+          "value": "0x4b7d4"
+        },
+        {
+          "offset": "0x40",
+          "value": "0x4b810"
+        },
+        {
+          "offset": "0x48",
+          "value": "0x4b980"
+        },
+        {
+          "offset": "0x50",
+          "value": "0x4baf0"
+        },
+        {
+          "offset": "0x58",
+          "value": "0x4baf8"
+        },
+        {
+          "offset": "0x60",
+          "value": "0x4bb00"
+        },
+        {
+          "offset": "0x68",
+          "value": "0x4bb08"
+        },
+        {
+          "offset": "0x70",
+          "value": "0x4bb10"
+        },
+        {
+          "offset": "0x78",
+          "value": "0x4bb18"
+        },
+        {
+          "offset": "0x80",
+          "value": "0x4bb1c"
+        },
+        {
+          "offset": "0x88",
+          "value": "0x4bb20"
+        },
+        {
+          "offset": "0x90",
+          "value": "0x4bb24"
+        },
+        {
+          "offset": "0x98",
+          "value": "0x4bb28"
+        },
+        {
+          "offset": "0xa0",
+          "value": "0x4bb2c"
+        },
+        {
+          "offset": "0xa8",
+          "value": "0x4bb30"
+        },
+        {
+          "offset": "0xb0",
+          "value": "0x4bb34"
+        },
+        {
+          "offset": "0xb8",
+          "value": "0x4bb38"
+        },
+        {
+          "offset": "0xc0",
+          "value": "0x0"
+        },
+        {
+          "offset": "0xc8",
+          "value": "0x4bb3c"
+        },
+        {
+          "offset": "0xd0",
+          "value": "0x4bb40"
+        },
+        {
+          "offset": "0xd8",
+          "value": "0x4bb48"
+        },
+        {
+          "offset": "0xe0",
+          "value": "0x4bb50"
+        },
+        {
+          "offset": "0xe8",
+          "value": "0x4bb70"
+        }
+      ],
+      "nonzero_function_pointer_count": 28,
+      "synthetic_callback_entered": false,
+      "output_write_events": [
+        {
+          "pc": "0xd23c8",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x0",
+          "kind": "modeled_memset"
+        },
+        {
+          "pc": "0xc9584",
+          "address": "0x7204000",
+          "size": 240,
+          "value": "0x7102eb0",
+          "kind": "modeled_memcpy",
+          "source_hex": "0600000000000000b8b30400000000007cb504000000000084b6040000000000dcb604000000000060b704000000000068b7040000000000d4b704000000000010b804000000000080b9040000000000f0ba040000000000f8ba04000000000000bb04000000000008bb04000000000010bb04000000000018bb0400000000001cbb04000000000020bb04000000000024bb04000000000028bb0400000000002cbb04000000000030bb04000000000034bb04000000000038bb04000000000000000000000000003cbb04000000000040bb04000000000048bb04000000000050bb04000000000070bb040000000000"
+        }
+      ],
+      "protected_transitions": 29,
+      "libc_call_counts": {
+        "memset": 2,
+        "memcpy": 2,
+        "strlen": 7,
+        "memmove": 6,
+        "pthread_mutex_lock": 3,
+        "syscall": 1,
+        "pthread_mutex_unlock": 3,
+        "vsnprintf": 1,
+        "malloc": 1
+      },
+      "syscalls": [
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        },
+        {
+          "number": 113,
+          "arg0": "0x0"
+        }
+      ],
+      "mapped_pages": 0
+    }
+  ]
+}

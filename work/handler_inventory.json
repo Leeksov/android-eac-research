@@ -1,0 +1,3623 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "candidate first straight-line spans behind exact state-setting thunks; no reachability or semantic proof",
+  "max_scan_bytes": 65536,
+  "candidate_count": 451,
+  "terminal_kinds": {
+    "br": 450,
+    "cbz": 1
+  },
+  "candidates": [
+    {
+      "start": "0x36554",
+      "incoming_thunks": 3,
+      "first_terminal": "0x369ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 295,
+      "status": "bounded"
+    },
+    {
+      "start": "0x37b14",
+      "incoming_thunks": 2,
+      "first_terminal": "0x37de8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 182,
+      "status": "bounded"
+    },
+    {
+      "start": "0x38a7c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x39a14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 999,
+      "status": "bounded"
+    },
+    {
+      "start": "0x39a18",
+      "incoming_thunks": 2,
+      "first_terminal": "0x3a578",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 729,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3a57c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x3abe0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 410,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3b2f4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x3bb84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 549,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3c330",
+      "incoming_thunks": 2,
+      "first_terminal": "0x3d06c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 848,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3d760",
+      "incoming_thunks": 4,
+      "first_terminal": "0x3e3b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 790,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3e3b8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x3f3c4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1028,
+      "status": "bounded"
+    },
+    {
+      "start": "0x3f3c8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x3f9b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 380,
+      "status": "bounded"
+    },
+    {
+      "start": "0x499fc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x49cd4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 183,
+      "status": "bounded"
+    },
+    {
+      "start": "0x4dc38",
+      "incoming_thunks": 2,
+      "first_terminal": "0x4ddb4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 96,
+      "status": "bounded"
+    },
+    {
+      "start": "0x4e7f0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x4f108",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 583,
+      "status": "bounded"
+    },
+    {
+      "start": "0x4f1fc",
+      "incoming_thunks": 1,
+      "first_terminal": "0x4f23c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 17,
+      "status": "bounded"
+    },
+    {
+      "start": "0x607b8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x60b3c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 226,
+      "status": "bounded"
+    },
+    {
+      "start": "0x6178c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x61db0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 394,
+      "status": "bounded"
+    },
+    {
+      "start": "0x7298c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x73288",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 576,
+      "status": "bounded"
+    },
+    {
+      "start": "0x73530",
+      "incoming_thunks": 3,
+      "first_terminal": "0x74054",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 714,
+      "status": "bounded"
+    },
+    {
+      "start": "0x74164",
+      "incoming_thunks": 3,
+      "first_terminal": "0x754e0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1248,
+      "status": "bounded"
+    },
+    {
+      "start": "0x7ecec",
+      "incoming_thunks": 4,
+      "first_terminal": "0x7f1f0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 322,
+      "status": "bounded"
+    },
+    {
+      "start": "0xd9ad8",
+      "incoming_thunks": 3,
+      "first_terminal": "0xdabcc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1086,
+      "status": "bounded"
+    },
+    {
+      "start": "0xdb5fc",
+      "incoming_thunks": 2,
+      "first_terminal": "0xdc4d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 951,
+      "status": "bounded"
+    },
+    {
+      "start": "0xdc4d8",
+      "incoming_thunks": 3,
+      "first_terminal": "0xdd258",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 865,
+      "status": "bounded"
+    },
+    {
+      "start": "0xdd25c",
+      "incoming_thunks": 4,
+      "first_terminal": "0xddde4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 739,
+      "status": "bounded"
+    },
+    {
+      "start": "0xe6740",
+      "incoming_thunks": 1,
+      "first_terminal": "0xe7444",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 834,
+      "status": "bounded"
+    },
+    {
+      "start": "0xe7448",
+      "incoming_thunks": 4,
+      "first_terminal": "0xe7e88",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 657,
+      "status": "bounded"
+    },
+    {
+      "start": "0xe7e8c",
+      "incoming_thunks": 3,
+      "first_terminal": "0xe8b14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 803,
+      "status": "bounded"
+    },
+    {
+      "start": "0xe8b18",
+      "incoming_thunks": 2,
+      "first_terminal": "0xe9dc4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1196,
+      "status": "bounded"
+    },
+    {
+      "start": "0xe9dc8",
+      "incoming_thunks": 2,
+      "first_terminal": "0xeeba4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 4984,
+      "status": "bounded"
+    },
+    {
+      "start": "0xeeba8",
+      "incoming_thunks": 3,
+      "first_terminal": "0xef54c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 618,
+      "status": "bounded"
+    },
+    {
+      "start": "0xef550",
+      "incoming_thunks": 3,
+      "first_terminal": "0xf00a8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 727,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf00ac",
+      "incoming_thunks": 3,
+      "first_terminal": "0xf119c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1085,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf11a0",
+      "incoming_thunks": 4,
+      "first_terminal": "0xf1bc4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 650,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf1bc8",
+      "incoming_thunks": 4,
+      "first_terminal": "0xf245c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 550,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf2460",
+      "incoming_thunks": 1,
+      "first_terminal": "0xf387c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1288,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf408c",
+      "incoming_thunks": 4,
+      "first_terminal": "0xf48a0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 518,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf48a4",
+      "incoming_thunks": 3,
+      "first_terminal": "0xf5e7c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1399,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf5e80",
+      "incoming_thunks": 2,
+      "first_terminal": "0xf6838",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 623,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf683c",
+      "incoming_thunks": 1,
+      "first_terminal": "0xf7668",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 908,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf766c",
+      "incoming_thunks": 1,
+      "first_terminal": "0xf8ea0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1550,
+      "status": "bounded"
+    },
+    {
+      "start": "0xf8ea4",
+      "incoming_thunks": 2,
+      "first_terminal": "0xfafd8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2126,
+      "status": "bounded"
+    },
+    {
+      "start": "0xfafdc",
+      "incoming_thunks": 1,
+      "first_terminal": "0xfd284",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2219,
+      "status": "bounded"
+    },
+    {
+      "start": "0xfd288",
+      "incoming_thunks": 2,
+      "first_terminal": "0xfde88",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 769,
+      "status": "bounded"
+    },
+    {
+      "start": "0xfde8c",
+      "incoming_thunks": 2,
+      "first_terminal": "0xfeec8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1040,
+      "status": "bounded"
+    },
+    {
+      "start": "0xfeecc",
+      "incoming_thunks": 3,
+      "first_terminal": "0xff9ac",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 697,
+      "status": "bounded"
+    },
+    {
+      "start": "0xff9b0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x100a78",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 1075,
+      "status": "bounded"
+    },
+    {
+      "start": "0x100a7c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x10200c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1381,
+      "status": "bounded"
+    },
+    {
+      "start": "0x102010",
+      "incoming_thunks": 2,
+      "first_terminal": "0x103f84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2014,
+      "status": "bounded"
+    },
+    {
+      "start": "0x103f88",
+      "incoming_thunks": 2,
+      "first_terminal": "0x10511c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1126,
+      "status": "bounded"
+    },
+    {
+      "start": "0x105120",
+      "incoming_thunks": 1,
+      "first_terminal": "0x105f64",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 914,
+      "status": "bounded"
+    },
+    {
+      "start": "0x105f68",
+      "incoming_thunks": 2,
+      "first_terminal": "0x107550",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1403,
+      "status": "bounded"
+    },
+    {
+      "start": "0x107554",
+      "incoming_thunks": 1,
+      "first_terminal": "0x108794",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1169,
+      "status": "bounded"
+    },
+    {
+      "start": "0x108798",
+      "incoming_thunks": 2,
+      "first_terminal": "0x109f5c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1522,
+      "status": "bounded"
+    },
+    {
+      "start": "0x109f60",
+      "incoming_thunks": 3,
+      "first_terminal": "0x10ac14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 814,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10ac18",
+      "incoming_thunks": 2,
+      "first_terminal": "0x10b3fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 506,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10b400",
+      "incoming_thunks": 3,
+      "first_terminal": "0x10c3a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1002,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10c3a8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x10d2e8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 977,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10dbe8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x10ed00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1095,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10ed04",
+      "incoming_thunks": 2,
+      "first_terminal": "0x10f7bc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 687,
+      "status": "bounded"
+    },
+    {
+      "start": "0x10f7c0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1102a8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 699,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1102ac",
+      "incoming_thunks": 1,
+      "first_terminal": "0x11136c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1073,
+      "status": "bounded"
+    },
+    {
+      "start": "0x111370",
+      "incoming_thunks": 3,
+      "first_terminal": "0x112064",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 830,
+      "status": "bounded"
+    },
+    {
+      "start": "0x112068",
+      "incoming_thunks": 3,
+      "first_terminal": "0x112a78",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 645,
+      "status": "bounded"
+    },
+    {
+      "start": "0x112a7c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x11376c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 829,
+      "status": "bounded"
+    },
+    {
+      "start": "0x113770",
+      "incoming_thunks": 1,
+      "first_terminal": "0x114708",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 999,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1169e8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1172c8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 569,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1172cc",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1182dc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1029,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1182e0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x118a8c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 492,
+      "status": "bounded"
+    },
+    {
+      "start": "0x118a90",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1199b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 969,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1199b4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x11a288",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 566,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11a28c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x11ac30",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 618,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11ac34",
+      "incoming_thunks": 4,
+      "first_terminal": "0x11bba8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 990,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11bbac",
+      "incoming_thunks": 1,
+      "first_terminal": "0x11cff0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1298,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11cff4",
+      "incoming_thunks": 1,
+      "first_terminal": "0x11df8c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 999,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11df90",
+      "incoming_thunks": 1,
+      "first_terminal": "0x11ea90",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 705,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11ea94",
+      "incoming_thunks": 2,
+      "first_terminal": "0x11f7c8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 846,
+      "status": "bounded"
+    },
+    {
+      "start": "0x11f7cc",
+      "incoming_thunks": 1,
+      "first_terminal": "0x120764",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 999,
+      "status": "bounded"
+    },
+    {
+      "start": "0x120768",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1218a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1104,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1218a8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1227d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 972,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1227d8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x12411c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1618,
+      "status": "bounded"
+    },
+    {
+      "start": "0x124120",
+      "incoming_thunks": 4,
+      "first_terminal": "0x124c18",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 703,
+      "status": "bounded"
+    },
+    {
+      "start": "0x124c1c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x126410",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1534,
+      "status": "bounded"
+    },
+    {
+      "start": "0x126414",
+      "incoming_thunks": 1,
+      "first_terminal": "0x127758",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1234,
+      "status": "bounded"
+    },
+    {
+      "start": "0x12775c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1280fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 617,
+      "status": "bounded"
+    },
+    {
+      "start": "0x128100",
+      "incoming_thunks": 2,
+      "first_terminal": "0x128964",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 538,
+      "status": "bounded"
+    },
+    {
+      "start": "0x128968",
+      "incoming_thunks": 2,
+      "first_terminal": "0x12964c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 826,
+      "status": "bounded"
+    },
+    {
+      "start": "0x129650",
+      "incoming_thunks": 4,
+      "first_terminal": "0x12a180",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 717,
+      "status": "bounded"
+    },
+    {
+      "start": "0x12a184",
+      "incoming_thunks": 4,
+      "first_terminal": "0x12a9d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 533,
+      "status": "bounded"
+    },
+    {
+      "start": "0x12a9d8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x12d44c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2718,
+      "status": "bounded"
+    },
+    {
+      "start": "0x12d450",
+      "incoming_thunks": 1,
+      "first_terminal": "0x12e160",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 837,
+      "status": "bounded"
+    },
+    {
+      "start": "0x12e164",
+      "incoming_thunks": 2,
+      "first_terminal": "0x12ebd8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 670,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1324ac",
+      "incoming_thunks": 3,
+      "first_terminal": "0x133154",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 811,
+      "status": "bounded"
+    },
+    {
+      "start": "0x133158",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1343a0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1171,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1343a4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x134d98",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 638,
+      "status": "bounded"
+    },
+    {
+      "start": "0x134d9c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1360d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1232,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1360dc",
+      "incoming_thunks": 3,
+      "first_terminal": "0x136cd4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 767,
+      "status": "bounded"
+    },
+    {
+      "start": "0x138eac",
+      "incoming_thunks": 2,
+      "first_terminal": "0x139ba4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 831,
+      "status": "bounded"
+    },
+    {
+      "start": "0x139ba8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x13a524",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 608,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13a528",
+      "incoming_thunks": 3,
+      "first_terminal": "0x13aab0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 355,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13aab4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x13b39c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 571,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13b3a0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x13cfdc",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 1808,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13cfe0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x13e098",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1071,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13e09c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x13e8a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 515,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13e8a8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x13f9a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1088,
+      "status": "bounded"
+    },
+    {
+      "start": "0x13f9a8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x140074",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 436,
+      "status": "bounded"
+    },
+    {
+      "start": "0x140078",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1410f8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1057,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1410fc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x142798",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1448,
+      "status": "bounded"
+    },
+    {
+      "start": "0x142e08",
+      "incoming_thunks": 2,
+      "first_terminal": "0x143b94",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 868,
+      "status": "bounded"
+    },
+    {
+      "start": "0x143b98",
+      "incoming_thunks": 1,
+      "first_terminal": "0x144690",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 703,
+      "status": "bounded"
+    },
+    {
+      "start": "0x144694",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1451a0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 708,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1451a4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1459b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 516,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1459b4",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1478b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1984,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1489d4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x14944c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 671,
+      "status": "bounded"
+    },
+    {
+      "start": "0x149450",
+      "incoming_thunks": 4,
+      "first_terminal": "0x149e48",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 639,
+      "status": "bounded"
+    },
+    {
+      "start": "0x149e4c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x14afd8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1124,
+      "status": "bounded"
+    },
+    {
+      "start": "0x14afdc",
+      "incoming_thunks": 4,
+      "first_terminal": "0x14b80c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 525,
+      "status": "bounded"
+    },
+    {
+      "start": "0x14c958",
+      "incoming_thunks": 3,
+      "first_terminal": "0x14d814",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 944,
+      "status": "bounded"
+    },
+    {
+      "start": "0x14d818",
+      "incoming_thunks": 1,
+      "first_terminal": "0x14f268",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1685,
+      "status": "bounded"
+    },
+    {
+      "start": "0x14f26c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1533e4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 4191,
+      "status": "bounded"
+    },
+    {
+      "start": "0x154630",
+      "incoming_thunks": 4,
+      "first_terminal": "0x154fc0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 613,
+      "status": "bounded"
+    },
+    {
+      "start": "0x154fc4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x155740",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 480,
+      "status": "bounded"
+    },
+    {
+      "start": "0x155744",
+      "incoming_thunks": 3,
+      "first_terminal": "0x156058",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 582,
+      "status": "bounded"
+    },
+    {
+      "start": "0x15605c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x156a88",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 652,
+      "status": "bounded"
+    },
+    {
+      "start": "0x156a8c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x157ccc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1169,
+      "status": "bounded"
+    },
+    {
+      "start": "0x157cd0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x158490",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 497,
+      "status": "bounded"
+    },
+    {
+      "start": "0x158494",
+      "incoming_thunks": 1,
+      "first_terminal": "0x158d90",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 576,
+      "status": "bounded"
+    },
+    {
+      "start": "0x158d94",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1596b8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 586,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1596bc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x15a110",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 662,
+      "status": "bounded"
+    },
+    {
+      "start": "0x15a114",
+      "incoming_thunks": 1,
+      "first_terminal": "0x15ba0c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1599,
+      "status": "bounded"
+    },
+    {
+      "start": "0x15ba10",
+      "incoming_thunks": 2,
+      "first_terminal": "0x15defc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2364,
+      "status": "bounded"
+    },
+    {
+      "start": "0x15df00",
+      "incoming_thunks": 3,
+      "first_terminal": "0x15e74c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 532,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1605a0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x160f40",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 617,
+      "status": "bounded"
+    },
+    {
+      "start": "0x160f44",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1618c0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 608,
+      "status": "bounded"
+    },
+    {
+      "start": "0x162a00",
+      "incoming_thunks": 4,
+      "first_terminal": "0x163050",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 405,
+      "status": "bounded"
+    },
+    {
+      "start": "0x163054",
+      "incoming_thunks": 1,
+      "first_terminal": "0x164304",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1197,
+      "status": "bounded"
+    },
+    {
+      "start": "0x164308",
+      "incoming_thunks": 1,
+      "first_terminal": "0x168c74",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 4700,
+      "status": "bounded"
+    },
+    {
+      "start": "0x168c78",
+      "incoming_thunks": 4,
+      "first_terminal": "0x169e30",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1135,
+      "status": "bounded"
+    },
+    {
+      "start": "0x169e34",
+      "incoming_thunks": 4,
+      "first_terminal": "0x16a5ac",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 479,
+      "status": "bounded"
+    },
+    {
+      "start": "0x16a5b0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x16b898",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1211,
+      "status": "bounded"
+    },
+    {
+      "start": "0x16b89c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x16c0d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 527,
+      "status": "bounded"
+    },
+    {
+      "start": "0x16c0d8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x16ced0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 895,
+      "status": "bounded"
+    },
+    {
+      "start": "0x16ced4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x16dc94",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 881,
+      "status": "bounded"
+    },
+    {
+      "start": "0x16f25c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x170420",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1138,
+      "status": "bounded"
+    },
+    {
+      "start": "0x172888",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1730c4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 528,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1730c8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x173ddc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 838,
+      "status": "bounded"
+    },
+    {
+      "start": "0x173de0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1756f4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1606,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1756f8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x176b70",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1311,
+      "status": "bounded"
+    },
+    {
+      "start": "0x176b74",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1772e8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 478,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1772ec",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1784dc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1149,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1784e0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x17a4c0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2041,
+      "status": "bounded"
+    },
+    {
+      "start": "0x17a4c4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x17b038",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 734,
+      "status": "bounded"
+    },
+    {
+      "start": "0x17b03c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1804b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 5406,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1804b4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x181178",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 818,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18117c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x182014",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 935,
+      "status": "bounded"
+    },
+    {
+      "start": "0x182018",
+      "incoming_thunks": 1,
+      "first_terminal": "0x182c70",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 791,
+      "status": "bounded"
+    },
+    {
+      "start": "0x182c74",
+      "incoming_thunks": 2,
+      "first_terminal": "0x183e88",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1158,
+      "status": "bounded"
+    },
+    {
+      "start": "0x183e8c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x184eb0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1034,
+      "status": "bounded"
+    },
+    {
+      "start": "0x184eb4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x18576c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 559,
+      "status": "bounded"
+    },
+    {
+      "start": "0x185770",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1870b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1618,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1870b8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x188a44",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1636,
+      "status": "bounded"
+    },
+    {
+      "start": "0x188a48",
+      "incoming_thunks": 1,
+      "first_terminal": "0x18a164",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1480,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18a168",
+      "incoming_thunks": 1,
+      "first_terminal": "0x18b1fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1062,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18b200",
+      "incoming_thunks": 1,
+      "first_terminal": "0x18cbbc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1648,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18cbc0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x18d6cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 708,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18d6d0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x18e078",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 619,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18e07c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x18e8a8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 524,
+      "status": "bounded"
+    },
+    {
+      "start": "0x18f8ec",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1912dc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1661,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1912e0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x19196c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 420,
+      "status": "bounded"
+    },
+    {
+      "start": "0x19245c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x193358",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 960,
+      "status": "bounded"
+    },
+    {
+      "start": "0x19335c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x193bfc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 553,
+      "status": "bounded"
+    },
+    {
+      "start": "0x193c00",
+      "incoming_thunks": 1,
+      "first_terminal": "0x194cfc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1088,
+      "status": "bounded"
+    },
+    {
+      "start": "0x194d00",
+      "incoming_thunks": 2,
+      "first_terminal": "0x195fd0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1205,
+      "status": "bounded"
+    },
+    {
+      "start": "0x195fd4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1974bc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1339,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1974c0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x197d98",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 567,
+      "status": "bounded"
+    },
+    {
+      "start": "0x197d9c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1990b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1223,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1990b8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x19a550",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1319,
+      "status": "bounded"
+    },
+    {
+      "start": "0x19a554",
+      "incoming_thunks": 3,
+      "first_terminal": "0x19b2c0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 860,
+      "status": "bounded"
+    },
+    {
+      "start": "0x19b2c4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x19b598",
+      "terminal_instruction": "cbz x0, #0x19b5a4",
+      "linear_instructions": 182,
+      "status": "bounded",
+      "sampling_terminal": "0x19c4ec",
+      "sampling_branch_register": "x0",
+      "sampling_note": "branching block; both arms inspected in IDA, but synthetic samples do not prove all runtime outcomes"
+    },
+    {
+      "start": "0x19c4f0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x19d4f0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1025,
+      "status": "bounded"
+    },
+    {
+      "start": "0x19fc54",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1a0c58",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1026,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1a0c5c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1a140c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 493,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1a1410",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1a1fe0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 757,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1a1fe4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1a2aa4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 689,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1a2aa8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1a8c40",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 6247,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1a8c44",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1a9ac4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 929,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1abad4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1acbb8",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 1082,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1acbbc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1adc64",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1067,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1adc68",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ae958",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 829,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ae95c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1afa9c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1105,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b33e0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1b3a04",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 394,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b47c4",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1b5068",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 554,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b506c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1b5bec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 737,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b5bf0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1b6c5c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1052,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b6c60",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1b83fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1512,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1b8400",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1b9348",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 979,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ba56c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1bb064",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 703,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1bb068",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1bbb14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 684,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1bbb18",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1bce00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1211,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1bce04",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1bdff8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1150,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1bdffc",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1be7d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 504,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1be7dc",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1bf8b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1079,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1bf970",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1c03ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 672,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c03f0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1c13a8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1007,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c13ac",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c2c54",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1579,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c2c58",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1c3580",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 587,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c36c8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c4824",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1112,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c4a44",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c569c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 791,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c56a0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c65c8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 971,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c65f0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c7260",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 797,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c7328",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1c86f8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1269,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c86fc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1c98d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1144,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1c9924",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ca94c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1035,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1caa04",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1cb6e4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 825,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1cb868",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1ccc00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1255,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ccc70",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1ccc88",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 7,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ccc8c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1cd470",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 506,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1cd708",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ce600",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 959,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ce788",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1ceecc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 466,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d14ac",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1d26e8",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 1168,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d2758",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1d2e18",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 433,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d2eac",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1d5784",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2615,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d5788",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1d622c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 682,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d6278",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1d6a58",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 505,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d6a5c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1d7534",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 695,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d7538",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1d8e1c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1594,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d8e68",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1d9b78",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 837,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1d9bc4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1da22c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 411,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1da2b4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1db25c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1003,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1db2a8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1dbb28",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 545,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1dbb2c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1dc518",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 636,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1dc588",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1dd884",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1216,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1dd8ac",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1dea3c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1125,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1dea88",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1e0c08",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2145,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e0e64",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1e1968",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 706,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e1990",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1e2334",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 618,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e23a4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1e33b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1029,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e33b8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1e4284",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 948,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e4288",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1e59a0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1479,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e59a4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1e68b8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 966,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e68bc",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1e8034",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1503,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e8080",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1e902c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1004,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e912c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1e9a9c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 605,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1e9b70",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1eac80",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1093,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1eac84",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ebb20",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 936,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ebc90",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1ec10c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 288,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ec1e4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ed4bc",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 1207,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ee990",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1ef640",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 813,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1ef71c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1f098c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1181,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f09d8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x1f15ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 774,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f15f0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1f2038",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 659,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f203c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1f38d0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1574,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f391c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1f4a30",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1094,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f4b0c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1f5780",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 798,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f585c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x1f6c98",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1296,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f6c9c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1f74e4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 531,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f74e8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x1f7e5c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 606,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f7fd4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x1f9090",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1072,
+      "status": "bounded"
+    },
+    {
+      "start": "0x1f9094",
+      "incoming_thunks": 1,
+      "first_terminal": "0x200380",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 7356,
+      "status": "bounded"
+    },
+    {
+      "start": "0x201320",
+      "incoming_thunks": 2,
+      "first_terminal": "0x201a2c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 452,
+      "status": "bounded"
+    },
+    {
+      "start": "0x201a54",
+      "incoming_thunks": 2,
+      "first_terminal": "0x203098",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1426,
+      "status": "bounded"
+    },
+    {
+      "start": "0x20309c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2034bc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 265,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2036a4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2043ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 851,
+      "status": "bounded"
+    },
+    {
+      "start": "0x204480",
+      "incoming_thunks": 3,
+      "first_terminal": "0x204c10",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 485,
+      "status": "bounded"
+    },
+    {
+      "start": "0x204c5c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2056a8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 660,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2056d0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x206ffc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1612,
+      "status": "bounded"
+    },
+    {
+      "start": "0x207024",
+      "incoming_thunks": 4,
+      "first_terminal": "0x207c10",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 764,
+      "status": "bounded"
+    },
+    {
+      "start": "0x207c14",
+      "incoming_thunks": 3,
+      "first_terminal": "0x208940",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 844,
+      "status": "bounded"
+    },
+    {
+      "start": "0x208944",
+      "incoming_thunks": 4,
+      "first_terminal": "0x209124",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 505,
+      "status": "bounded"
+    },
+    {
+      "start": "0x20914c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x20a784",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1423,
+      "status": "bounded"
+    },
+    {
+      "start": "0x20d8a8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x20fdb8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2373,
+      "status": "bounded"
+    },
+    {
+      "start": "0x210718",
+      "incoming_thunks": 3,
+      "first_terminal": "0x210c04",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 316,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2135bc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x213d3c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 481,
+      "status": "bounded"
+    },
+    {
+      "start": "0x213dd0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x215fe4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2182,
+      "status": "bounded"
+    },
+    {
+      "start": "0x21600c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2166d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 436,
+      "status": "bounded"
+    },
+    {
+      "start": "0x219464",
+      "incoming_thunks": 3,
+      "first_terminal": "0x21a000",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 744,
+      "status": "bounded"
+    },
+    {
+      "start": "0x21a028",
+      "incoming_thunks": 1,
+      "first_terminal": "0x21e238",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 4229,
+      "status": "bounded"
+    },
+    {
+      "start": "0x21e850",
+      "incoming_thunks": 2,
+      "first_terminal": "0x21ed14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 306,
+      "status": "bounded"
+    },
+    {
+      "start": "0x21ed18",
+      "incoming_thunks": 4,
+      "first_terminal": "0x21f7a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 676,
+      "status": "bounded"
+    },
+    {
+      "start": "0x21f7f0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2204f4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 834,
+      "status": "bounded"
+    },
+    {
+      "start": "0x220580",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2210f4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 734,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2210f8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x22258c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1318,
+      "status": "bounded"
+    },
+    {
+      "start": "0x224bb4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x226048",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1318,
+      "status": "bounded"
+    },
+    {
+      "start": "0x226244",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2276a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1305,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2276a8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x228828",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1121,
+      "status": "bounded"
+    },
+    {
+      "start": "0x228850",
+      "incoming_thunks": 4,
+      "first_terminal": "0x229210",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 625,
+      "status": "bounded"
+    },
+    {
+      "start": "0x229214",
+      "incoming_thunks": 1,
+      "first_terminal": "0x229d84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 733,
+      "status": "bounded"
+    },
+    {
+      "start": "0x229d88",
+      "incoming_thunks": 1,
+      "first_terminal": "0x22b0fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1246,
+      "status": "bounded"
+    },
+    {
+      "start": "0x22b20c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x22bca4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 679,
+      "status": "bounded"
+    },
+    {
+      "start": "0x22bd80",
+      "incoming_thunks": 2,
+      "first_terminal": "0x22cca8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 971,
+      "status": "bounded"
+    },
+    {
+      "start": "0x22cd84",
+      "incoming_thunks": 3,
+      "first_terminal": "0x22dd74",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1021,
+      "status": "bounded"
+    },
+    {
+      "start": "0x22f4d8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x23016c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 806,
+      "status": "bounded"
+    },
+    {
+      "start": "0x230170",
+      "incoming_thunks": 4,
+      "first_terminal": "0x230c70",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 705,
+      "status": "bounded"
+    },
+    {
+      "start": "0x230d4c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2317cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 673,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2317d0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2325d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 898,
+      "status": "bounded"
+    },
+    {
+      "start": "0x232644",
+      "incoming_thunks": 3,
+      "first_terminal": "0x232ccc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 419,
+      "status": "bounded"
+    },
+    {
+      "start": "0x232d60",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2344cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1500,
+      "status": "bounded"
+    },
+    {
+      "start": "0x234518",
+      "incoming_thunks": 1,
+      "first_terminal": "0x235738",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1161,
+      "status": "bounded"
+    },
+    {
+      "start": "0x235810",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2361d0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 625,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2361d4",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2372ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1095,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2372f0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2390fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1924,
+      "status": "bounded"
+    },
+    {
+      "start": "0x239244",
+      "incoming_thunks": 2,
+      "first_terminal": "0x23986c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 395,
+      "status": "bounded"
+    },
+    {
+      "start": "0x239894",
+      "incoming_thunks": 2,
+      "first_terminal": "0x23e8b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 5129,
+      "status": "bounded"
+    },
+    {
+      "start": "0x23e900",
+      "incoming_thunks": 1,
+      "first_terminal": "0x23f258",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 599,
+      "status": "bounded"
+    },
+    {
+      "start": "0x23f2a4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x23fa00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 472,
+      "status": "bounded"
+    },
+    {
+      "start": "0x23fa04",
+      "incoming_thunks": 4,
+      "first_terminal": "0x23ffcc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 371,
+      "status": "bounded"
+    },
+    {
+      "start": "0x240060",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2411ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1124,
+      "status": "bounded"
+    },
+    {
+      "start": "0x242470",
+      "incoming_thunks": 2,
+      "first_terminal": "0x243a34",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1394,
+      "status": "bounded"
+    },
+    {
+      "start": "0x243a38",
+      "incoming_thunks": 4,
+      "first_terminal": "0x244890",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 919,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2448dc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x246014",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1487,
+      "status": "bounded"
+    },
+    {
+      "start": "0x246084",
+      "incoming_thunks": 2,
+      "first_terminal": "0x246b94",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 709,
+      "status": "bounded"
+    },
+    {
+      "start": "0x246c28",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2477fc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 758,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2479f8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x248330",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 591,
+      "status": "bounded"
+    },
+    {
+      "start": "0x248334",
+      "incoming_thunks": 1,
+      "first_terminal": "0x248d28",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 638,
+      "status": "bounded"
+    },
+    {
+      "start": "0x248d2c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x249600",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 566,
+      "status": "bounded"
+    },
+    {
+      "start": "0x24964c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x24a2d0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 802,
+      "status": "bounded"
+    },
+    {
+      "start": "0x24a2f8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x24b5d0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1207,
+      "status": "bounded"
+    },
+    {
+      "start": "0x24e338",
+      "incoming_thunks": 2,
+      "first_terminal": "0x24f338",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1025,
+      "status": "bounded"
+    },
+    {
+      "start": "0x24f33c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2509bc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1441,
+      "status": "bounded"
+    },
+    {
+      "start": "0x251064",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2519b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 596,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2519fc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2531d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1528,
+      "status": "bounded"
+    },
+    {
+      "start": "0x253224",
+      "incoming_thunks": 3,
+      "first_terminal": "0x253cd8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 686,
+      "status": "bounded"
+    },
+    {
+      "start": "0x253e90",
+      "incoming_thunks": 2,
+      "first_terminal": "0x255368",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1335,
+      "status": "bounded"
+    },
+    {
+      "start": "0x25536c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x255d10",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 618,
+      "status": "bounded"
+    },
+    {
+      "start": "0x255d80",
+      "incoming_thunks": 1,
+      "first_terminal": "0x256128",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 235,
+      "status": "bounded"
+    },
+    {
+      "start": "0x257608",
+      "incoming_thunks": 3,
+      "first_terminal": "0x257d6c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 474,
+      "status": "bounded"
+    },
+    {
+      "start": "0x257e64",
+      "incoming_thunks": 2,
+      "first_terminal": "0x258f3c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1079,
+      "status": "bounded"
+    },
+    {
+      "start": "0x258f64",
+      "incoming_thunks": 4,
+      "first_terminal": "0x259f50",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1020,
+      "status": "bounded"
+    },
+    {
+      "start": "0x25a174",
+      "incoming_thunks": 3,
+      "first_terminal": "0x25ac04",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 677,
+      "status": "bounded"
+    },
+    {
+      "start": "0x25c058",
+      "incoming_thunks": 2,
+      "first_terminal": "0x25ed18",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2865,
+      "status": "bounded"
+    },
+    {
+      "start": "0x25edd0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x25fb58",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 867,
+      "status": "bounded"
+    },
+    {
+      "start": "0x25fbc8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x260b84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1008,
+      "status": "bounded"
+    },
+    {
+      "start": "0x260c18",
+      "incoming_thunks": 1,
+      "first_terminal": "0x262828",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1797,
+      "status": "bounded"
+    },
+    {
+      "start": "0x262970",
+      "incoming_thunks": 4,
+      "first_terminal": "0x263198",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 523,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2631c0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2641d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1031,
+      "status": "bounded"
+    },
+    {
+      "start": "0x264200",
+      "incoming_thunks": 4,
+      "first_terminal": "0x26476c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 348,
+      "status": "bounded"
+    },
+    {
+      "start": "0x264794",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2651b8",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 650,
+      "status": "bounded"
+    },
+    {
+      "start": "0x265204",
+      "incoming_thunks": 3,
+      "first_terminal": "0x266194",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 997,
+      "status": "bounded"
+    },
+    {
+      "start": "0x266344",
+      "incoming_thunks": 1,
+      "first_terminal": "0x270168",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 10122,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2711b8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x271c0c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 662,
+      "status": "bounded"
+    },
+    {
+      "start": "0x271c10",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2724f4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 570,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2724f8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x272ebc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 626,
+      "status": "bounded"
+    },
+    {
+      "start": "0x272ec0",
+      "incoming_thunks": 1,
+      "first_terminal": "0x274708",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1555,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2754ac",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2769b4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1347,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2769b8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2776f4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 848,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27771c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x27c980",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 5274,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27ca80",
+      "incoming_thunks": 2,
+      "first_terminal": "0x27d1a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 458,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27d25c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x27dafc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 553,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27db90",
+      "incoming_thunks": 1,
+      "first_terminal": "0x27f930",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1897,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27f958",
+      "incoming_thunks": 3,
+      "first_terminal": "0x27ff00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 363,
+      "status": "bounded"
+    },
+    {
+      "start": "0x27ff04",
+      "incoming_thunks": 2,
+      "first_terminal": "0x280314",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 261,
+      "status": "bounded"
+    },
+    {
+      "start": "0x280388",
+      "incoming_thunks": 3,
+      "first_terminal": "0x280960",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 375,
+      "status": "bounded"
+    },
+    {
+      "start": "0x280964",
+      "incoming_thunks": 1,
+      "first_terminal": "0x283270",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2628,
+      "status": "bounded"
+    },
+    {
+      "start": "0x283298",
+      "incoming_thunks": 1,
+      "first_terminal": "0x283f78",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 825,
+      "status": "bounded"
+    },
+    {
+      "start": "0x283fa0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x284c5c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 816,
+      "status": "bounded"
+    },
+    {
+      "start": "0x284e0c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x285504",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 447,
+      "status": "bounded"
+    },
+    {
+      "start": "0x285550",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2862cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 864,
+      "status": "bounded"
+    },
+    {
+      "start": "0x286de4",
+      "incoming_thunks": 2,
+      "first_terminal": "0x287db4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1013,
+      "status": "bounded"
+    },
+    {
+      "start": "0x287ddc",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2888a0",
+      "terminal_instruction": "br x1",
+      "linear_instructions": 690,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2893f4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x289eb0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 688,
+      "status": "bounded"
+    },
+    {
+      "start": "0x289eb4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x28a86c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 623,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28a8dc",
+      "incoming_thunks": 4,
+      "first_terminal": "0x28b29c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 625,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28b330",
+      "incoming_thunks": 4,
+      "first_terminal": "0x28bdb0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 673,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28be84",
+      "incoming_thunks": 4,
+      "first_terminal": "0x28c8b0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 652,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28d3c8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x28e544",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1120,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28e548",
+      "incoming_thunks": 2,
+      "first_terminal": "0x28f798",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1173,
+      "status": "bounded"
+    },
+    {
+      "start": "0x28f900",
+      "incoming_thunks": 1,
+      "first_terminal": "0x290f00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1409,
+      "status": "bounded"
+    },
+    {
+      "start": "0x290f50",
+      "incoming_thunks": 2,
+      "first_terminal": "0x291e48",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 959,
+      "status": "bounded"
+    },
+    {
+      "start": "0x291e4c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x292ee0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1062,
+      "status": "bounded"
+    },
+    {
+      "start": "0x292ee4",
+      "incoming_thunks": 3,
+      "first_terminal": "0x293d54",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 925,
+      "status": "bounded"
+    },
+    {
+      "start": "0x293d7c",
+      "incoming_thunks": 1,
+      "first_terminal": "0x294f9c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1161,
+      "status": "bounded"
+    },
+    {
+      "start": "0x295090",
+      "incoming_thunks": 3,
+      "first_terminal": "0x296e48",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1903,
+      "status": "bounded"
+    },
+    {
+      "start": "0x296e94",
+      "incoming_thunks": 3,
+      "first_terminal": "0x29755c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 435,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29760c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2982ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 825,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2982f0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x298cf8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 643,
+      "status": "bounded"
+    },
+    {
+      "start": "0x298d20",
+      "incoming_thunks": 2,
+      "first_terminal": "0x29a080",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1241,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29a084",
+      "incoming_thunks": 2,
+      "first_terminal": "0x29b404",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1249,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29b46c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x29c420",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1006,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29c540",
+      "incoming_thunks": 3,
+      "first_terminal": "0x29d55c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1032,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29d614",
+      "incoming_thunks": 4,
+      "first_terminal": "0x29e064",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 661,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29e068",
+      "incoming_thunks": 4,
+      "first_terminal": "0x29eaec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 674,
+      "status": "bounded"
+    },
+    {
+      "start": "0x29ebc8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x29f8e0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 839,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2a8570",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2ac03c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 3764,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ac094",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2aced0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 912,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2acfac",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2add64",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 879,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2addb0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2ae82c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 672,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2aeb3c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2afd84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1171,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2afdac",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2b0e00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1046,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b0e04",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2b1800",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 640,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b18b8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2b2728",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 925,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b2774",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2b2ffc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 547,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b3048",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2b3a14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 628,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b3a3c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2b4554",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 711,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b45b0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2b526c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 816,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b52b8",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2b60a4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 892,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2b60cc",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2b7c14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1747,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2bd6d0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2bdaac",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 248,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2bdab0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2be670",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 753,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2be674",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2bf554",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 953,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2bf558",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2c00bc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 730,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c18c8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2c3930",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2075,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c397c",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2c45f0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 798,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c463c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2c4d0c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 437,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c4d10",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2c573c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 652,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c5a40",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2c6634",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 766,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c6638",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2c7594",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 984,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c7598",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2c83b8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 905,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2c8404",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2ca1ec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1915,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ca214",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2caecc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 815,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2caed0",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2cc628",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1495,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ccf58",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2cdde4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 932,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2cde30",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2cec10",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 889,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2cec14",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2d0710",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1728,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d0714",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2d1c34",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1353,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d3970",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2d4468",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 703,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d4490",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2d4e48",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 623,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d4f90",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2d5a44",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 686,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d5a58",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2d7324",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1588,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2d734c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2d7d48",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 640,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2dc1d8",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2dcd00",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 715,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2dcd04",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2dd750",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 660,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2dd79c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2ddf94",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 511,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2de04c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2dec18",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 756,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2dec64",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2dff84",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1225,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2dffac",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2e0ca0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 830,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2e0d58",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2e1e30",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1079,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2e1f0c",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2e2688",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 480,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2e26f8",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2e3930",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1167,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2e3934",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2e6368",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2702,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2e6390",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2ea1f0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 3993,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ea1f4",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2eacec",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 703,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ead38",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2ebf40",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1155,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ebf44",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2ecd6c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 907,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ecddc",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2edce4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 963,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ef284",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2f05d8",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1238,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f0774",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2f341c",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 2859,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f3420",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2f3d54",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 590,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f3da0",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2f4a90",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 829,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f4a94",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2f55cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 719,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f568c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2f6290",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 770,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f64ac",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2f7b34",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1443,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f7b38",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2f87a0",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 795,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f87ec",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2f94d4",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 827,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2f9554",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2fa444",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 957,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2fa520",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2fae74",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 598,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2fae78",
+      "incoming_thunks": 1,
+      "first_terminal": "0x2fc038",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1137,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2fc03c",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2fccac",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 797,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2fcd18",
+      "incoming_thunks": 2,
+      "first_terminal": "0x2fdf14",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1152,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2fdf84",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2fea08",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 674,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2feb40",
+      "incoming_thunks": 4,
+      "first_terminal": "0x2ff3cc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 548,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ff3d0",
+      "incoming_thunks": 3,
+      "first_terminal": "0x2ffb58",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 483,
+      "status": "bounded"
+    },
+    {
+      "start": "0x2ffbc8",
+      "incoming_thunks": 1,
+      "first_terminal": "0x3014dc",
+      "terminal_instruction": "br x0",
+      "linear_instructions": 1606,
+      "status": "bounded"
+    }
+  ]
+}

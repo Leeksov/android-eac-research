@@ -1,0 +1,17 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "128 bounded offline synthetic contexts per block; differential transcription check, not runtime reachability proof",
+  "handlers": [
+    "0x1ccc70",
+    "0x4f1fc"
+  ],
+  "seeds_checked": 128,
+  "assertions": [
+    "computed target",
+    "next state",
+    "saved X0",
+    "saved X8",
+    "no extra mapped pages"
+  ],
+  "status": "passed"
+}

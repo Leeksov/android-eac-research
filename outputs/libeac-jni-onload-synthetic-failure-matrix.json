@@ -1,0 +1,464 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "one altered artificial JNI response per case, three offline seeds; not actual Android failures or server policy",
+  "entry": "0xd65bc",
+  "return_sentinel": "0x7400000",
+  "cases": [
+    {
+      "case": "FindClass_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "6": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        17
+      ],
+      "transition_count": 13,
+      "mapped_pages": 0
+    },
+    {
+      "case": "FindClass_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "6": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        17
+      ],
+      "transition_count": 13,
+      "mapped_pages": 0
+    },
+    {
+      "case": "FindClass_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "6": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        17
+      ],
+      "transition_count": 13,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetStaticMethodID_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "113": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetStaticMethodID_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "113": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetStaticMethodID_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "113": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetMethodID_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "33": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetMethodID_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "33": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "GetMethodID_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "33": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        23,
+        17
+      ],
+      "transition_count": 29,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallStaticObjectMethodV_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "115": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallStaticObjectMethodV_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "115": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallStaticObjectMethodV_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "115": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "ExceptionCheck_true",
+      "seed": 0,
+      "changed_jni_response": {
+        "228": "0x1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "ExceptionCheck_true",
+      "seed": 1,
+      "changed_jni_response": {
+        "228": "0x1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "ExceptionCheck_true",
+      "seed": 2,
+      "changed_jni_response": {
+        "228": "0x1"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 31,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallObjectMethodV_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "35": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallObjectMethodV_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "35": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    },
+    {
+      "case": "CallObjectMethodV_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "35": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        17
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    },
+    {
+      "case": "NewGlobalRef_null",
+      "seed": 0,
+      "changed_jni_response": {
+        "21": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        21,
+        23
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    },
+    {
+      "case": "NewGlobalRef_null",
+      "seed": 1,
+      "changed_jni_response": {
+        "21": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        21,
+        23
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    },
+    {
+      "case": "NewGlobalRef_null",
+      "seed": 2,
+      "changed_jni_response": {
+        "21": "0x0"
+      },
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0xffffffff",
+      "jni_indices": [
+        6,
+        113,
+        33,
+        115,
+        23,
+        228,
+        35,
+        23,
+        228,
+        21,
+        23
+      ],
+      "transition_count": 33,
+      "mapped_pages": 0
+    }
+  ]
+}

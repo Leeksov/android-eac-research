@@ -1,0 +1,157 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded integrity callback with empty synthetic dl_iterate_phdr enumeration and artificial smaps responses; no runtime integrity verdict",
+  "entry": "0x3fb00",
+  "cases": [
+    {
+      "case": "smaps_open_denied",
+      "seed": 0,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 14,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1
+      },
+      "mapped_pages": 1
+    },
+    {
+      "case": "smaps_open_denied",
+      "seed": 1,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 14,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1
+      },
+      "mapped_pages": 1
+    },
+    {
+      "case": "smaps_open_denied",
+      "seed": 2,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 14,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1
+      },
+      "mapped_pages": 1
+    },
+    {
+      "case": "smaps_empty_file",
+      "seed": 0,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 15,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        },
+        {
+          "number": 63,
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1,
+        "malloc": 1,
+        "free": 1
+      },
+      "mapped_pages": 1
+    },
+    {
+      "case": "smaps_empty_file",
+      "seed": 1,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 15,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        },
+        {
+          "number": 63,
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1,
+        "malloc": 1,
+        "free": 1
+      },
+      "mapped_pages": 1
+    },
+    {
+      "case": "smaps_empty_file",
+      "seed": 2,
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "return_x0": "0x0",
+      "protected_transitions": 15,
+      "syscalls": [
+        {
+          "number": 56,
+          "arg1_text": "/proc/self/smaps"
+        },
+        {
+          "number": 63,
+          "arg1_text": null
+        },
+        {
+          "number": 57,
+          "arg1_text": null
+        }
+      ],
+      "libc_call_counts": {
+        "dl_iterate_phdr": 1,
+        "memset": 1,
+        "malloc": 1,
+        "free": 1
+      },
+      "mapped_pages": 1
+    }
+  ]
+}

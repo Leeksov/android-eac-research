@@ -1,0 +1,25 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "sample_file": "work/bridge_e4ec4_samples.json",
+  "handler": "0xe4ec4",
+  "source": "work/ida_decompile_bridges/0xe4ec4_0xe4ec4.c",
+  "output": "work/proof_bridge_e4ec4_high.json",
+  "target_inlines": ["v222", "v223", "v224", "v225", "v226", "v227", "v228", "v229", "v230", "v231", "v232", "v233", "v234"],
+  "next_state_assignment": "v0[98]",
+  "next_state_inlines": ["v222", "v223", "v224", "v225", "v226", "v227", "v228", "v229", "v230", "v231", "v232", "v233", "v234"],
+  "common_bindings": {
+    "v297": "$delta",
+    "v4": "$state",
+    "v243": "bool",
+    "v111": "bool",
+    "v168": "bool",
+    "v169": "bool",
+    "v172": "bool",
+    "v256": 1,
+    "v298": 1
+  },
+  "cases": [
+    {"state": "0xe7e529ad94812dad", "bindings": {}},
+    {"state": "0xd3affef6ac109c05", "bindings": {}}
+  ]
+}

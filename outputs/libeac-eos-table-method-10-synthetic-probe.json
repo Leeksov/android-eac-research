@@ -1,0 +1,432 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded offline call of returned table +0x10 at 0x4B57C after synthetic interface creation; arguments are artificial, EOS runtime invocation unproven",
+  "entry": "0x35de0",
+  "table_method_offset": "0x10",
+  "table_method_address": "0x4b57c",
+  "cases": [
+    {
+      "case": "null_argument",
+      "seed": 0,
+      "post_call_x0_argument": "0x0",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0xa",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "null_argument",
+      "seed": 1,
+      "post_call_x0_argument": "0x0",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0xa",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "null_argument",
+      "seed": 2,
+      "post_call_x0_argument": "0x0",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0xa",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "options_pointer",
+      "seed": 0,
+      "post_call_x0_argument": "0x7200000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "options_pointer",
+      "seed": 1,
+      "post_call_x0_argument": "0x7200000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "options_pointer",
+      "seed": 2,
+      "post_call_x0_argument": "0x7200000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "output_table_pointer",
+      "seed": 0,
+      "post_call_x0_argument": "0x7204000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "output_table_pointer",
+      "seed": 1,
+      "post_call_x0_argument": "0x7204000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    },
+    {
+      "case": "output_table_pointer",
+      "seed": 2,
+      "post_call_x0_argument": "0x7204000",
+      "interface_return_x0": "0x0",
+      "post_call_return_x0": "0x2ee1",
+      "stop_pc": "0x7400000",
+      "error": null,
+      "stop_info": {},
+      "interface_transitions": 29,
+      "post_call_transitions": [
+        {
+          "handler": "0x1324ac",
+          "input_state": "0x9b3eacd6a9077d3b",
+          "input_context_pointer": "0x7102cc0",
+          "context_pointer": "0x7102cc0",
+          "terminal": "0x133154",
+          "next_state": "0xffffffffffffffd0",
+          "target": "0xc833c"
+        },
+        {
+          "handler": "0x1324ac",
+          "input_state": "0xd902fadb698344e7",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x133154",
+          "next_state": "0x602cdd361053f5df",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0x602cdd361053f5df",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0xe4f2ca5dd0b8baab",
+          "target": "0xca430"
+        },
+        {
+          "handler": "0x1102ac",
+          "input_state": "0xe4f2ca5dd0b8baab",
+          "input_context_pointer": "0x7102c90",
+          "context_pointer": "0x7102c90",
+          "terminal": "0x11136c",
+          "next_state": "0x0",
+          "target": "0xcaa70"
+        }
+      ],
+      "mapped_pages": 0
+    }
+  ]
+}

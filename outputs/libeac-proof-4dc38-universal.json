@@ -1,0 +1,34 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "64-bit bitvector proof of parsed IDA exit and two context writes for identified input literals; v8 remains arbitrary; v9 cases follow state threshold",
+  "handler": "0x4dc38",
+  "cases": [
+    {
+      "input_state": "0x87aba44880f5b77b",
+      "v9": 0,
+      "v8": "arbitrary 64-bit",
+      "next_state": "0xffffffffffffff60",
+      "slot99": "0xcb328",
+      "target": "0xc833c",
+      "counterexample_query": "unsat"
+    },
+    {
+      "input_state": "0xea4ce20dcb92f759",
+      "v9": 0,
+      "v8": "arbitrary 64-bit",
+      "next_state": "0xea613dbccad8bf7e",
+      "slot99": "0xcb328",
+      "target": "0xd3424",
+      "counterexample_query": "unsat"
+    },
+    {
+      "input_state": "0xea4ce20dcb92f759",
+      "v9": 1,
+      "v8": "arbitrary 64-bit",
+      "next_state": "0xea613dbccad8bf7e",
+      "slot99": "0xcb328",
+      "target": "0xd3424",
+      "counterexample_query": "unsat"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2888ec",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions under manually validated config bindings; side effects and runtime reachability not proven",
+  "cases": {
+    "0x6723834018e84b5": {
+      "remaining_boolean_selectors": [
+        "v106",
+        "v108",
+        "v84"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcb0d8"
+        },
+        {
+          "next_state": null,
+          "target": "0xcea4c"
+        },
+        {
+          "next_state": null,
+          "target": "0xd2768"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xcea4c"
+        }
+      ]
+    },
+    "0x3731804523978299": {
+      "remaining_boolean_selectors": [
+        "v106",
+        "v108",
+        "v84"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcb0d8"
+        },
+        {
+          "next_state": null,
+          "target": "0xce7dc"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xcb0d8"
+        }
+      ]
+    },
+    "0x939b055220a7f527": {
+      "remaining_boolean_selectors": [
+        "v106",
+        "v108",
+        "v74"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9f54"
+        },
+        {
+          "next_state": null,
+          "target": "0xca204"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xca204"
+        }
+      ]
+    },
+    "0xcf98067b56e26ac5": {
+      "remaining_boolean_selectors": [
+        "v106",
+        "v108",
+        "v79"
+      ],
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcf614"
+        },
+        {
+          "next_state": null,
+          "target": "0xd82c4"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd82c4"
+        }
+      ]
+    }
+  }
+}

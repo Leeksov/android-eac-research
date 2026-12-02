@@ -1,0 +1,6 @@
+{
+  "scope": "local predicate only; logical shifts confirmed against IDA instructions",
+  "solver": "unknown",
+  "assertions": 3,
+  "reason_unknown": "timeout"
+}

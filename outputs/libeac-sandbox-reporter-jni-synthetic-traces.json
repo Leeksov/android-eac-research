@@ -1,0 +1,1196 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded sandbox callback under artificial JavaVM, JNIEnv, objects, strings and libc; no Android runtime execution or verdict",
+  "entry": "0x3d334",
+  "synthetic_java_vm_global": "0xC4948 -> 0x7200000",
+  "synthetic_utf_strings": [
+    "/data/user/0/com.epicgames.fortnite/files",
+    "/data/user/0/com.epicgames.fortnite",
+    "/data/app/~~sample/com.epicgames.fortnite/base.apk",
+    "/data/app/~~sample/com.epicgames.fortnite/lib/arm64"
+  ],
+  "runs": [
+    {
+      "seed": 0,
+      "stop_pc": "0x1e8034",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e8034"
+      },
+      "protected_transitions": 80,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f50",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xd3c40"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getFilesDir",
+            "x3": "()Ljava/io/File;"
+          },
+          "return_address": "0xc82e0"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getApplicationInfo",
+            "x3": "()Landroid/content/pm/ApplicationInfo;"
+          },
+          "return_address": "0xcf7bc"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xceb74"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd297c"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getAbsolutePath",
+            "x3": "()Ljava/lang/String;"
+          },
+          "return_address": "0xd44ec"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x10",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xcce84"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x0",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd5ff4"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd0bec"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f80",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "dataDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "sourceDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "nativeLibraryDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xd4984"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xcfc58"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 13,
+        "strlen": 4,
+        "malloc": 5,
+        "memcpy": 4,
+        "time": 1
+      },
+      "loop_first_transition_index": 57,
+      "loop_repeats_recorded": 23,
+      "mapped_pages": 0
+    },
+    {
+      "seed": 1,
+      "stop_pc": "0x1e8034",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e8034"
+      },
+      "protected_transitions": 80,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f50",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xd3c40"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getFilesDir",
+            "x3": "()Ljava/io/File;"
+          },
+          "return_address": "0xc82e0"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getApplicationInfo",
+            "x3": "()Landroid/content/pm/ApplicationInfo;"
+          },
+          "return_address": "0xcf7bc"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xceb74"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd297c"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getAbsolutePath",
+            "x3": "()Ljava/lang/String;"
+          },
+          "return_address": "0xd44ec"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x10",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xcce84"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x0",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd5ff4"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd0bec"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f80",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "dataDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "sourceDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "nativeLibraryDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xd4984"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xcfc58"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 13,
+        "strlen": 4,
+        "malloc": 5,
+        "memcpy": 4,
+        "time": 1
+      },
+      "loop_first_transition_index": 57,
+      "loop_repeats_recorded": 23,
+      "mapped_pages": 0
+    },
+    {
+      "seed": 2,
+      "stop_pc": "0x1e8034",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x1e8034"
+      },
+      "protected_transitions": 80,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102f50",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xd3c40"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getFilesDir",
+            "x3": "()Ljava/io/File;"
+          },
+          "return_address": "0xc82e0"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102f30",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getApplicationInfo",
+            "x3": "()Landroid/content/pm/ApplicationInfo;"
+          },
+          "return_address": "0xcf7bc"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xceb74"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd297c"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102f50"
+          ],
+          "strings": {
+            "x2": "getAbsolutePath",
+            "x3": "()Ljava/lang/String;"
+          },
+          "return_address": "0xd44ec"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x10",
+            "0x7102f50"
+          ],
+          "strings": {},
+          "return_address": "0xcce84"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x0",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204800",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd5ff4"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x10102464c457f",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102e20"
+          ],
+          "strings": {},
+          "return_address": "0xd0bec"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f80",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "dataDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204900",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "sourceDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204a00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x7102f18",
+            "0x7102e30"
+          ],
+          "strings": {
+            "x2": "nativeLibraryDir",
+            "x3": "Ljava/lang/String;"
+          },
+          "return_address": "0x75f98"
+        },
+        {
+          "index": 95,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204500",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75fd0"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204b00",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204400",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xd4984"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x11",
+            "0x7102e30"
+          ],
+          "strings": {},
+          "return_address": "0xcfc58"
+        }
+      ],
+      "libc_call_counts": {
+        "memset": 13,
+        "strlen": 4,
+        "malloc": 5,
+        "memcpy": 4,
+        "time": 1
+      },
+      "loop_first_transition_index": 57,
+      "loop_repeats_recorded": 23,
+      "mapped_pages": 0
+    }
+  ]
+}

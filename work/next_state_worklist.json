@@ -1,0 +1,914 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "ranking by syntactic next-state expression size for divergent handler research; not semantic proof",
+  "handler_count": 52,
+  "parsed_assignment_count": 50,
+  "handlers": [
+    {
+      "handler": "0x16ced4",
+      "proof_status": "proven_target_sets_only_for_identified_literals",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 6,
+      "next_state_assignment": "v4[98]",
+      "next_state_rhs_identifiers": [
+        "v140"
+      ],
+      "next_state_rhs_identifier_count": 1,
+      "next_state_rhs_chars": 28,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2c397c",
+      "proof_status": "proven_target_sets_only_for_identified_literals",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v116"
+      ],
+      "next_state_rhs_identifier_count": 1,
+      "next_state_rhs_chars": 28,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xf8ea4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v719[98]",
+      "next_state_rhs_identifiers": [
+        "v727"
+      ],
+      "next_state_rhs_identifier_count": 1,
+      "next_state_rhs_chars": 28,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1730c8",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v153",
+        "v87"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 66,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2afdac",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 5,
+      "next_state_assignment": "v7[98]",
+      "next_state_rhs_identifiers": [
+        "v181",
+        "v218"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 66,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1cb868",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v195",
+        "v211"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 67,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1e23a4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v161",
+        "v200"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 67,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2448dc",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v262[98]",
+      "next_state_rhs_identifiers": [
+        "v159",
+        "v222"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 67,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2f87ec",
+      "proof_status": "proven_target_sets_only_for_identified_literals",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v105",
+        "v155"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 67,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x3c330",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v108",
+        "v154"
+      ],
+      "next_state_rhs_identifier_count": 2,
+      "next_state_rhs_chars": 67,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x133158",
+      "proof_status": "proven_target_sets_only_for_identified_literals",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 3,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v162",
+        "v208",
+        "v213"
+      ],
+      "next_state_rhs_identifier_count": 3,
+      "next_state_rhs_chars": 42,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x19335c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 8,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v45",
+        "v64",
+        "v68"
+      ],
+      "next_state_rhs_identifier_count": 3,
+      "next_state_rhs_chars": 154,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1e8080",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v6[98]",
+      "next_state_rhs_identifiers": [
+        "v123",
+        "v127",
+        "v173"
+      ],
+      "next_state_rhs_identifier_count": 3,
+      "next_state_rhs_chars": 175,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2e0d58",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 8,
+      "next_state_assignment": "v210[98]",
+      "next_state_rhs_identifiers": [
+        "v133",
+        "v134",
+        "v174"
+      ],
+      "next_state_rhs_identifier_count": 3,
+      "next_state_rhs_chars": 181,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x195fd4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 11,
+      "next_state_assignment": "v282[98]",
+      "next_state_rhs_identifiers": [
+        "v174",
+        "v245",
+        "v248",
+        "v295"
+      ],
+      "next_state_rhs_identifier_count": 4,
+      "next_state_rhs_chars": 190,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1b506c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v145[98]",
+      "next_state_rhs_identifiers": [
+        "v115",
+        "v135",
+        "v90",
+        "v99"
+      ],
+      "next_state_rhs_identifier_count": 4,
+      "next_state_rhs_chars": 293,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x229214",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 8,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v33",
+        "v48",
+        "v77",
+        "v83"
+      ],
+      "next_state_rhs_identifier_count": 4,
+      "next_state_rhs_chars": 329,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x25c058",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v759[98]",
+      "next_state_rhs_identifiers": [
+        "v596",
+        "v628",
+        "v735",
+        "v742"
+      ],
+      "next_state_rhs_identifier_count": 4,
+      "next_state_rhs_chars": 401,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xff9b0",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v4[98]",
+      "next_state_rhs_identifiers": [
+        "v155",
+        "v162",
+        "v166",
+        "v167",
+        "v99"
+      ],
+      "next_state_rhs_identifier_count": 5,
+      "next_state_rhs_chars": 94,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2f0774",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 4,
+      "next_state_assignment": "v626[98]",
+      "next_state_rhs_identifiers": [
+        "v619",
+        "v623",
+        "v630",
+        "v632",
+        "v635"
+      ],
+      "next_state_rhs_identifier_count": 5,
+      "next_state_rhs_chars": 103,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x298d20",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 8,
+      "next_state_assignment": "v1[98]",
+      "next_state_rhs_identifiers": [
+        "v173",
+        "v205",
+        "v247",
+        "v248",
+        "v252"
+      ],
+      "next_state_rhs_identifier_count": 5,
+      "next_state_rhs_chars": 353,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x10ed04",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v17[98]",
+      "next_state_rhs_identifiers": [
+        "v130",
+        "v137",
+        "v49",
+        "v62",
+        "v78"
+      ],
+      "next_state_rhs_identifier_count": 5,
+      "next_state_rhs_chars": 458,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x24e338",
+      "proof_status": "mixed_paired_and_target_only_sets_for_identified_literals",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v3[98]",
+      "next_state_rhs_identifiers": [
+        "v124",
+        "v162",
+        "v165",
+        "v167",
+        "v170",
+        "v171"
+      ],
+      "next_state_rhs_identifier_count": 6,
+      "next_state_rhs_chars": 102,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xeeba8",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v108[98]",
+      "next_state_rhs_identifiers": [
+        "v103",
+        "v107",
+        "v67",
+        "v92",
+        "v97",
+        "v99"
+      ],
+      "next_state_rhs_identifier_count": 6,
+      "next_state_rhs_chars": 106,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1f7fd4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v12[98]",
+      "next_state_rhs_identifiers": [
+        "v201",
+        "v204",
+        "v205",
+        "v206",
+        "v236",
+        "v8"
+      ],
+      "next_state_rhs_identifier_count": 6,
+      "next_state_rhs_chars": 166,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x16f25c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 11,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v133",
+        "v138",
+        "v170",
+        "v171",
+        "v176",
+        "v181"
+      ],
+      "next_state_rhs_identifier_count": 6,
+      "next_state_rhs_chars": 386,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x74164",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v7[98]",
+      "next_state_rhs_identifiers": [
+        "v235",
+        "v267",
+        "v295",
+        "v300",
+        "v306",
+        "v4"
+      ],
+      "next_state_rhs_identifier_count": 6,
+      "next_state_rhs_chars": 405,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1ce788",
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs": 4,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v37",
+        "v55",
+        "v57",
+        "v60",
+        "v61",
+        "v63",
+        "v9"
+      ],
+      "next_state_rhs_identifier_count": 7,
+      "next_state_rhs_chars": 161,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1ba56c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v132[98]",
+      "next_state_rhs_identifiers": [
+        "v101",
+        "v102",
+        "v118",
+        "v120",
+        "v122",
+        "v125",
+        "v25"
+      ],
+      "next_state_rhs_identifier_count": 7,
+      "next_state_rhs_chars": 180,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x4e7f0",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v35",
+        "v62",
+        "v66",
+        "v69",
+        "v71",
+        "v74",
+        "v78"
+      ],
+      "next_state_rhs_identifier_count": 7,
+      "next_state_rhs_chars": 182,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x12d450",
+      "proof_status": "proven_target_sets_only_for_identified_literals",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 6,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v131",
+        "v162",
+        "v176",
+        "v177",
+        "v185",
+        "v65",
+        "v84"
+      ],
+      "next_state_rhs_identifier_count": 7,
+      "next_state_rhs_chars": 205,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2dffac",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 4,
+      "exit_free_variable_count": 8,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v121",
+        "v3",
+        "v68",
+        "v73",
+        "v89",
+        "v91",
+        "v93"
+      ],
+      "next_state_rhs_identifier_count": 7,
+      "next_state_rhs_chars": 478,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xf408c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 4,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v48",
+        "v51",
+        "v57",
+        "v60",
+        "v61",
+        "v64",
+        "v65",
+        "v68"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 83,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1199b4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 4,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v41",
+        "v46",
+        "v79",
+        "v85",
+        "v90",
+        "v92",
+        "v94",
+        "v96"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 104,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x185770",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 6,
+      "next_state_assignment": "v371[98]",
+      "next_state_rhs_identifiers": [
+        "v320",
+        "v323",
+        "v327",
+        "v328",
+        "v329",
+        "v351",
+        "v367",
+        "v426"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 181,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x29ebc8",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v111[98]",
+      "next_state_rhs_identifiers": [
+        "v112",
+        "v119",
+        "v124",
+        "v130",
+        "v133",
+        "v134",
+        "v2",
+        "v99"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 287,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x142e08",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 1,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v11",
+        "v117",
+        "v118",
+        "v121",
+        "v122",
+        "v138",
+        "v70",
+        "v96"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 344,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2bdab0",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 9,
+      "next_state_assignment": "v134[98]",
+      "next_state_rhs_identifiers": [
+        "v102",
+        "v107",
+        "v108",
+        "v116",
+        "v119",
+        "v121",
+        "v5",
+        "v59"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 404,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x100a7c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v136",
+        "v137",
+        "v223",
+        "v226",
+        "v231",
+        "v234",
+        "v237",
+        "v4"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 439,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1bb068",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v107[98]",
+      "next_state_rhs_identifiers": [
+        "v104",
+        "v66",
+        "v7",
+        "v71",
+        "v80",
+        "v83",
+        "v86",
+        "v98"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 444,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x11cff4",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 1,
+      "exit_free_variable_count": 6,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v104",
+        "v133",
+        "v142",
+        "v151",
+        "v153",
+        "v155",
+        "v160",
+        "v2"
+      ],
+      "next_state_rhs_identifier_count": 8,
+      "next_state_rhs_chars": 451,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xfeecc",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 7,
+      "next_state_assignment": "v58[98]",
+      "next_state_rhs_identifiers": [
+        "v105",
+        "v108",
+        "v113",
+        "v117",
+        "v118",
+        "v51",
+        "v75",
+        "v94",
+        "v97"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 209,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x124120",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 4,
+      "exit_free_variable_count": 7,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v20",
+        "v41",
+        "v57",
+        "v70",
+        "v72",
+        "v77",
+        "v79",
+        "v83",
+        "v88"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 374,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2982f0",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v100",
+        "v103",
+        "v108",
+        "v109",
+        "v16",
+        "v80",
+        "v92",
+        "v95",
+        "v97"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 502,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0xdb5fc",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 11,
+      "next_state_assignment": "v3[98]",
+      "next_state_rhs_identifiers": [
+        "v113",
+        "v117",
+        "v132",
+        "v134",
+        "v139",
+        "v140",
+        "v147",
+        "v155",
+        "v166"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 508,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x2e6390",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v1066[98]",
+      "next_state_rhs_identifiers": [
+        "v1047",
+        "v1087",
+        "v1112",
+        "v1113",
+        "v1142",
+        "v891",
+        "v897",
+        "v899",
+        "v902"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 518,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x15ba10",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v541[98]",
+      "next_state_rhs_identifiers": [
+        "v391",
+        "v393",
+        "v445",
+        "v446",
+        "v447",
+        "v448",
+        "v512",
+        "v572",
+        "v574"
+      ],
+      "next_state_rhs_identifier_count": 9,
+      "next_state_rhs_chars": 534,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x21f7f0",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v103",
+        "v104",
+        "v105",
+        "v106",
+        "v109",
+        "v111",
+        "v113",
+        "v127",
+        "v8",
+        "v94"
+      ],
+      "next_state_rhs_identifier_count": 10,
+      "next_state_rhs_chars": 237,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x13e09c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 11,
+      "next_state_assignment": "v0[98]",
+      "next_state_rhs_identifiers": [
+        "v37",
+        "v4",
+        "v48",
+        "v54",
+        "v57",
+        "v61",
+        "v65",
+        "v74",
+        "v77",
+        "v78"
+      ],
+      "next_state_rhs_identifier_count": 10,
+      "next_state_rhs_chars": 476,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1360dc",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 11,
+      "next_state_assignment": "v40[98]",
+      "next_state_rhs_identifiers": [
+        "v102",
+        "v108",
+        "v109",
+        "v115",
+        "v117",
+        "v122",
+        "v125",
+        "v131",
+        "v80",
+        "v89",
+        "v95",
+        "v98"
+      ],
+      "next_state_rhs_identifier_count": 12,
+      "next_state_rhs_chars": 438,
+      "status": "parsed expression surface only"
+    },
+    {
+      "handler": "0x1a1410",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 3,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": null,
+      "status": "ambiguous or missing context+0x310 assignment",
+      "assignment_names": []
+    },
+    {
+      "handler": "0x29b46c",
+      "proof_status": "synthetic_samples_only",
+      "literal_inputs": 2,
+      "exit_free_variable_count": 10,
+      "next_state_assignment": null,
+      "status": "ambiguous or missing context+0x310 assignment",
+      "assignment_names": []
+    }
+  ]
+}

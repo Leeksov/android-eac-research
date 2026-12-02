@@ -1,0 +1,1393 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "bounded hardware reporter callback with artificial JavaVM, JNIEnv, Android ID, package info, properties, libc/time; no real hardware identifier or verdict",
+  "entry": "0x37e5c",
+  "synthetic_java_vm_global": "0xC4948 -> 0x7200000",
+  "synthetic_android_id": "0123456789abcdef",
+  "synthetic_first_install_time": 1700000000000,
+  "runs": [
+    {
+      "seed": 0,
+      "stop_pc": "0x2c3930",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x2c3930"
+      },
+      "protected_transitions": 245,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcd080"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getContentResolver",
+            "x3": "()Landroid/content/ContentResolver;"
+          },
+          "return_address": "0xcd5a8"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102bb0"
+          ],
+          "strings": {},
+          "return_address": "0xce108"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {
+            "x1": "android/provider/Settings$Secure"
+          },
+          "return_address": "0xd3ca0"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getString",
+            "x3": "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "return_address": "0xcc3e0"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0xa",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x1": "android_id",
+            "x3": "android_id"
+          },
+          "return_address": "0xced88"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xcb770"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xce4e0"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xd07fc"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bb1",
+            "0x7102bc1",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcad60"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageManager",
+            "x3": "()Landroid/content/pm/PackageManager;"
+          },
+          "return_address": "0xd0200"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x12",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcd96c"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {
+            "x1": "android/content/pm/PackageManager"
+          },
+          "return_address": "0xd2c08"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageInfo",
+            "x3": "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;"
+          },
+          "return_address": "0xd6ff4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcba80"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102c10",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x1": "android"
+          },
+          "return_address": "0xd10c0"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xc8668"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd82a4"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd0c3c"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd770c"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x7102bc0",
+            "0x7102bb8"
+          ],
+          "strings": {
+            "x2": "firstInstallTime",
+            "x3": "J"
+          },
+          "return_address": "0xd73a4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x11",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xca69c"
+        },
+        {
+          "index": 101,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xd1150"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xcaf24"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0xa",
+            "0x7102b40"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.build.date",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.manufacturer",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.board",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.soc.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.hardware",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        }
+      ],
+      "format_calls": [
+        {
+          "format": "0x%X",
+          "argument": "0x6553f100",
+          "rendered": "0x6553F100",
+          "call_site": "0x6cb5c"
+        }
+      ],
+      "libc_call_counts": {
+        "malloc": 6,
+        "memset": 22,
+        "strlen": 1,
+        "memmove": 2,
+        "free": 4,
+        "__system_property_get": 6,
+        "vsnprintf": 1,
+        "__strlen_chk": 1,
+        "memcpy": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "seed": 1,
+      "stop_pc": "0x2c3930",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x2c3930"
+      },
+      "protected_transitions": 245,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcd080"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getContentResolver",
+            "x3": "()Landroid/content/ContentResolver;"
+          },
+          "return_address": "0xcd5a8"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102bb0"
+          ],
+          "strings": {},
+          "return_address": "0xce108"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {
+            "x1": "android/provider/Settings$Secure"
+          },
+          "return_address": "0xd3ca0"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getString",
+            "x3": "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "return_address": "0xcc3e0"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0xa",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x1": "android_id",
+            "x3": "android_id"
+          },
+          "return_address": "0xced88"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xcb770"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xce4e0"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xd07fc"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bb1",
+            "0x7102bc1",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcad60"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageManager",
+            "x3": "()Landroid/content/pm/PackageManager;"
+          },
+          "return_address": "0xd0200"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x12",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcd96c"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {
+            "x1": "android/content/pm/PackageManager"
+          },
+          "return_address": "0xd2c08"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageInfo",
+            "x3": "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;"
+          },
+          "return_address": "0xd6ff4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcba80"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102c10",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x1": "android"
+          },
+          "return_address": "0xd10c0"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xc8668"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd82a4"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd0c3c"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd770c"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x7102bc0",
+            "0x7102bb8"
+          ],
+          "strings": {
+            "x2": "firstInstallTime",
+            "x3": "J"
+          },
+          "return_address": "0xd73a4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x11",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xca69c"
+        },
+        {
+          "index": 101,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xd1150"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xcaf24"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0xa",
+            "0x7102b40"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.build.date",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.manufacturer",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.board",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.soc.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.hardware",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        }
+      ],
+      "format_calls": [
+        {
+          "format": "0x%X",
+          "argument": "0x6553f100",
+          "rendered": "0x6553F100",
+          "call_site": "0x6cb5c"
+        }
+      ],
+      "libc_call_counts": {
+        "malloc": 6,
+        "memset": 22,
+        "strlen": 1,
+        "memmove": 2,
+        "free": 4,
+        "__system_property_get": 6,
+        "vsnprintf": 1,
+        "__strlen_chk": 1,
+        "memcpy": 1
+      },
+      "mapped_pages": 0
+    },
+    {
+      "seed": 2,
+      "stop_pc": "0x2c3930",
+      "error": null,
+      "stop_info": {
+        "reason": "transition_limit",
+        "address": "0x2c3930"
+      },
+      "protected_transitions": 245,
+      "jni_calls": [
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcd080"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getContentResolver",
+            "x3": "()Landroid/content/ContentResolver;"
+          },
+          "return_address": "0xcd5a8"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x13",
+            "0x7102bb0"
+          ],
+          "strings": {},
+          "return_address": "0xce108"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0x7204200",
+            "0x7102b10"
+          ],
+          "strings": {
+            "x1": "android/provider/Settings$Secure"
+          },
+          "return_address": "0xd3ca0"
+        },
+        {
+          "index": 113,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102c00",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x2": "getString",
+            "x3": "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "return_address": "0xcc3e0"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102bb0",
+            "0xa",
+            "0x7102bb0"
+          ],
+          "strings": {
+            "x1": "android_id",
+            "x3": "android_id"
+          },
+          "return_address": "0xced88"
+        },
+        {
+          "index": 115,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x35e7c"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xcb770"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xce4e0"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204400",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0xd07fc"
+        },
+        {
+          "index": 169,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x0",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75dfc"
+        },
+        {
+          "index": 170,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e34"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204600",
+            "0x7204800",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75e48"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bb1",
+            "0x7102bc1",
+            "0x7102b10"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x10006",
+            "0x0"
+          ],
+          "strings": {
+            "x1": "android/content/Context"
+          },
+          "return_address": "0xcad60"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageManager",
+            "x3": "()Landroid/content/pm/PackageManager;"
+          },
+          "return_address": "0xd0200"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x12",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcd96c"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 6,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {
+            "x1": "android/content/pm/PackageManager"
+          },
+          "return_address": "0xd2c08"
+        },
+        {
+          "index": 33,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0x7102bf8",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x2": "getPackageInfo",
+            "x3": "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;"
+          },
+          "return_address": "0xd6ff4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204100",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {},
+          "return_address": "0xcba80"
+        },
+        {
+          "index": 167,
+          "args": [
+            "0x7202000",
+            "0x7102c10",
+            "0xf",
+            "0x7102bc0"
+          ],
+          "strings": {
+            "x1": "android"
+          },
+          "return_address": "0xd10c0"
+        },
+        {
+          "index": 35,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0x35f18"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204500",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xc8668"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd82a4"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd0c3c"
+        },
+        {
+          "index": 31,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204200",
+            "0x7102b20"
+          ],
+          "strings": {},
+          "return_address": "0xd770c"
+        },
+        {
+          "index": 94,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x7102bc0",
+            "0x7102bb8"
+          ],
+          "strings": {
+            "x2": "firstInstallTime",
+            "x3": "J"
+          },
+          "return_address": "0xd73a4"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204900",
+            "0x11",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xca69c"
+        },
+        {
+          "index": 101,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xd1150"
+        },
+        {
+          "index": 23,
+          "args": [
+            "0x7202000",
+            "0x7204300",
+            "0x7204a00",
+            "0x7102bb8"
+          ],
+          "strings": {},
+          "return_address": "0xcaf24"
+        },
+        {
+          "index": 228,
+          "args": [
+            "0x7202000",
+            "0x7102bc0",
+            "0xa",
+            "0x7102b40"
+          ],
+          "strings": {},
+          "return_address": "0x75d78"
+        }
+      ],
+      "property_calls": [
+        {
+          "name": "ro.build.date",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.manufacturer",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.product.board",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.soc.model",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        },
+        {
+          "name": "ro.hardware",
+          "value": "",
+          "return_length": 0,
+          "call_site": "0xd7798"
+        }
+      ],
+      "format_calls": [
+        {
+          "format": "0x%X",
+          "argument": "0x6553f100",
+          "rendered": "0x6553F100",
+          "call_site": "0x6cb5c"
+        }
+      ],
+      "libc_call_counts": {
+        "malloc": 6,
+        "memset": 22,
+        "strlen": 1,
+        "memmove": 2,
+        "free": 4,
+        "__system_property_get": 6,
+        "vsnprintf": 1,
+        "__strlen_chk": 1,
+        "memcpy": 1
+      },
+      "mapped_pages": 0
+    }
+  ]
+}

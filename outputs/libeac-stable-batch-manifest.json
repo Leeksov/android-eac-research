@@ -1,0 +1,7459 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "IDA MCP decompiled candidate handlers selected by short first-terminal distance; parseability is not a transition proof",
+  "decompiled_handlers": 385,
+  "parsed_exit_expressions": 368,
+  "handlers": [
+    {
+      "handler": "0x103f88",
+      "decompiled_lines": 698,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v191",
+        "v194",
+        "v197",
+        "v225",
+        "v228"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x105120",
+      "decompiled_lines": 434,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x105f68",
+      "decompiled_lines": 1204,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v360"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x107554",
+      "decompiled_lines": 797,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v198",
+        "v224",
+        "v228",
+        "v230",
+        "v238",
+        "v240",
+        "v241"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x108798",
+      "decompiled_lines": 1088,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v358"
+      ],
+      "state_write_assignments": [
+        "v355[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x109f60",
+      "decompiled_lines": 425,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v105",
+        "v108",
+        "v109",
+        "v113",
+        "v138",
+        "v52",
+        "v60",
+        "v70",
+        "v85",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x10ac18",
+      "decompiled_lines": 253,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v15",
+        "v34",
+        "v48",
+        "v53",
+        "v58",
+        "v61",
+        "v64",
+        "v67",
+        "v69",
+        "v7",
+        "v78"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x10b400",
+      "decompiled_lines": 581,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v102",
+        "v154",
+        "v158",
+        "v174"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x10c3a8",
+      "decompiled_lines": 586,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x10dbe8",
+      "decompiled_lines": 839,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v231",
+        "v241",
+        "v242",
+        "v243",
+        "v80"
+      ],
+      "state_write_assignments": [
+        "v228[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x10f7c0",
+      "decompiled_lines": 388,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v105",
+        "v107",
+        "v122",
+        "v70",
+        "v71",
+        "v72",
+        "v75",
+        "v76",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1102ac",
+      "decompiled_lines": 626,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v140",
+        "v142",
+        "v168",
+        "v66"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x111370",
+      "decompiled_lines": 394,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v108",
+        "v110",
+        "v111",
+        "v118",
+        "v122",
+        "v69"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x112068",
+      "decompiled_lines": 307,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v30",
+        "v32",
+        "v54",
+        "v57",
+        "v64",
+        "v72",
+        "v78",
+        "v79",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x112a7c",
+      "decompiled_lines": 448,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v104",
+        "v120",
+        "v122",
+        "v124",
+        "v66",
+        "v76",
+        "v94",
+        "v98"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x113770",
+      "decompiled_lines": 577,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v146",
+        "v151",
+        "v152",
+        "v157",
+        "v183",
+        "v201",
+        "v77"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1169e8",
+      "decompiled_lines": 247,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v36",
+        "v38",
+        "v56",
+        "v57",
+        "v61",
+        "v62",
+        "v63",
+        "v66",
+        "v67",
+        "v68"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1172cc",
+      "decompiled_lines": 637,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v144",
+        "v178",
+        "v179",
+        "v182",
+        "v184",
+        "v185"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1182e0",
+      "decompiled_lines": 201,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v23",
+        "v27",
+        "v29",
+        "v42",
+        "v46",
+        "v48",
+        "v55",
+        "v58",
+        "v61",
+        "v9"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x118a90",
+      "decompiled_lines": 370,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v113",
+        "v29",
+        "v56",
+        "v57",
+        "v59",
+        "v65",
+        "v71",
+        "v72",
+        "v88",
+        "v89"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11a28c",
+      "decompiled_lines": 319,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11ac34",
+      "decompiled_lines": 465,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v124",
+        "v127",
+        "v49",
+        "v66",
+        "v67",
+        "v93",
+        "v94",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11bbac",
+      "decompiled_lines": 813,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v217",
+        "v221",
+        "v227",
+        "v230",
+        "v233",
+        "v235"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11df90",
+      "decompiled_lines": 478,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v113",
+        "v116",
+        "v118",
+        "v121"
+      ],
+      "state_write_assignments": [
+        "v100[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11ea94",
+      "decompiled_lines": 530,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v147",
+        "v149",
+        "v150",
+        "v152",
+        "v153",
+        "v169",
+        "v171"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x11f7cc",
+      "decompiled_lines": 532,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v111",
+        "v117",
+        "v138",
+        "v139",
+        "v142",
+        "v144",
+        "v150",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x120768",
+      "decompiled_lines": 596,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v107",
+        "v110",
+        "v114",
+        "v143",
+        "v145",
+        "v148",
+        "v156",
+        "v184"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1218a8",
+      "decompiled_lines": 645,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v139",
+        "v141",
+        "v159",
+        "v165",
+        "v174",
+        "v183",
+        "v186",
+        "v190",
+        "v199",
+        "v200",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v215[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1227d8",
+      "decompiled_lines": 1039,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v215",
+        "v228",
+        "v233",
+        "v245",
+        "v257",
+        "v268",
+        "v276",
+        "v284",
+        "v286"
+      ],
+      "state_write_assignments": [
+        "v271[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x124c1c",
+      "decompiled_lines": 1074,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v251",
+        "v325",
+        "v337",
+        "v338",
+        "v340"
+      ],
+      "state_write_assignments": [
+        "v32[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x126414",
+      "decompiled_lines": 766,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v139",
+        "v217",
+        "v219",
+        "v225",
+        "v238",
+        "v239",
+        "v240",
+        "v258",
+        "v260"
+      ],
+      "state_write_assignments": [
+        "v29[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x12775c",
+      "decompiled_lines": 288,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v69",
+        "v72",
+        "v80",
+        "v83",
+        "v85",
+        "v91",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x128100",
+      "decompiled_lines": 255,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v15",
+        "v24",
+        "v58",
+        "v62",
+        "v63",
+        "v65",
+        "v67"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x128968",
+      "decompiled_lines": 445,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v125",
+        "v76",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x129650",
+      "decompiled_lines": 363,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v102",
+        "v41",
+        "v65",
+        "v76",
+        "v86",
+        "v87",
+        "v95",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x12a184",
+      "decompiled_lines": 251,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v30",
+        "v46",
+        "v49",
+        "v52",
+        "v6",
+        "v64",
+        "v68",
+        "v70",
+        "v75"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x12a9d8",
+      "decompiled_lines": 1909,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v558",
+        "v560",
+        "v562",
+        "v563"
+      ],
+      "state_write_assignments": [
+        "v529[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x12e164",
+      "decompiled_lines": 361,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v105",
+        "v34",
+        "v52",
+        "v55",
+        "v59",
+        "v83",
+        "v84"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1324ac",
+      "decompiled_lines": 440,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v111",
+        "v126",
+        "v128",
+        "v54",
+        "v84",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v120[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1343a4",
+      "decompiled_lines": 291,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v45",
+        "v51",
+        "v59",
+        "v61",
+        "v66",
+        "v72",
+        "v74",
+        "v75",
+        "v80",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x134d9c",
+      "decompiled_lines": 500,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x138eac",
+      "decompiled_lines": 487,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v138",
+        "v149",
+        "v153",
+        "v161",
+        "v162",
+        "v50",
+        "v75",
+        "v88",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v158[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x139ba8",
+      "decompiled_lines": 310,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v13",
+        "v56",
+        "v60",
+        "v77",
+        "v78",
+        "v80",
+        "v83",
+        "v86",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13a528",
+      "decompiled_lines": 178,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v12",
+        "v16",
+        "v17",
+        "v21",
+        "v27",
+        "v28",
+        "v36",
+        "v42"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13aab4",
+      "decompiled_lines": 276,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v28",
+        "v4",
+        "v44",
+        "v60",
+        "v61",
+        "v64",
+        "v66",
+        "v72",
+        "v75",
+        "v82"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13b3a0",
+      "decompiled_lines": 1135,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v229",
+        "v260",
+        "v263",
+        "v315",
+        "v320",
+        "v323",
+        "v326",
+        "v351",
+        "v390"
+      ],
+      "state_write_assignments": [
+        "v381[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13cfe0",
+      "decompiled_lines": 699,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v143",
+        "v149",
+        "v190",
+        "v192",
+        "v193",
+        "v197",
+        "v207",
+        "v209",
+        "v224",
+        "v251"
+      ],
+      "state_write_assignments": [
+        "v225[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13e8a8",
+      "decompiled_lines": 636,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v130",
+        "v135",
+        "v147",
+        "v170",
+        "v174",
+        "v178",
+        "v181",
+        "v198",
+        "v228",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x13f9a8",
+      "decompiled_lines": 224,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v27",
+        "v53",
+        "v58",
+        "v59",
+        "v60",
+        "v61",
+        "v63"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x140078",
+      "decompiled_lines": 463,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v121"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1410fc",
+      "decompiled_lines": 907,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v311"
+      ],
+      "state_write_assignments": [
+        "v303[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x143b98",
+      "decompiled_lines": 282,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x144694",
+      "decompiled_lines": 335,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v64",
+        "v71",
+        "v72",
+        "v73",
+        "v75",
+        "v80",
+        "v83",
+        "v84",
+        "v89",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1451a4",
+      "decompiled_lines": 257,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v21",
+        "v37",
+        "v65",
+        "v77",
+        "v79",
+        "v80",
+        "v88",
+        "v89"
+      ],
+      "state_write_assignments": [
+        "v45[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1459b4",
+      "decompiled_lines": 216,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1489d4",
+      "decompiled_lines": 339,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v44",
+        "v54",
+        "v58",
+        "v62",
+        "v68",
+        "v78",
+        "v87",
+        "v89",
+        "v94",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x149450",
+      "decompiled_lines": 292,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v10",
+        "v3",
+        "v39",
+        "v55",
+        "v62",
+        "v73",
+        "v77",
+        "v81",
+        "v83",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x149e4c",
+      "decompiled_lines": 593,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v167"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x14afdc",
+      "decompiled_lines": 276,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v16",
+        "v42",
+        "v51",
+        "v54",
+        "v59",
+        "v61",
+        "v63",
+        "v82",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v7[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x14c958",
+      "decompiled_lines": 672,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v158",
+        "v167",
+        "v175",
+        "v183",
+        "v185",
+        "v189",
+        "v191",
+        "v193",
+        "v200",
+        "v227"
+      ],
+      "state_write_assignments": [
+        "v8[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x14d818",
+      "decompiled_lines": 671,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v113",
+        "v127",
+        "v129",
+        "v135",
+        "v138",
+        "v158",
+        "v160",
+        "v207",
+        "v211",
+        "v24",
+        "v70"
+      ],
+      "state_write_assignments": [
+        "v164[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x14f26c",
+      "decompiled_lines": 3673,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1004",
+        "v1170",
+        "v1195",
+        "v1254",
+        "v1328",
+        "v965",
+        "v979",
+        "v985",
+        "v988"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x154630",
+      "decompiled_lines": 270,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v40",
+        "v43",
+        "v49",
+        "v62",
+        "v63",
+        "v67",
+        "v69",
+        "v75",
+        "v78"
+      ],
+      "state_write_assignments": [
+        "v20[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x154fc4",
+      "decompiled_lines": 241,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v21",
+        "v23",
+        "v31",
+        "v36",
+        "v40",
+        "v42",
+        "v58",
+        "v63",
+        "v65"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x155744",
+      "decompiled_lines": 362,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v101",
+        "v3",
+        "v66",
+        "v82",
+        "v84",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x15605c",
+      "decompiled_lines": 287,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v17",
+        "v31",
+        "v42",
+        "v58",
+        "v59",
+        "v62",
+        "v67",
+        "v71",
+        "v73",
+        "v83"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x156a8c",
+      "decompiled_lines": 548,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v107",
+        "v110",
+        "v115",
+        "v116",
+        "v117",
+        "v128",
+        "v139",
+        "v140",
+        "v159",
+        "v180"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x157cd0",
+      "decompiled_lines": 243,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v45",
+        "v54",
+        "v67",
+        "v70",
+        "v74",
+        "v79",
+        "v81",
+        "v83",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x158494",
+      "decompiled_lines": 273,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v18",
+        "v37",
+        "v40",
+        "v46",
+        "v48",
+        "v62",
+        "v66",
+        "v67"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x158d94",
+      "decompiled_lines": 340,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v108",
+        "v109",
+        "v110",
+        "v56",
+        "v62",
+        "v65",
+        "v92",
+        "v94",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1596bc",
+      "decompiled_lines": 435,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v104",
+        "v133",
+        "v136",
+        "v137"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x15a114",
+      "decompiled_lines": 988,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v178",
+        "v221",
+        "v262",
+        "v266"
+      ],
+      "state_write_assignments": [
+        "v252[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x15df00",
+      "decompiled_lines": 279,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v30",
+        "v34",
+        "v46",
+        "v57",
+        "v67",
+        "v72",
+        "v73",
+        "v77",
+        "v78",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1605a0",
+      "decompiled_lines": 301,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v5",
+        "v51",
+        "v57",
+        "v72",
+        "v73",
+        "v76",
+        "v81",
+        "v85",
+        "v90",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v91[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x160f44",
+      "decompiled_lines": 295,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x162a00",
+      "decompiled_lines": 187,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v27",
+        "v33",
+        "v36",
+        "v37",
+        "v40",
+        "v45"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x163054",
+      "decompiled_lines": 807,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v262"
+      ],
+      "state_write_assignments": [
+        "v267[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x164308",
+      "decompiled_lines": 2035,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x168c78",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x169e34",
+      "decompiled_lines": 218,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v33",
+        "v37",
+        "v44",
+        "v46",
+        "v53",
+        "v54",
+        "v58",
+        "v64"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_target_sets_only_for_identified_literals"
+    },
+    {
+      "handler": "0x16a5b0",
+      "decompiled_lines": 774,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v207",
+        "v221",
+        "v224",
+        "v225",
+        "v228",
+        "v231",
+        "v232",
+        "v254",
+        "v262",
+        "v270"
+      ],
+      "state_write_assignments": [
+        "v269[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x16b89c",
+      "decompiled_lines": 259,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v28",
+        "v29",
+        "v37",
+        "v45",
+        "v51",
+        "v60",
+        "v78",
+        "v80"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x16c0d8",
+      "decompiled_lines": 541,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v129",
+        "v140",
+        "v141",
+        "v142"
+      ],
+      "state_write_assignments": [
+        "v144[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x172888",
+      "decompiled_lines": 235,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v15",
+        "v19",
+        "v34",
+        "v48",
+        "v50",
+        "v52",
+        "v56",
+        "v58",
+        "v60",
+        "v67"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x173de0",
+      "decompiled_lines": 1085,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v295"
+      ],
+      "state_write_assignments": [
+        "v331[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1756f8",
+      "decompiled_lines": 708,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v118",
+        "v186",
+        "v188",
+        "v191",
+        "v195",
+        "v199",
+        "v244",
+        "v250",
+        "v251",
+        "v253"
+      ],
+      "state_write_assignments": [
+        "v208[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x176b74",
+      "decompiled_lines": 217,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v27",
+        "v37",
+        "v38",
+        "v46",
+        "v49",
+        "v54",
+        "v57",
+        "v60"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1772ec",
+      "decompiled_lines": 608,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v157"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1784e0",
+      "decompiled_lines": 131,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x17a4c4",
+      "decompiled_lines": 310,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x17b03c",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1804b4",
+      "decompiled_lines": 532,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v117",
+        "v118",
+        "v128",
+        "v133",
+        "v137",
+        "v142",
+        "v148",
+        "v150",
+        "v83"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_target_sets_only_for_identified_literals"
+    },
+    {
+      "handler": "0x18117c",
+      "decompiled_lines": 582,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v104",
+        "v141",
+        "v142",
+        "v29",
+        "v53"
+      ],
+      "state_write_assignments": [
+        "v19[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x182018",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x182c74",
+      "decompiled_lines": 606,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v135",
+        "v144",
+        "v149",
+        "v174",
+        "v180",
+        "v184",
+        "v193",
+        "v195"
+      ],
+      "state_write_assignments": [
+        "v187[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x183e8c",
+      "decompiled_lines": 583,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v142",
+        "v144",
+        "v147",
+        "v165",
+        "v173",
+        "v177",
+        "v179",
+        "v184",
+        "v195"
+      ],
+      "state_write_assignments": [
+        "v188[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x184eb4",
+      "decompiled_lines": 294,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v23",
+        "v36",
+        "v44",
+        "v71",
+        "v72",
+        "v77",
+        "v84",
+        "v85",
+        "v89"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1870b8",
+      "decompiled_lines": 1147,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v191",
+        "v259",
+        "v260",
+        "v263",
+        "v264",
+        "v265",
+        "v327",
+        "v332",
+        "v366",
+        "v369"
+      ],
+      "state_write_assignments": [
+        "v337[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x188a48",
+      "decompiled_lines": 944,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v173",
+        "v180",
+        "v182",
+        "v219",
+        "v223",
+        "v225",
+        "v226",
+        "v228",
+        "v247",
+        "v309"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18a168",
+      "decompiled_lines": 612,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v132",
+        "v160",
+        "v164",
+        "v166",
+        "v167",
+        "v172",
+        "v190",
+        "v73"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18b200",
+      "decompiled_lines": 1274,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v305",
+        "v322",
+        "v330",
+        "v344",
+        "v351",
+        "v356",
+        "v359"
+      ],
+      "state_write_assignments": [
+        "v355[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18cbc0",
+      "decompiled_lines": 343,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v104",
+        "v105",
+        "v15",
+        "v59",
+        "v76",
+        "v80",
+        "v87",
+        "v88",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18d6d0",
+      "decompiled_lines": 311,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v45",
+        "v53",
+        "v56",
+        "v66",
+        "v68",
+        "v72",
+        "v75",
+        "v77",
+        "v79",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18e07c",
+      "decompiled_lines": 249,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v37",
+        "v39",
+        "v45",
+        "v48",
+        "v49",
+        "v51",
+        "v56",
+        "v59",
+        "v61"
+      ],
+      "state_write_assignments": [
+        "v18[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x18f8ec",
+      "decompiled_lines": 1182,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v330",
+        "v369",
+        "v370",
+        "v376",
+        "v378",
+        "v381"
+      ],
+      "state_write_assignments": [
+        "v385[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1912e0",
+      "decompiled_lines": 195,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: unsupported AST node: FuncCall",
+      "exit_free_variables": [],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x19245c",
+      "decompiled_lines": 494,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v148",
+        "v159",
+        "v161",
+        "v163",
+        "v164",
+        "v170",
+        "v74",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x193c00",
+      "decompiled_lines": 57,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x194d00",
+      "decompiled_lines": 818,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v216"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1974c0",
+      "decompiled_lines": 279,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v39",
+        "v55",
+        "v56",
+        "v60",
+        "v67",
+        "v76",
+        "v82",
+        "v86",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x197d9c",
+      "decompiled_lines": 598,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v105",
+        "v109",
+        "v112",
+        "v114",
+        "v162",
+        "v164",
+        "v35",
+        "v55",
+        "v90",
+        "v93"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1990b8",
+      "decompiled_lines": 788,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v210",
+        "v211",
+        "v241",
+        "v244",
+        "v247",
+        "v248",
+        "v252",
+        "v264",
+        "v275",
+        "v276"
+      ],
+      "state_write_assignments": [
+        "v273[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x19a554",
+      "decompiled_lines": 545,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v109",
+        "v110",
+        "v145",
+        "v146",
+        "v147",
+        "v148",
+        "v151",
+        "v160",
+        "v170",
+        "v177"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x19c4f0",
+      "decompiled_lines": 511,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v119",
+        "v123",
+        "v124",
+        "v126",
+        "v130",
+        "v139",
+        "v14",
+        "v143",
+        "v154",
+        "v91",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v10[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x19fc54",
+      "decompiled_lines": 736,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v187",
+        "v207",
+        "v212",
+        "v215",
+        "v217",
+        "v218",
+        "v220"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1a0c5c",
+      "decompiled_lines": 235,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v30",
+        "v31",
+        "v59",
+        "v61",
+        "v64",
+        "v65",
+        "v68",
+        "v9"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1a1fe4",
+      "decompiled_lines": 418,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v102",
+        "v110",
+        "v116",
+        "v52",
+        "v68",
+        "v70",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1a8c44",
+      "decompiled_lines": 529,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v104",
+        "v105",
+        "v126",
+        "v129",
+        "v132",
+        "v136",
+        "v158",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1abad4",
+      "decompiled_lines": 570,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v110",
+        "v144",
+        "v146",
+        "v150",
+        "v152",
+        "v153",
+        "v155",
+        "v160",
+        "v187"
+      ],
+      "state_write_assignments": [
+        "v182[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1acbbc",
+      "decompiled_lines": 352,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1adc68",
+      "decompiled_lines": 423,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v105",
+        "v112",
+        "v115",
+        "v58",
+        "v77",
+        "v88",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v119[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1ae95c",
+      "decompiled_lines": 715,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v158",
+        "v170",
+        "v177",
+        "v188",
+        "v192",
+        "v194",
+        "v201",
+        "v204",
+        "v210"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1b33e0",
+      "decompiled_lines": 181,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v17",
+        "v44",
+        "v47",
+        "v49",
+        "v51",
+        "v52",
+        "v53",
+        "v9"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1b47c4",
+      "decompiled_lines": 320,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v12",
+        "v58",
+        "v60",
+        "v78",
+        "v89",
+        "v93",
+        "v94",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1b5bf0",
+      "decompiled_lines": 632,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v143",
+        "v169",
+        "v173",
+        "v176",
+        "v180",
+        "v181",
+        "v182"
+      ],
+      "state_write_assignments": [
+        "v183[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1b8400",
+      "decompiled_lines": 519,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v118",
+        "v129",
+        "v131",
+        "v132",
+        "v145",
+        "v146",
+        "v148",
+        "v86",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1bbb18",
+      "decompiled_lines": 791,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v200",
+        "v203",
+        "v216",
+        "v218",
+        "v221",
+        "v228",
+        "v250",
+        "v255",
+        "v259",
+        "v260"
+      ],
+      "state_write_assignments": [
+        "v32[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1bce04",
+      "decompiled_lines": 831,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v172",
+        "v173",
+        "v221",
+        "v238",
+        "v241",
+        "v244",
+        "v246",
+        "v254",
+        "v264",
+        "v272",
+        "v275"
+      ],
+      "state_write_assignments": [
+        "v281[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1bdffc",
+      "decompiled_lines": 210,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v11",
+        "v26",
+        "v30",
+        "v50",
+        "v56",
+        "v60",
+        "v61"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1be7dc",
+      "decompiled_lines": 638,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v142",
+        "v144",
+        "v157",
+        "v160",
+        "v163",
+        "v169",
+        "v186"
+      ],
+      "state_write_assignments": [
+        "v181[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1bf970",
+      "decompiled_lines": 314,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v38",
+        "v83",
+        "v87",
+        "v89",
+        "v91",
+        "v95",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c03f0",
+      "decompiled_lines": 559,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v150"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c13ac",
+      "decompiled_lines": 993,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v185",
+        "v234",
+        "v235",
+        "v260",
+        "v263",
+        "v266",
+        "v267",
+        "v273",
+        "v297",
+        "v318"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "mixed_paired_and_target_only_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x1c2c58",
+      "decompiled_lines": 260,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v24",
+        "v31",
+        "v46",
+        "v59",
+        "v65",
+        "v70",
+        "v73",
+        "v78",
+        "v82",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c36c8",
+      "decompiled_lines": 599,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v116",
+        "v123",
+        "v137",
+        "v142",
+        "v144",
+        "v146",
+        "v147",
+        "v153",
+        "v169",
+        "v59"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c4a44",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c56a0",
+      "decompiled_lines": 615,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v107",
+        "v146",
+        "v152",
+        "v156",
+        "v160",
+        "v162",
+        "v164",
+        "v17",
+        "v185",
+        "v188"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c65f0",
+      "decompiled_lines": 485,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v104",
+        "v107",
+        "v125",
+        "v130",
+        "v132",
+        "v53",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v149[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c7328",
+      "decompiled_lines": 808,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v178",
+        "v183",
+        "v194",
+        "v205",
+        "v232",
+        "v235",
+        "v239",
+        "v240",
+        "v277",
+        "v278"
+      ],
+      "state_write_assignments": [
+        "v276[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c86fc",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1c9924",
+      "decompiled_lines": 645,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v153",
+        "v154",
+        "v157",
+        "v160",
+        "v161",
+        "v164",
+        "v186",
+        "v199",
+        "v203",
+        "v204"
+      ],
+      "state_write_assignments": [
+        "v200[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1caa04",
+      "decompiled_lines": 591,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v137",
+        "v142",
+        "v143",
+        "v148",
+        "v160",
+        "v169",
+        "v180",
+        "v182"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1ccc70",
+      "decompiled_lines": 10,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x1ccc8c",
+      "decompiled_lines": 5,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1cd708",
+      "decompiled_lines": 558,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v115",
+        "v126",
+        "v129",
+        "v134",
+        "v175",
+        "v177",
+        "v178",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d14ac",
+      "decompiled_lines": 979,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v248",
+        "v251",
+        "v252",
+        "v253",
+        "v260",
+        "v265",
+        "v276",
+        "v280",
+        "v282"
+      ],
+      "state_write_assignments": [
+        "v264[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d2758",
+      "decompiled_lines": 192,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v20",
+        "v36",
+        "v39",
+        "v42",
+        "v43",
+        "v45",
+        "v52",
+        "v53",
+        "v57"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d2eac",
+      "decompiled_lines": 1809,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v433",
+        "v451",
+        "v475",
+        "v477",
+        "v478",
+        "v484",
+        "v522",
+        "v540",
+        "v601",
+        "v607"
+      ],
+      "state_write_assignments": [
+        "v588[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d5788",
+      "decompiled_lines": 323,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v110",
+        "v55",
+        "v74",
+        "v81",
+        "v85",
+        "v90",
+        "v92",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v102[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d6278",
+      "decompiled_lines": 297,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v44",
+        "v60",
+        "v66",
+        "v67",
+        "v80",
+        "v83",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d6a5c",
+      "decompiled_lines": 336,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v104",
+        "v32",
+        "v39",
+        "v44",
+        "v45",
+        "v50",
+        "v77",
+        "v80",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d7538",
+      "decompiled_lines": 893,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v229",
+        "v230",
+        "v231",
+        "v252",
+        "v254",
+        "v274",
+        "v292",
+        "v297"
+      ],
+      "state_write_assignments": [
+        "v273[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d8e68",
+      "decompiled_lines": 541,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v150",
+        "v156",
+        "v157",
+        "v159",
+        "v161"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1d9bc4",
+      "decompiled_lines": 208,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v36",
+        "v38",
+        "v39",
+        "v44",
+        "v54",
+        "v55",
+        "v56",
+        "v59"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x1da2b4",
+      "decompiled_lines": 487,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v116",
+        "v133",
+        "v136",
+        "v138",
+        "v141",
+        "v147",
+        "v152",
+        "v154",
+        "v94",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1db2a8",
+      "decompiled_lines": 241,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v18",
+        "v33",
+        "v35",
+        "v56",
+        "v58",
+        "v66",
+        "v75"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1dbb2c",
+      "decompiled_lines": 331,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v25",
+        "v58",
+        "v69",
+        "v71",
+        "v72",
+        "v80",
+        "v83",
+        "v86",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1dc588",
+      "decompiled_lines": 673,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v126",
+        "v136",
+        "v151",
+        "v154",
+        "v156",
+        "v157",
+        "v172",
+        "v187",
+        "v191",
+        "v214"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1dd8ac",
+      "decompiled_lines": 683,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v154",
+        "v163",
+        "v167",
+        "v179",
+        "v184",
+        "v185",
+        "v187",
+        "v198",
+        "v215",
+        "v216",
+        "v225"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1dea88",
+      "decompiled_lines": 2157,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v692",
+        "v733",
+        "v734",
+        "v736"
+      ],
+      "state_write_assignments": [
+        "v709[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e0e64",
+      "decompiled_lines": 335,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v38",
+        "v62",
+        "v72",
+        "v73",
+        "v75",
+        "v81",
+        "v85",
+        "v86",
+        "v88",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v94[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e1990",
+      "decompiled_lines": 278,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v42",
+        "v64",
+        "v67",
+        "v68",
+        "v74",
+        "v75",
+        "v77"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e33b8",
+      "decompiled_lines": 603,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v112",
+        "v131",
+        "v151",
+        "v152",
+        "v154",
+        "v158",
+        "v161",
+        "v168",
+        "v174",
+        "v188",
+        "v193"
+      ],
+      "state_write_assignments": [
+        "v192[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e4288",
+      "decompiled_lines": 1009,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v221",
+        "v263",
+        "v268",
+        "v280",
+        "v287",
+        "v290",
+        "v311",
+        "v320",
+        "v322",
+        "v324"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e59a4",
+      "decompiled_lines": 410,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v118",
+        "v123",
+        "v60",
+        "v61",
+        "v79",
+        "v80",
+        "v86",
+        "v91",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e68bc",
+      "decompiled_lines": 937,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v213",
+        "v222",
+        "v230",
+        "v236",
+        "v239",
+        "v250",
+        "v259",
+        "v265",
+        "v269"
+      ],
+      "state_write_assignments": [
+        "v270[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e912c",
+      "decompiled_lines": 270,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v25",
+        "v35",
+        "v36",
+        "v38",
+        "v57",
+        "v61",
+        "v68",
+        "v71",
+        "v74",
+        "v76"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1e9b70",
+      "decompiled_lines": 685,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v189"
+      ],
+      "state_write_assignments": [
+        "v28[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1eac84",
+      "decompiled_lines": 509,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v128",
+        "v147",
+        "v149",
+        "v153",
+        "v156",
+        "v157"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1ebc90",
+      "decompiled_lines": 127,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v29",
+        "v32",
+        "v35",
+        "v37",
+        "v38"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x1ec1e4",
+      "decompiled_lines": 688,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v147",
+        "v149",
+        "v186",
+        "v190",
+        "v192",
+        "v195",
+        "v198",
+        "v218",
+        "v219",
+        "v224"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1ee990",
+      "decompiled_lines": 465,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v112",
+        "v118",
+        "v123",
+        "v125",
+        "v130",
+        "v131",
+        "v133",
+        "v150",
+        "v152",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v81[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1ef71c",
+      "decompiled_lines": 815,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v202",
+        "v203",
+        "v207",
+        "v210",
+        "v213",
+        "v233",
+        "v235",
+        "v245",
+        "v254",
+        "v255"
+      ],
+      "state_write_assignments": [
+        "v34[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f09d8",
+      "decompiled_lines": 373,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v26",
+        "v48",
+        "v72",
+        "v73",
+        "v77",
+        "v79",
+        "v80",
+        "v93",
+        "v97"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f15f0",
+      "decompiled_lines": 394,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1",
+        "v102",
+        "v103",
+        "v104",
+        "v105",
+        "v125",
+        "v64",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f203c",
+      "decompiled_lines": 1192,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v249",
+        "v308",
+        "v322",
+        "v337",
+        "v351",
+        "v352",
+        "v413",
+        "v415"
+      ],
+      "state_write_assignments": [
+        "v416[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f391c",
+      "decompiled_lines": 573,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v118",
+        "v125",
+        "v133",
+        "v137",
+        "v157",
+        "v179",
+        "v187",
+        "v57",
+        "v76",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f4b0c",
+      "decompiled_lines": 429,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v110",
+        "v122",
+        "v73",
+        "v76",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f585c",
+      "decompiled_lines": 852,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v187",
+        "v191",
+        "v193",
+        "v206",
+        "v228",
+        "v235",
+        "v244",
+        "v250",
+        "v256",
+        "v258"
+      ],
+      "state_write_assignments": [
+        "v253[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f6c9c",
+      "decompiled_lines": 282,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v53",
+        "v59",
+        "v65",
+        "v67",
+        "v69",
+        "v77",
+        "v83",
+        "v85",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x1f74e8",
+      "decompiled_lines": 270,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v15",
+        "v20",
+        "v22",
+        "v30",
+        "v32",
+        "v51",
+        "v66",
+        "v72",
+        "v75",
+        "v77"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x201320",
+      "decompiled_lines": 354,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v31"
+      ],
+      "state_write_assignments": [
+        "v6[98]"
+      ],
+      "proof_status": "mixed_paired_and_target_only_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x201a54",
+      "decompiled_lines": 1099,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v209",
+        "v285",
+        "v293",
+        "v294"
+      ],
+      "state_write_assignments": [
+        "v261[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x20309c",
+      "decompiled_lines": 133,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v22",
+        "v24",
+        "v27",
+        "v35"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x2036a4",
+      "decompiled_lines": 541,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v140",
+        "v147",
+        "v153",
+        "v155",
+        "v164",
+        "v165",
+        "v166",
+        "v167",
+        "v83",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v23[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x204480",
+      "decompiled_lines": 222,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v49",
+        "v50",
+        "v62",
+        "v64",
+        "v68"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x204c5c",
+      "decompiled_lines": 302,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v49",
+        "v52",
+        "v69",
+        "v78",
+        "v80",
+        "v88",
+        "v89",
+        "v92",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2056d0",
+      "decompiled_lines": 735,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v138",
+        "v140",
+        "v143",
+        "v144",
+        "v147",
+        "v173",
+        "v184",
+        "v210",
+        "v213",
+        "v219",
+        "v88"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x207024",
+      "decompiled_lines": 435,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v108",
+        "v112",
+        "v114",
+        "v117",
+        "v85",
+        "v88",
+        "v91",
+        "v94",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x207c14",
+      "decompiled_lines": 524,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v146"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x208944",
+      "decompiled_lines": 282,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v38",
+        "v49",
+        "v57",
+        "v64",
+        "v69",
+        "v72",
+        "v74",
+        "v75",
+        "v80"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x20914c",
+      "decompiled_lines": 987,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v282",
+        "v290",
+        "v295",
+        "v296",
+        "v298"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x20d8a8",
+      "decompiled_lines": 1797,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v508",
+        "v514",
+        "v518",
+        "v520",
+        "v521"
+      ],
+      "state_write_assignments": [
+        "v496[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x210718",
+      "decompiled_lines": 136,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v17",
+        "v25",
+        "v26",
+        "v27",
+        "v29",
+        "v30",
+        "v33"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2135bc",
+      "decompiled_lines": 254,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v11",
+        "v31",
+        "v66",
+        "v67",
+        "v70",
+        "v71",
+        "v74",
+        "v75",
+        "v8"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x213dd0",
+      "decompiled_lines": 1371,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v279",
+        "v351",
+        "v360",
+        "v364",
+        "v365",
+        "v420",
+        "v432",
+        "v458",
+        "v475",
+        "v488"
+      ],
+      "state_write_assignments": [
+        "v470[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x21600c",
+      "decompiled_lines": 197,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v16",
+        "v17",
+        "v32",
+        "v50",
+        "v51",
+        "v52"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x219464",
+      "decompiled_lines": 523,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v108",
+        "v131",
+        "v135",
+        "v137",
+        "v139",
+        "v146",
+        "v157",
+        "v162",
+        "v40",
+        "v80",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x21a028",
+      "decompiled_lines": 3346,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1134",
+        "v1147",
+        "v807",
+        "v877",
+        "v919",
+        "v920",
+        "v927",
+        "v933",
+        "v939",
+        "v940",
+        "v941"
+      ],
+      "state_write_assignments": [
+        "v1133[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x21e850",
+      "decompiled_lines": 124,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v13",
+        "v24",
+        "v25",
+        "v31",
+        "v33",
+        "v9"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x21ed18",
+      "decompiled_lines": 274,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v36",
+        "v44",
+        "v53",
+        "v57",
+        "v62",
+        "v68",
+        "v71",
+        "v73",
+        "v83",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v85[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x220580",
+      "decompiled_lines": 308,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v29",
+        "v32",
+        "v42",
+        "v45",
+        "v46",
+        "v72",
+        "v74",
+        "v77",
+        "v78",
+        "v88",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2210f8",
+      "decompiled_lines": 757,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v144",
+        "v191",
+        "v194",
+        "v199",
+        "v204",
+        "v83",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x224bb4",
+      "decompiled_lines": 1060,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v345"
+      ],
+      "state_write_assignments": [
+        "v336[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x226244",
+      "decompiled_lines": 832,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v131",
+        "v142",
+        "v189",
+        "v195",
+        "v205",
+        "v207",
+        "v233",
+        "v270",
+        "v272",
+        "v275"
+      ],
+      "state_write_assignments": [
+        "v5[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2276a8",
+      "decompiled_lines": 698,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v125",
+        "v139",
+        "v140",
+        "v148",
+        "v177",
+        "v182",
+        "v187",
+        "v189",
+        "v204",
+        "v227"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x228850",
+      "decompiled_lines": 271,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v19",
+        "v44",
+        "v46",
+        "v54",
+        "v60",
+        "v73",
+        "v75",
+        "v78",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x229d88",
+      "decompiled_lines": 626,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v124",
+        "v156",
+        "v164",
+        "v165",
+        "v170",
+        "v185",
+        "v197",
+        "v204",
+        "v205"
+      ],
+      "state_write_assignments": [
+        "v198[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x22b20c",
+      "decompiled_lines": 347,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v105"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x22bd80",
+      "decompiled_lines": 630,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v127",
+        "v159",
+        "v168",
+        "v178",
+        "v179",
+        "v180",
+        "v186",
+        "v187",
+        "v195",
+        "v198"
+      ],
+      "state_write_assignments": [
+        "v196[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x22cd84",
+      "decompiled_lines": 697,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v151",
+        "v167",
+        "v184",
+        "v186",
+        "v187",
+        "v188",
+        "v193"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x22f4d8",
+      "decompiled_lines": 507,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v117",
+        "v125",
+        "v133",
+        "v134",
+        "v42",
+        "v52",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x230170",
+      "decompiled_lines": 347,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v111",
+        "v23",
+        "v37",
+        "v55",
+        "v79",
+        "v82",
+        "v88",
+        "v93",
+        "v95",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x230d4c",
+      "decompiled_lines": 409,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v109",
+        "v112",
+        "v121",
+        "v59",
+        "v67",
+        "v89",
+        "v94",
+        "v95",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v120[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x232644",
+      "decompiled_lines": 205,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v18",
+        "v50",
+        "v51",
+        "v55",
+        "v58",
+        "v61",
+        "v62"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x232d60",
+      "decompiled_lines": 946,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v237",
+        "v242",
+        "v244",
+        "v261",
+        "v263",
+        "v267",
+        "v269",
+        "v311",
+        "v321",
+        "v325"
+      ],
+      "state_write_assignments": [
+        "v314[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x234518",
+      "decompiled_lines": 659,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v152",
+        "v155",
+        "v184",
+        "v185",
+        "v187",
+        "v189",
+        "v200",
+        "v209"
+      ],
+      "state_write_assignments": [
+        "v227[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x235810",
+      "decompiled_lines": 334,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v29",
+        "v50",
+        "v77",
+        "v82",
+        "v86",
+        "v89",
+        "v92",
+        "v95",
+        "v96",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2361d4",
+      "decompiled_lines": 784,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v210",
+        "v219",
+        "v220",
+        "v223",
+        "v228",
+        "v230",
+        "v233",
+        "v256",
+        "v259",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x2372f0",
+      "decompiled_lines": 1212,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v303",
+        "v344",
+        "v345",
+        "v347",
+        "v352",
+        "v355",
+        "v357",
+        "v392",
+        "v395",
+        "v426"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x239244",
+      "decompiled_lines": 185,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v17",
+        "v20",
+        "v31",
+        "v32",
+        "v42"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x23e900",
+      "decompiled_lines": 292,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v62",
+        "v63",
+        "v70",
+        "v78",
+        "v80",
+        "v85",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x23f2a4",
+      "decompiled_lines": 187,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v24",
+        "v25",
+        "v26",
+        "v3",
+        "v41",
+        "v43",
+        "v44",
+        "v46",
+        "v50"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x23fa04",
+      "decompiled_lines": 185,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v23",
+        "v37",
+        "v40",
+        "v41",
+        "v45",
+        "v46",
+        "v49",
+        "v50"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x240060",
+      "decompiled_lines": 666,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v133",
+        "v137",
+        "v170",
+        "v178",
+        "v180",
+        "v183",
+        "v190"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x242470",
+      "decompiled_lines": 956,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v182",
+        "v188",
+        "v236",
+        "v257",
+        "v265",
+        "v271",
+        "v274",
+        "v280",
+        "v282",
+        "v284"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x243a38",
+      "decompiled_lines": 460,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v109",
+        "v110",
+        "v113",
+        "v115",
+        "v118",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x246084",
+      "decompiled_lines": 389,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v115",
+        "v116",
+        "v136",
+        "v51",
+        "v69",
+        "v71",
+        "v72",
+        "v76"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x246c28",
+      "decompiled_lines": 416,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v113",
+        "v120",
+        "v129",
+        "v132",
+        "v134",
+        "v138",
+        "v148",
+        "v83",
+        "v87",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v99[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2479f8",
+      "decompiled_lines": 264,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v15",
+        "v33",
+        "v53",
+        "v54",
+        "v59",
+        "v64",
+        "v68",
+        "v73",
+        "v79"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x248334",
+      "decompiled_lines": 327,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v18",
+        "v23",
+        "v26",
+        "v79",
+        "v81",
+        "v85",
+        "v89",
+        "v92",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x248d2c",
+      "decompiled_lines": 305,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v11",
+        "v13",
+        "v14",
+        "v39",
+        "v90",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x24964c",
+      "decompiled_lines": 491,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v117",
+        "v119",
+        "v121",
+        "v127"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x24a2f8",
+      "decompiled_lines": 847,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v242",
+        "v245",
+        "v246",
+        "v250"
+      ],
+      "state_write_assignments": [
+        "v229[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x24f33c",
+      "decompiled_lines": 941,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v285"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x251064",
+      "decompiled_lines": 293,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v24",
+        "v42",
+        "v49",
+        "v57",
+        "v72",
+        "v90",
+        "v91",
+        "v93",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2519fc",
+      "decompiled_lines": 1001,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v237",
+        "v252",
+        "v265",
+        "v269",
+        "v273",
+        "v275",
+        "v277",
+        "v283",
+        "v316",
+        "v319"
+      ],
+      "state_write_assignments": [
+        "v291[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x253224",
+      "decompiled_lines": 367,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v112",
+        "v116",
+        "v62",
+        "v63",
+        "v75",
+        "v89",
+        "v90",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x253e90",
+      "decompiled_lines": 892,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v201",
+        "v211",
+        "v215",
+        "v248",
+        "v249",
+        "v250"
+      ],
+      "state_write_assignments": [
+        "v299[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x25536c",
+      "decompiled_lines": 427,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v119",
+        "v125",
+        "v126",
+        "v129",
+        "v131",
+        "v133",
+        "v138",
+        "v140",
+        "v141"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x255d80",
+      "decompiled_lines": 110,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v16",
+        "v22",
+        "v6"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x257608",
+      "decompiled_lines": 256,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v33",
+        "v54",
+        "v55",
+        "v56",
+        "v61",
+        "v62",
+        "v64",
+        "v65",
+        "v66"
+      ],
+      "state_write_assignments": [
+        "v74[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x257e64",
+      "decompiled_lines": 512,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v102",
+        "v129",
+        "v151",
+        "v154",
+        "v168",
+        "v172"
+      ],
+      "state_write_assignments": [
+        "v18[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x258f64",
+      "decompiled_lines": 479,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v129",
+        "v136",
+        "v142",
+        "v143",
+        "v58",
+        "v73",
+        "v75",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x25a174",
+      "decompiled_lines": 342,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v2",
+        "v25",
+        "v45",
+        "v46",
+        "v72",
+        "v74",
+        "v82",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x25edd0",
+      "decompiled_lines": 522,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v107",
+        "v109",
+        "v129",
+        "v131",
+        "v143",
+        "v145",
+        "v148",
+        "v162",
+        "v43",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x25fbc8",
+      "decompiled_lines": 725,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v157",
+        "v171",
+        "v177",
+        "v184",
+        "v191",
+        "v192",
+        "v193",
+        "v200",
+        "v207",
+        "v209",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x260c18",
+      "decompiled_lines": 1154,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v256",
+        "v317",
+        "v321",
+        "v322",
+        "v323"
+      ],
+      "state_write_assignments": [
+        "v302[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x262970",
+      "decompiled_lines": 221,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v20",
+        "v44",
+        "v46",
+        "v47",
+        "v52",
+        "v59",
+        "v63",
+        "v65",
+        "v72"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2631c0",
+      "decompiled_lines": 619,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v122",
+        "v151",
+        "v153",
+        "v159",
+        "v164",
+        "v178",
+        "v185",
+        "v188",
+        "v189",
+        "v193"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x264200",
+      "decompiled_lines": 168,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v12",
+        "v30",
+        "v38",
+        "v50",
+        "v51",
+        "v52",
+        "v53"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x264794",
+      "decompiled_lines": 289,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v45",
+        "v57",
+        "v59",
+        "v64",
+        "v69",
+        "v71",
+        "v75"
+      ],
+      "state_write_assignments": [
+        "v8[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x265204",
+      "decompiled_lines": 490,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v114",
+        "v117",
+        "v119",
+        "v121",
+        "v123",
+        "v130",
+        "v136",
+        "v152",
+        "v74",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2711b8",
+      "decompiled_lines": 327,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v46",
+        "v59",
+        "v65",
+        "v66",
+        "v82",
+        "v83",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x271c10",
+      "decompiled_lines": 265,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v19",
+        "v38",
+        "v49",
+        "v53",
+        "v75",
+        "v76",
+        "v78",
+        "v83",
+        "v88"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2724f8",
+      "decompiled_lines": 276,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v22",
+        "v27",
+        "v48",
+        "v49",
+        "v55",
+        "v57",
+        "v60",
+        "v61",
+        "v64",
+        "v69",
+        "v70"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x272ec0",
+      "decompiled_lines": 941,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v234",
+        "v236",
+        "v237",
+        "v240",
+        "v271",
+        "v274",
+        "v275",
+        "v277",
+        "v287",
+        "v320"
+      ],
+      "state_write_assignments": [
+        "v302[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2754ac",
+      "decompiled_lines": 733,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v145",
+        "v155",
+        "v162",
+        "v168",
+        "v171",
+        "v172",
+        "v178",
+        "v189",
+        "v191",
+        "v194"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2769b8",
+      "decompiled_lines": 470,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v103",
+        "v108",
+        "v109",
+        "v111",
+        "v123",
+        "v126",
+        "v128",
+        "v146"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27771c",
+      "decompiled_lines": 4250,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1175",
+        "v1180",
+        "v1184",
+        "v1188",
+        "v1195",
+        "v1198",
+        "v1203",
+        "v1216",
+        "v1220"
+      ],
+      "state_write_assignments": [
+        "v1206[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27ca80",
+      "decompiled_lines": 199,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v2",
+        "v24",
+        "v27",
+        "v28",
+        "v31",
+        "v46",
+        "v47",
+        "v48"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27d25c",
+      "decompiled_lines": 290,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v28",
+        "v73",
+        "v75",
+        "v77",
+        "v80",
+        "v84",
+        "v85",
+        "v86",
+        "v90",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27db90",
+      "decompiled_lines": 1211,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v330",
+        "v340",
+        "v341",
+        "v345",
+        "v353",
+        "v358",
+        "v359"
+      ],
+      "state_write_assignments": [
+        "v332[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27f958",
+      "decompiled_lines": 159,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v2",
+        "v20",
+        "v43",
+        "v47",
+        "v48",
+        "v49"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x27ff04",
+      "decompiled_lines": 129,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v27",
+        "v28",
+        "v36",
+        "v38"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x280388",
+      "decompiled_lines": 164,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v31",
+        "v32",
+        "v36",
+        "v43",
+        "v44"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x280964",
+      "decompiled_lines": 1928,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v396",
+        "v609",
+        "v610",
+        "v614",
+        "v618",
+        "v631",
+        "v632",
+        "v680",
+        "v693"
+      ],
+      "state_write_assignments": [
+        "v678[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x283298",
+      "decompiled_lines": 416,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v109",
+        "v112",
+        "v114",
+        "v119",
+        "v123",
+        "v42",
+        "v53",
+        "v70",
+        "v76"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x283fa0",
+      "decompiled_lines": 376,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v108",
+        "v114",
+        "v115",
+        "v119",
+        "v124",
+        "v39",
+        "v53",
+        "v73",
+        "v78"
+      ],
+      "state_write_assignments": [
+        "v54[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x284e0c",
+      "decompiled_lines": 197,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v14",
+        "v30",
+        "v39",
+        "v47",
+        "v50",
+        "v53",
+        "v57",
+        "v59",
+        "v63"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x285550",
+      "decompiled_lines": 505,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v110",
+        "v117",
+        "v131",
+        "v70",
+        "v82",
+        "v89",
+        "v90",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x286de4",
+      "decompiled_lines": 461,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v107",
+        "v108",
+        "v113",
+        "v118",
+        "v119",
+        "v122",
+        "v74",
+        "v81",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x287ddc",
+      "decompiled_lines": 375,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v106",
+        "v108",
+        "v59",
+        "v67",
+        "v73",
+        "v97",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2893f4",
+      "decompiled_lines": 330,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v49",
+        "v51",
+        "v58",
+        "v59",
+        "v62",
+        "v63",
+        "v71",
+        "v73",
+        "v81",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x289eb4",
+      "decompiled_lines": 341,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v104",
+        "v24",
+        "v31",
+        "v48",
+        "v51",
+        "v52",
+        "v85",
+        "v91",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28a8dc",
+      "decompiled_lines": 281,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v45",
+        "v55",
+        "v68",
+        "v69",
+        "v71",
+        "v72",
+        "v76",
+        "v77"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28b330",
+      "decompiled_lines": 369,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v105",
+        "v107",
+        "v121",
+        "v32",
+        "v75",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28be84",
+      "decompiled_lines": 311,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v38",
+        "v41",
+        "v45",
+        "v48",
+        "v52",
+        "v53",
+        "v82",
+        "v84",
+        "v86",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28d3c8",
+      "decompiled_lines": 816,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v182",
+        "v183",
+        "v240",
+        "v243",
+        "v247",
+        "v248",
+        "v255",
+        "v259",
+        "v261",
+        "v263"
+      ],
+      "state_write_assignments": [
+        "v7[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28e548",
+      "decompiled_lines": 636,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v126",
+        "v146",
+        "v159",
+        "v169",
+        "v170",
+        "v173",
+        "v174",
+        "v181",
+        "v204"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x28f900",
+      "decompiled_lines": 843,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v176",
+        "v180",
+        "v184",
+        "v196",
+        "v197",
+        "v200",
+        "v208",
+        "v209",
+        "v212",
+        "v254",
+        "v256"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x290f50",
+      "decompiled_lines": 642,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v182"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x291e4c",
+      "decompiled_lines": 734,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v151",
+        "v164",
+        "v174",
+        "v180",
+        "v187",
+        "v189",
+        "v193",
+        "v195",
+        "v219",
+        "v221"
+      ],
+      "state_write_assignments": [
+        "v198[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x292ee4",
+      "decompiled_lines": 592,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v112",
+        "v147",
+        "v148",
+        "v150",
+        "v151",
+        "v171",
+        "v185"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x293d7c",
+      "decompiled_lines": 753,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v181",
+        "v182",
+        "v190",
+        "v212",
+        "v219",
+        "v220",
+        "v241",
+        "v266"
+      ],
+      "state_write_assignments": [
+        "v265[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x295090",
+      "decompiled_lines": 1551,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v461",
+        "v466",
+        "v476",
+        "v486",
+        "v488",
+        "v489",
+        "v493",
+        "v554",
+        "v570"
+      ],
+      "state_write_assignments": [
+        "v571[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x296e94",
+      "decompiled_lines": 204,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v13",
+        "v21",
+        "v42",
+        "v48",
+        "v49",
+        "v56",
+        "v58",
+        "v59"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x29760c",
+      "decompiled_lines": 560,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v108",
+        "v140",
+        "v152",
+        "v168",
+        "v177",
+        "v183",
+        "v192",
+        "v89"
+      ],
+      "state_write_assignments": [
+        "v178[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x29a084",
+      "decompiled_lines": 669,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v138",
+        "v148",
+        "v151",
+        "v164",
+        "v170",
+        "v172",
+        "v174"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x29c540",
+      "decompiled_lines": 589,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v163"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x29d614",
+      "decompiled_lines": 453,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v102",
+        "v106",
+        "v109",
+        "v110",
+        "v112",
+        "v123",
+        "v138",
+        "v60",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x29e068",
+      "decompiled_lines": 288,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v28",
+        "v32",
+        "v45",
+        "v61",
+        "v68",
+        "v69",
+        "v71"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2a8570",
+      "decompiled_lines": 3330,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v972"
+      ],
+      "state_write_assignments": [
+        "v1170[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ac094",
+      "decompiled_lines": 562,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v141",
+        "v144",
+        "v150",
+        "v156",
+        "v158",
+        "v160",
+        "v164",
+        "v72",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2acfac",
+      "decompiled_lines": 329,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v39",
+        "v51",
+        "v54",
+        "v56",
+        "v63",
+        "v64",
+        "v67",
+        "v68"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2addb0",
+      "decompiled_lines": 401,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v112",
+        "v114",
+        "v116",
+        "v55",
+        "v56"
+      ],
+      "state_write_assignments": [
+        "v86[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2aeb3c",
+      "decompiled_lines": 627,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v133",
+        "v140",
+        "v146",
+        "v147",
+        "v149",
+        "v150",
+        "v180",
+        "v183"
+      ],
+      "state_write_assignments": [
+        "v163[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b0e04",
+      "decompiled_lines": 344,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v105",
+        "v115",
+        "v116",
+        "v117",
+        "v128",
+        "v3",
+        "v72"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b18b8",
+      "decompiled_lines": 486,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v119",
+        "v120",
+        "v125",
+        "v127",
+        "v130",
+        "v151",
+        "v154",
+        "v163",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b2774",
+      "decompiled_lines": 281,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v19",
+        "v60",
+        "v61",
+        "v66",
+        "v67",
+        "v78",
+        "v79",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b3048",
+      "decompiled_lines": 294,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v103",
+        "v64",
+        "v76",
+        "v77",
+        "v80",
+        "v82",
+        "v85",
+        "v88",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b3a3c",
+      "decompiled_lines": 260,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v30",
+        "v31",
+        "v47",
+        "v48",
+        "v61",
+        "v62",
+        "v63",
+        "v91",
+        "v93"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b45b0",
+      "decompiled_lines": 402,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v109",
+        "v116",
+        "v59",
+        "v68",
+        "v77",
+        "v93",
+        "v98"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b52b8",
+      "decompiled_lines": 545,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v109",
+        "v126",
+        "v148",
+        "v150",
+        "v152",
+        "v155",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2b60cc",
+      "decompiled_lines": 1091,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v226",
+        "v268",
+        "v272",
+        "v304",
+        "v307",
+        "v310",
+        "v314",
+        "v316",
+        "v318",
+        "v330",
+        "v341",
+        "v358"
+      ],
+      "state_write_assignments": [
+        "v333[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2bd6d0",
+      "decompiled_lines": 131,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v1",
+        "v35",
+        "v36"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x2be674",
+      "decompiled_lines": 663,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v142",
+        "v206",
+        "v210",
+        "v211",
+        "v216",
+        "v219"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2bf558",
+      "decompiled_lines": 370,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v104",
+        "v107",
+        "v118",
+        "v74",
+        "v77",
+        "v87",
+        "v88",
+        "v89",
+        "v94",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v111[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c18c8",
+      "decompiled_lines": 1419,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v374",
+        "v405",
+        "v411",
+        "v414",
+        "v417",
+        "v418"
+      ],
+      "state_write_assignments": [
+        "v348[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c463c",
+      "decompiled_lines": 223,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v43",
+        "v58",
+        "v67"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x2c4d10",
+      "decompiled_lines": 324,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v33",
+        "v74",
+        "v75",
+        "v86",
+        "v88",
+        "v93",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c5a40",
+      "decompiled_lines": 320,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v51",
+        "v55",
+        "v59",
+        "v60",
+        "v61",
+        "v65",
+        "v74",
+        "v76",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c6638",
+      "decompiled_lines": 406,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v103",
+        "v111",
+        "v113",
+        "v117",
+        "v123",
+        "v128",
+        "v76",
+        "v84",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v119[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c7598",
+      "decompiled_lines": 522,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v129",
+        "v130",
+        "v133",
+        "v135",
+        "v137",
+        "v149",
+        "v155",
+        "v88",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2c8404",
+      "decompiled_lines": 1294,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v316",
+        "v328",
+        "v353",
+        "v358",
+        "v360",
+        "v362",
+        "v363",
+        "v389",
+        "v438",
+        "v441"
+      ],
+      "state_write_assignments": [
+        "v428[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ca214",
+      "decompiled_lines": 357,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v49",
+        "v68",
+        "v70",
+        "v71",
+        "v80",
+        "v89",
+        "v91",
+        "v92",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2caed0",
+      "decompiled_lines": 1163,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v254",
+        "v261",
+        "v266",
+        "v279",
+        "v284",
+        "v353",
+        "v354",
+        "v358"
+      ],
+      "state_write_assignments": [
+        "v373[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ccf58",
+      "decompiled_lines": 501,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v109",
+        "v115",
+        "v116",
+        "v121",
+        "v129",
+        "v134",
+        "v135",
+        "v140",
+        "v150",
+        "v87",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v6[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2cde30",
+      "decompiled_lines": 575,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v156"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2cec14",
+      "decompiled_lines": 1297,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v324",
+        "v326",
+        "v333",
+        "v335",
+        "v341",
+        "v343",
+        "v344",
+        "v357",
+        "v358",
+        "v361",
+        "v366"
+      ],
+      "state_write_assignments": [
+        "v347[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d0714",
+      "decompiled_lines": 773,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v194",
+        "v197",
+        "v221",
+        "v234",
+        "v238",
+        "v240",
+        "v256",
+        "v264",
+        "v267",
+        "v273"
+      ],
+      "state_write_assignments": [
+        "v251[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d3970",
+      "decompiled_lines": 382,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v32",
+        "v55",
+        "v56",
+        "v91",
+        "v94",
+        "v95",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d4490",
+      "decompiled_lines": 348,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v107",
+        "v108",
+        "v32",
+        "v35",
+        "v77",
+        "v78",
+        "v83",
+        "v87",
+        "v90",
+        "v91"
+      ],
+      "state_write_assignments": [
+        "v3[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d4f90",
+      "decompiled_lines": 352,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v105",
+        "v15",
+        "v23",
+        "v3",
+        "v52",
+        "v86",
+        "v94",
+        "v95",
+        "v97",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d5a58",
+      "decompiled_lines": 1323,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v350",
+        "v352",
+        "v371",
+        "v374",
+        "v406",
+        "v408",
+        "v430",
+        "v431"
+      ],
+      "state_write_assignments": [
+        "v445[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2d734c",
+      "decompiled_lines": 275,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v22",
+        "v30",
+        "v56",
+        "v57",
+        "v60",
+        "v67",
+        "v70",
+        "v71",
+        "v79",
+        "v80"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2dc1d8",
+      "decompiled_lines": 334,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v104",
+        "v49",
+        "v72",
+        "v73",
+        "v78",
+        "v79",
+        "v84",
+        "v85",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2dcd04",
+      "decompiled_lines": 295,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v25",
+        "v46",
+        "v60",
+        "v61",
+        "v64",
+        "v67",
+        "v68",
+        "v70",
+        "v80",
+        "v86"
+      ],
+      "state_write_assignments": [
+        "v30[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2dd79c",
+      "decompiled_lines": 206,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v2",
+        "v26",
+        "v30",
+        "v40",
+        "v42",
+        "v53",
+        "v55",
+        "v56"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2de04c",
+      "decompiled_lines": 469,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v145"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2dec64",
+      "decompiled_lines": 748,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v140",
+        "v142",
+        "v145",
+        "v181",
+        "v182",
+        "v186",
+        "v189",
+        "v198",
+        "v203",
+        "v250"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2e1f0c",
+      "decompiled_lines": 221,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v42",
+        "v55",
+        "v60",
+        "v62",
+        "v67",
+        "v68",
+        "v70",
+        "v72"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2e26f8",
+      "decompiled_lines": 820,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v13",
+        "v16",
+        "v208",
+        "v211",
+        "v212",
+        "v215",
+        "v221",
+        "v224",
+        "v228",
+        "v237"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2e3934",
+      "decompiled_lines": 2102,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v600",
+        "v629",
+        "v637",
+        "v638",
+        "v643",
+        "v644",
+        "v646",
+        "v649"
+      ],
+      "state_write_assignments": [
+        "v650[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ea1f4",
+      "decompiled_lines": 274,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v31",
+        "v34",
+        "v49",
+        "v50",
+        "v51",
+        "v52",
+        "v64",
+        "v66",
+        "v72"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ead38",
+      "decompiled_lines": 664,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v122",
+        "v137",
+        "v139",
+        "v173",
+        "v176",
+        "v177",
+        "v185",
+        "v216",
+        "v219"
+      ],
+      "state_write_assignments": [
+        "v4[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ebf44",
+      "decompiled_lines": 469,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v107",
+        "v109",
+        "v113",
+        "v114",
+        "v123",
+        "v138",
+        "v142",
+        "v67",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ecddc",
+      "decompiled_lines": 583,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v140",
+        "v157",
+        "v163",
+        "v177",
+        "v74",
+        "v75"
+      ],
+      "state_write_assignments": [
+        "v193[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ef284",
+      "decompiled_lines": 751,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v196",
+        "v218",
+        "v223",
+        "v240",
+        "v241"
+      ],
+      "state_write_assignments": [
+        "v234[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f3420",
+      "decompiled_lines": 298,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v38",
+        "v40",
+        "v57",
+        "v61",
+        "v69",
+        "v80",
+        "v89",
+        "v91",
+        "v94",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f3da0",
+      "decompiled_lines": 420,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v115",
+        "v13",
+        "v26",
+        "v79",
+        "v84",
+        "v85",
+        "v86",
+        "v96"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f4a94",
+      "decompiled_lines": 466,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v115",
+        "v126",
+        "v132",
+        "v134",
+        "v138",
+        "v81"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f568c",
+      "decompiled_lines": 411,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v105",
+        "v108",
+        "v110",
+        "v114",
+        "v116",
+        "v119",
+        "v89",
+        "v92",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v112[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f64ac",
+      "decompiled_lines": 793,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v183",
+        "v187",
+        "v189",
+        "v190",
+        "v205",
+        "v224",
+        "v228",
+        "v240",
+        "v252",
+        "v266"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f7b38",
+      "decompiled_lines": 531,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v113",
+        "v118",
+        "v138",
+        "v156",
+        "v158",
+        "v164"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2f9554",
+      "decompiled_lines": 544,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v103",
+        "v131",
+        "v141",
+        "v168",
+        "v169",
+        "v172",
+        "v173",
+        "v87"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2fa520",
+      "decompiled_lines": 317,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v51",
+        "v54",
+        "v70",
+        "v71",
+        "v72",
+        "v74",
+        "v77"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2fae78",
+      "decompiled_lines": 678,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v145",
+        "v150",
+        "v153",
+        "v155",
+        "v157",
+        "v168",
+        "v206",
+        "v208",
+        "v211",
+        "v220"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2fc03c",
+      "decompiled_lines": 458,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v141"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2fcd18",
+      "decompiled_lines": 763,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v187",
+        "v191",
+        "v197",
+        "v201",
+        "v203",
+        "v223",
+        "v225",
+        "v230",
+        "v231"
+      ],
+      "state_write_assignments": [
+        "v14[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2fdf84",
+      "decompiled_lines": 296,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v55",
+        "v61",
+        "v62",
+        "v67",
+        "v70",
+        "v72",
+        "v85",
+        "v89",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v76[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2feb40",
+      "decompiled_lines": 220,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v20",
+        "v30",
+        "v35",
+        "v36",
+        "v40",
+        "v43",
+        "v44",
+        "v46",
+        "v47",
+        "v54"
+      ],
+      "state_write_assignments": [
+        "v53[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ff3d0",
+      "decompiled_lines": 269,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v31",
+        "v45",
+        "v49",
+        "v52",
+        "v55",
+        "v60",
+        "v72",
+        "v73"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x2ffbc8",
+      "decompiled_lines": 1258,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v308",
+        "v334",
+        "v344",
+        "v353",
+        "v362",
+        "v366",
+        "v396",
+        "v398",
+        "v422",
+        "v450"
+      ],
+      "state_write_assignments": [
+        "v447[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x36554",
+      "decompiled_lines": 136,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v21",
+        "v24",
+        "v28",
+        "v30",
+        "v33",
+        "v36",
+        "v37",
+        "v6",
+        "v8"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x39a18",
+      "decompiled_lines": 368,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v115",
+        "v116",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x3a57c",
+      "decompiled_lines": 179,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v11",
+        "v22",
+        "v35",
+        "v39",
+        "v42",
+        "v47",
+        "v49"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x3b2f4",
+      "decompiled_lines": 255,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v27",
+        "v41",
+        "v46",
+        "v47",
+        "v52",
+        "v62",
+        "v66",
+        "v67",
+        "v74"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x3e3b8",
+      "decompiled_lines": 690,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v150",
+        "v190",
+        "v197",
+        "v199",
+        "v203"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x3f3c8",
+      "decompiled_lines": 183,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v10",
+        "v28",
+        "v33",
+        "v34",
+        "v40",
+        "v41",
+        "v42",
+        "v45",
+        "v47"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x4dc38",
+      "decompiled_lines": 44,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v10",
+        "v11",
+        "v6",
+        "v8",
+        "v9"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x4f1fc",
+      "decompiled_lines": 20,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v2"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x607b8",
+      "decompiled_lines": 82,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v10",
+        "v14",
+        "v18"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "proven_paired_state_target_sets_for_identified_literals"
+    },
+    {
+      "handler": "0x7298c",
+      "decompiled_lines": 312,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v52",
+        "v56",
+        "v57",
+        "v64",
+        "v71",
+        "v75",
+        "v88",
+        "v90",
+        "v92"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x73530",
+      "decompiled_lines": 358,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v2",
+        "v53",
+        "v60",
+        "v70",
+        "v80",
+        "v83",
+        "v88",
+        "v89"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0x7ecec",
+      "decompiled_lines": 142,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v24",
+        "v30",
+        "v33",
+        "v40",
+        "v41",
+        "v42",
+        "v43"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xd9ad8",
+      "decompiled_lines": 532,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v125",
+        "v146",
+        "v149",
+        "v152",
+        "v154",
+        "v155",
+        "v99"
+      ],
+      "state_write_assignments": [
+        "v1[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xdc4d8",
+      "decompiled_lines": 388,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v105",
+        "v45",
+        "v68",
+        "v80",
+        "v83",
+        "v86",
+        "v87",
+        "v91",
+        "v94",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xdd25c",
+      "decompiled_lines": 450,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v106",
+        "v110",
+        "v121",
+        "v124",
+        "v128",
+        "v132",
+        "v141",
+        "v3",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xe6740",
+      "decompiled_lines": 483,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v102",
+        "v107",
+        "v109",
+        "v110",
+        "v126",
+        "v127",
+        "v141",
+        "v82",
+        "v95"
+      ],
+      "state_write_assignments": [
+        "v135[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xe7448",
+      "decompiled_lines": 304,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v10",
+        "v52",
+        "v79",
+        "v85",
+        "v88",
+        "v92",
+        "v94"
+      ],
+      "state_write_assignments": [
+        "v99[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xe7e8c",
+      "decompiled_lines": 453,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v128",
+        "v130",
+        "v133",
+        "v59",
+        "v70",
+        "v84"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xe8b18",
+      "decompiled_lines": 835,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v100",
+        "v203",
+        "v207",
+        "v213",
+        "v222",
+        "v240"
+      ],
+      "state_write_assignments": [
+        "v276[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xef550",
+      "decompiled_lines": 403,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v101",
+        "v109",
+        "v115",
+        "v119",
+        "v128",
+        "v131",
+        "v3",
+        "v64",
+        "v75",
+        "v76"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf00ac",
+      "decompiled_lines": 611,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v148",
+        "v152",
+        "v155",
+        "v157",
+        "v163",
+        "v168",
+        "v176",
+        "v177"
+      ],
+      "state_write_assignments": [
+        "v6[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf11a0",
+      "decompiled_lines": 310,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v51",
+        "v60",
+        "v65",
+        "v72",
+        "v76",
+        "v80",
+        "v83",
+        "v85",
+        "v90"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf1bc8",
+      "decompiled_lines": 228,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v11",
+        "v27",
+        "v31",
+        "v34",
+        "v36",
+        "v41",
+        "v45",
+        "v52",
+        "v55",
+        "v59"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf2460",
+      "decompiled_lines": 684,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v103",
+        "v179",
+        "v180",
+        "v182",
+        "v183",
+        "v190",
+        "v200",
+        "v226",
+        "v97"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf48a4",
+      "decompiled_lines": 861,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v225",
+        "v226",
+        "v228",
+        "v231",
+        "v233",
+        "v237",
+        "v239",
+        "v241",
+        "v245",
+        "v249"
+      ],
+      "state_write_assignments": [
+        "v254[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf5e80",
+      "decompiled_lines": 295,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v32",
+        "v44",
+        "v47",
+        "v48",
+        "v50",
+        "v59",
+        "v63",
+        "v64",
+        "v66",
+        "v78"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf683c",
+      "decompiled_lines": 586,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v156"
+      ],
+      "state_write_assignments": [
+        "v2[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xf766c",
+      "decompiled_lines": 1223,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v203",
+        "v258",
+        "v276",
+        "v281",
+        "v283",
+        "v284",
+        "v286",
+        "v288",
+        "v292"
+      ],
+      "state_write_assignments": [
+        "v271[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xfafdc",
+      "decompiled_lines": 352,
+      "exit_parse_status": "parse_failed",
+      "exit_parse_error": "ValueError: Hex-Rays indirect-call return was not found",
+      "exit_free_variables": [],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xfd288",
+      "decompiled_lines": 568,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v170"
+      ],
+      "state_write_assignments": [
+        "v0[98]"
+      ],
+      "proof_status": "synthetic_samples_only"
+    },
+    {
+      "handler": "0xfde8c",
+      "decompiled_lines": 547,
+      "exit_parse_status": "parsed",
+      "exit_parse_error": null,
+      "exit_free_variables": [
+        "v139",
+        "v148",
+        "v158",
+        "v159",
+        "v163",
+        "v164",
+        "v166",
+        "v172",
+        "v176",
+        "v90"
+      ],
+      "state_write_assignments": [],
+      "proof_status": "synthetic_samples_only"
+    }
+  ],
+  "ida_definition_issues": [
+    "0x499FC lies inside IDA's existing function at 0x499F4",
+    "0x3D760 lies inside IDA's existing function at 0x3D758",
+    "0x2317D0 failed explicit function definition",
+    "0x37B14 lies inside IDA's existing function at 0xC8FA8",
+    "0x6178C lies inside IDA's existing function at 0x61784",
+    "0x38A7C lies inside IDA's existing function at 0x38A74",
+    "0x1B6C60 failed explicit function definition",
+    "0x102010 failed explicit function definition",
+    "0xE9DC8 failed explicit function definition"
+  ],
+  "ida_decomp_note": "Count only pseudocode files actually present. The 0x14F26C file appeared after its IDA MCP call exceeded the response timeout; later separate calls exported 0x21A028 and 0x164308."
+}

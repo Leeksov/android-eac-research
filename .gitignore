@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.apk
+*.so
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+work/native/
+work/ida_decompile*/
+outputs/*.tar.gz
+outputs/*.c
