@@ -1,21 +1,8 @@
 {
   "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
   "scope": "manual review queue only; no derived transitions or runtime reachability",
-  "unproved_parsed_handlers": 379,
+  "unproved_parsed_handlers": 377,
   "handlers": [
-    {
-      "handler": "0x13f9a8",
-      "pseudocode_file": "work/ida_decompile_stable/0x13f9a8_0x13f9a8.c",
-      "source_lines": 224,
-      "literal_inputs": 4,
-      "divergent_inputs": 0,
-      "target_tail_variables": 7,
-      "state_tail_variables": 2,
-      "state_assignment": "v0[98]",
-      "target_expression_bytes": 246,
-      "state_expression_bytes": 64,
-      "review_score": 105
-    },
     {
       "handler": "0x3a57c",
       "pseudocode_file": "work/ida_decompile_stable/0x3a57c_0x3a57c.c",
@@ -119,19 +106,6 @@
       "target_expression_bytes": 426,
       "state_expression_bytes": 314,
       "review_score": 119
-    },
-    {
-      "handler": "0x210718",
-      "pseudocode_file": "work/ida_decompile_stable/0x210718_0x210718.c",
-      "source_lines": 136,
-      "literal_inputs": 3,
-      "divergent_inputs": 0,
-      "target_tail_variables": 7,
-      "state_tail_variables": 5,
-      "state_assignment": "v0[98]",
-      "target_expression_bytes": 259,
-      "state_expression_bytes": 370,
-      "review_score": 120
     },
     {
       "handler": "0x1d2758",

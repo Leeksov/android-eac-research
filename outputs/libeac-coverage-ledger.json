@@ -3,17 +3,17 @@
   "scope": "candidate handlers behind exact state thunks; full library reverse and runtime policy remain incomplete",
   "summary": {
     "candidate_handlers": 451,
-    "handlers_with_proven_exit_sets_for_identified_literals": 44,
-    "handlers_with_proven_paired_state_target_sets": 33,
+    "handlers_with_proven_exit_sets_for_identified_literals": 45,
+    "handlers_with_proven_paired_state_target_sets": 34,
     "handlers_with_mixed_paired_and_target_only_sets": 4,
     "handlers_with_proven_target_sets_only": 7,
     "handlers_with_fully_derived_local_context_effects": 3,
-    "handlers_with_only_synthetic_samples": 407,
+    "handlers_with_only_synthetic_samples": 406,
     "identified_literal_inputs": 1137,
-    "literal_inputs_with_proven_exit_sets": 112,
-    "literal_inputs_with_proven_paired_state_target_sets": 90,
+    "literal_inputs_with_proven_exit_sets": 116,
+    "literal_inputs_with_proven_paired_state_target_sets": 94,
     "literal_inputs_with_proven_target_sets_only": 22,
-    "literal_inputs_with_only_synthetic_samples": 1025,
+    "literal_inputs_with_only_synthetic_samples": 1021,
     "sample_status_counts": {
       "stable_synthetic_pair": 1075,
       "divergent_synthetic_pair": 62
@@ -1830,9 +1830,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 4
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 4,
+      "proof_file": "libeac-handler-13f9a8-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },

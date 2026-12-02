@@ -4,7 +4,6 @@ Ranked by pseudocode size and terminal-expression variables per known literal in
 
 | Handler | Inputs | Divergent | Source lines | Target vars | State vars | Score |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `0x13f9a8` | 4 | 0 | 224 | 7 | 2 | 105 |
 | `0x3a57c` | 4 | 0 | 179 | 7 | 7 | 106 |
 | `0x3f3c8` | 4 | 0 | 183 | 9 | 2 | 107 |
 | `0x1b33e0` | 4 | 0 | 181 | 8 | 6 | 110 |
@@ -13,7 +12,6 @@ Ranked by pseudocode size and terminal-expression variables per known literal in
 | `0x2e1f0c` | 4 | 0 | 221 | 8 | 5 | 118 |
 | `0x1a0c5c` | 4 | 0 | 235 | 8 | 4 | 119 |
 | `0x2dd79c` | 4 | 0 | 206 | 8 | 7 | 119 |
-| `0x210718` | 3 | 0 | 136 | 7 | 5 | 120 |
 | `0x1d2758` | 4 | 0 | 192 | 9 | 7 | 122 |
 | `0x262970` | 4 | 0 | 221 | 9 | 4 | 122 |
 | `0x271c10` | 4 | 0 | 265 | 9 | ? | 122 |
@@ -34,3 +32,5 @@ Ranked by pseudocode size and terminal-expression variables per known literal in
 | `0x36554` | 3 | 0 | 136 | 9 | 4 | 134 |
 | `0x154630` | 4 | 0 | 270 | 9 | 5 | 136 |
 | `0x154fc4` | 4 | 0 | 241 | 9 | 8 | 136 |
+| `0x172888` | 4 | 0 | 235 | 10 | 6 | 136 |
+| `0x1e1990` | 4 | 0 | 278 | 7 | 9 | 136 |

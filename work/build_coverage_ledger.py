@@ -68,6 +68,7 @@ PROVEN = {
     "0x1324ac": "libeac-handler-1324ac-pairs.md",
     "0x1102ac": "libeac-handler-1102ac-computed-path.md",
     "0x210718": "libeac-handler-210718-pairs.md",
+    "0x13f9a8": "libeac-handler-13f9a8-pairs.md",
 }
 TARGET_ONLY = {"0x1804b4", "0x169e34", "0x2c397c", "0x24e338", "0x12d450", "0x133158", "0x16ced4", "0x2f87ec", "0x201320", "0x1c13ac", "0xeeba8"}
 PAIRED = set(PROVEN) - TARGET_ONLY
@@ -147,6 +148,6 @@ result = {
         "entry_state_audit_file": "libeac-bridge-entry-state-audit.json",
     },
 }
-assert len(handlers) == 451 and proven_inputs == 112 and paired_inputs == 90
+assert len(handlers) == 451 and proven_inputs == 116 and paired_inputs == 94
 (WORK / "coverage_ledger.json").write_text(json.dumps(result, indent=2))
 print(result["summary"])
