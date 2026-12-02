@@ -30,7 +30,7 @@ The observed sequence indicates that this path obtains `Application` through `Ac
 
 With synthetic successful pthread calls, deterministic entropy, fixed time values, and local allocation hooks, the path also opens `/dev/urandom` in `rb` mode twice, reads bytes, initializes mutexes/condition variables, and registers a destructor. These calls were observed in the offline model; neither their production timing nor success is established.
 
-Three deterministic seeds reached the same protected self-loop: transition 109 is `0x1DEA88` with input and output state `0x803648207FD9ECED`, target `0xD0B68`; sixteen identical repeats were captured before the 125-transition bound. A preceding `0x266344` transition first wrote that state. The loop may depend on an Android thread or external state absent from the model. The trace stops there; no `JNI_OnLoad` return value or subsequent runtime behavior is claimed.
+Three deterministic seeds reached the same control-state cycle: transition 109 is `0x1DEA88` with input and output state `0x803648207FD9ECED`, target `0xD0B68`; sixteen matching state/target repeats were captured before the 125-transition bound. A preceding `0x266344` transition first wrote that state. Later frame snapshots show that `ctx+0` changes across these repeats, and a local exit proof also permits a `v682=0` branch to `0xD4D50`. See [the cycle analysis](libeac-jni-control-cycle.md). The trace stops without a `JNI_OnLoad` return; the repeated branch is a property of the artificial model, not an Android-runtime conclusion.
 
 Machine-readable evidence: `outputs/libeac-jni-onload-extended-synthetic-trace.json`. The model is implemented in `work/devirt_probe.py` and the replay in `work/trace_jni_onload_extended.py`.
 

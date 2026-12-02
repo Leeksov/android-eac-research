@@ -1,0 +1,25 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "local Hex-Rays tail under fixed computed JNI input state and frame delta; v682 is Boolean; context side effects and runtime reachability not proven",
+  "handler": "0x1dea88",
+  "input_state": "0x803648207fd9eced",
+  "preconditions": [
+    "ctx+0x8=-0xB62",
+    "v761=v692=0 by input-state thresholds",
+    "v726=1 by input-state threshold and odd low bit",
+    "v682 in {0,1}"
+  ],
+  "formula_equivalence": "unsat for target or next-state difference",
+  "pairs": [
+    {
+      "v682": 0,
+      "next_state": "0xa18a6d67a5718abd",
+      "target": "0xd4d50"
+    },
+    {
+      "v682": 1,
+      "next_state": "0x803648207fd9eced",
+      "target": "0xd0b68"
+    }
+  ]
+}

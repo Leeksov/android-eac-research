@@ -35,7 +35,7 @@
 
 | Тема | Начать здесь |
 | --- | --- |
-| Java/JNI | [JNI success path](outputs/libeac-jni-onload-extended.md), [failure branches](outputs/libeac-jni-onload-failure-branches.md) |
+| Java/JNI | [JNI success path](outputs/libeac-jni-onload-extended.md), [computed-state cycle](outputs/libeac-jni-control-cycle.md), [failure branches](outputs/libeac-jni-onload-failure-branches.md) |
 | EOS SDK и ABI | [boundary](outputs/libeac-eos-sdk-boundary.md), [ABI](outputs/libeac-eos-getinterface-abi.md), [raw adapter](outputs/libeac-eos-raw-adapter-map.md), [session mode](outputs/libeac-eos-session-mode.md), [polling paths](outputs/libeac-eos-polling-paths.md) |
 | VM/обфускация | [контекст](outputs/libeac-context-slot-semantics.md), [первая формула](outputs/libeac-first-block-derivation.md), [proof pipeline](outputs/libeac-proof-pipeline.md), [coverage](outputs/libeac-coverage-ledger.json) |
 | Репортёры | [inventory](outputs/libeac-reporter-callback-inventory.md), [root](outputs/libeac-root-reporter-behavior.md), [hardware ID](outputs/libeac-hardware-id-reporter.md) |
