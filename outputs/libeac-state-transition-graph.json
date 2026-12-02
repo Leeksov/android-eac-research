@@ -4,10 +4,10 @@
   "precondition": "ctx+0x8 image delta = -0xB62 for target calculations",
   "summary": {
     "known_literal_input_nodes": 1137,
-    "nodes_with_machine_readable_paired_sets": 87,
+    "nodes_with_machine_readable_paired_sets": 90,
     "nodes_with_machine_readable_target_sets_only": 22,
-    "nodes_without_machine_readable_proof": 1028,
-    "derived_exit_count": 219,
+    "nodes_without_machine_readable_proof": 1025,
+    "derived_exit_count": 225,
     "distinct_sampled_exit_count": 1209,
     "synthetic_seeds_per_literal_input": 6,
     "synthetic_inputs_with_multiple_observed_pairs": 64,
@@ -15498,10 +15498,37 @@
       "handler": "0x210718",
       "input_state": "0xfdfb00dadfd68319",
       "thunk_target": "0xd1e90",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_210718_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0xcd4b8",
+          "target": "0xd51c4",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_context_gateway",
+            "core": "0xc800c",
+            "chain": [
+              "0xd51c4"
+            ]
+          }
+        },
+        {
+          "next_state": "0xdfed8068fdf665e5",
+          "target": "0xd51c4",
+          "synthetic_observed": false,
+          "target_resolution": {
+            "kind": "restore_context_gateway",
+            "core": "0xc800c",
+            "chain": [
+              "0xd51c4"
+            ]
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0xcd4b8",
@@ -35718,10 +35745,39 @@
       "handler": "0x210718",
       "input_state": "0xc96ed44d0054e575",
       "thunk_target": "0xd1e90",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_210718_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0xcd4b8",
+          "target": "0xcbefc",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "other_code",
+            "first_instruction": "ldr x30, [sp, #0x310]",
+            "chain": [
+              "0xcbefc"
+            ]
+          }
+        },
+        {
+          "next_state": "0xdfed8068fdf665e5",
+          "target": "0xd808c",
+          "synthetic_observed": false,
+          "target_resolution": {
+            "kind": "handler",
+            "handler": "0x2e1f0c",
+            "chain": [
+              "0xd808c",
+              "0x2e1f0c"
+            ],
+            "known_literal_input_at_successor": true
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0xcd4b8",
@@ -39871,10 +39927,39 @@
       "handler": "0x210718",
       "input_state": "0x3b66c067c88ffc2b",
       "thunk_target": "0xd1e90",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_210718_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0x4f82c",
+          "target": "0xcfd28",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_for_call_gateway",
+            "core": "0xc83b8",
+            "chain": [
+              "0xcfd28"
+            ]
+          }
+        },
+        {
+          "next_state": "0xcb4aa70315fafdd5",
+          "target": "0xd2414",
+          "synthetic_observed": false,
+          "target_resolution": {
+            "kind": "handler",
+            "handler": "0x219464",
+            "chain": [
+              "0xd2414",
+              "0x219464"
+            ],
+            "known_literal_input_at_successor": true
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0x4f82c",
