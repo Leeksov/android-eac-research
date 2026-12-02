@@ -4,10 +4,10 @@
   "precondition": "ctx+0x8 image delta = -0xB62 for target calculations",
   "summary": {
     "known_literal_input_nodes": 1137,
-    "nodes_with_machine_readable_paired_sets": 94,
+    "nodes_with_machine_readable_paired_sets": 98,
     "nodes_with_machine_readable_target_sets_only": 22,
-    "nodes_without_machine_readable_proof": 1021,
-    "derived_exit_count": 231,
+    "nodes_without_machine_readable_proof": 1017,
+    "derived_exit_count": 236,
     "distinct_sampled_exit_count": 1209,
     "synthetic_seeds_per_literal_input": 6,
     "synthetic_inputs_with_multiple_observed_pairs": 64,
@@ -9210,10 +9210,39 @@
       "handler": "0x3a57c",
       "input_state": "0x7a9c7ccb1486ef13",
       "thunk_target": "0xc8948",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_3a57c_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0x4920f359cd6c7ce9",
+          "target": "0xcbd30",
+          "synthetic_observed": false,
+          "target_resolution": {
+            "kind": "handler",
+            "handler": "0x144694",
+            "chain": [
+              "0xcbd30",
+              "0x144694"
+            ],
+            "known_literal_input_at_successor": true
+          }
+        },
+        {
+          "next_state": "0x4c810",
+          "target": "0xcb6b8",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_for_call_gateway",
+            "core": "0xc83b8",
+            "chain": [
+              "0xcb6b8"
+            ]
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0x4c810",
@@ -22475,10 +22504,25 @@
       "handler": "0x3a57c",
       "input_state": "0xaed12b791da33a4f",
       "thunk_target": "0xc8948",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_3a57c_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0x5f264",
+          "target": "0xd4d5c",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_for_call_gateway",
+            "core": "0xc83b8",
+            "chain": [
+              "0xd4d5c"
+            ]
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0x5f264",
@@ -32565,10 +32609,25 @@
       "handler": "0x3a57c",
       "input_state": "0x68fa318e99c028c7",
       "thunk_target": "0xc8948",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_3a57c_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0x5f264",
+          "target": "0xd5c64",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_for_call_gateway",
+            "core": "0xc83b8",
+            "chain": [
+              "0xd5c64"
+            ]
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0x5f264",
@@ -33025,10 +33084,24 @@
       "handler": "0x3a57c",
       "input_state": "0xec2795edc22946f5",
       "thunk_target": "0xc8948",
-      "ledger_control_flow_status": "synthetic_samples_only",
-      "evidence": "synthetic_samples_only_or_documented_proof_not_machine_readable",
-      "proof_files": [],
-      "derived_exits": [],
+      "ledger_control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "evidence": "derived_conservative_pair_set",
+      "proof_files": [
+        "work/proof_3a57c_pairs.json"
+      ],
+      "derived_exits": [
+        {
+          "next_state": "0xffffffffffffff70",
+          "target": "0xc833c",
+          "synthetic_observed": true,
+          "target_resolution": {
+            "kind": "restore_for_call_continuation",
+            "chain": [
+              "0xc833c"
+            ]
+          }
+        }
+      ],
       "synthetic_samples": [
         {
           "next_state": "0xffffffffffffff70",

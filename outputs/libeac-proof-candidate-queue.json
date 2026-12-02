@@ -1,21 +1,8 @@
 {
   "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
   "scope": "manual review queue only; no derived transitions or runtime reachability",
-  "unproved_parsed_handlers": 377,
+  "unproved_parsed_handlers": 376,
   "handlers": [
-    {
-      "handler": "0x3a57c",
-      "pseudocode_file": "work/ida_decompile_stable/0x3a57c_0x3a57c.c",
-      "source_lines": 179,
-      "literal_inputs": 4,
-      "divergent_inputs": 0,
-      "target_tail_variables": 7,
-      "state_tail_variables": 7,
-      "state_assignment": "v0[98]",
-      "target_expression_bytes": 265,
-      "state_expression_bytes": 209,
-      "review_score": 106
-    },
     {
       "handler": "0x3f3c8",
       "pseudocode_file": "work/ida_decompile_stable/0x3f3c8_0x3f3c8.c",

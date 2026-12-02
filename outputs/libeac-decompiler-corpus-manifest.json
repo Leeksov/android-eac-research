@@ -74,7 +74,7 @@
       "source_batch": "stable_sample_batch",
       "terminal_expression_parsed": true,
       "parse_or_export_issue": null,
-      "exit_proof_status": "synthetic_samples_only"
+      "exit_proof_status": "proven_paired_state_target_sets_for_identified_literals"
     },
     {
       "handler": "0x3b2f4",
