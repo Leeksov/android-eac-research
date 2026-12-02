@@ -1,0 +1,51 @@
+{
+ "common_prefix_blocks": 12,
+ "forced_blocks": 26,
+ "natural_blocks": 22,
+ "last_common": [
+  "0x15f400",
+  "0x15f7e8",
+  "0x15f800",
+  "0x15fc00",
+  "0x160000",
+  "0x160400"
+ ],
+ "forced_next": [
+  "0xc8c74",
+  "0xc83b8",
+  "0xc8400",
+  "0xc8c7c",
+  "0xb4a60",
+  "0xc8c88",
+  "0xc816c",
+  "0xc8c90"
+ ],
+ "natural_next": [
+  "0xd5364",
+  "0x27db90",
+  "0x27dc00",
+  "0x27e000",
+  "0x27e400",
+  "0x27e800",
+  "0x27ec00",
+  "0x27f000"
+ ],
+ "forced_next_handler": {
+  "handler": "0x3d760",
+  "input_state": "0xd8a9a8820e47e34d",
+  "input_context_pointer": "0x7102b50",
+  "context_pointer": "0x7102b50",
+  "terminal": "0x3e3b4",
+  "next_state": "0xd25a4",
+  "target": "0xd16a0"
+ },
+ "natural_next_handler": {
+  "handler": "0x27db90",
+  "input_state": "0xbaf855c505c8e947",
+  "input_context_pointer": "0x7102b50",
+  "context_pointer": "0x7102b50",
+  "terminal": "0x27f930",
+  "next_state": "0x36548",
+  "target": "0xcd500"
+ }
+}

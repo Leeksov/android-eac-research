@@ -1,0 +1,141 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1dea88",
+  "input_state": "0x803648207fd9eced",
+  "scope": "Selector of the 0x1DEA88 computed-state tail. Synthetic JNI frames supply concrete inputs; machine oracle executes unmodified handler bytes in Unicorn to 0x1E072C; z3 proves Hex-Rays identities. Android runtime reachability, timing and side effects are not established.",
+  "synthetic_reproduction": {
+    "seed": 0,
+    "transition_limit": 200,
+    "frames": 32,
+    "context_pointers": [
+      "0x7102b50"
+    ],
+    "changing_qword_slots": [
+      "0x0",
+      "0xe0",
+      "0x148",
+      "0x1c0",
+      "0x2c0",
+      "0x2d0"
+    ],
+    "ctx0_strides": [
+      "0x757eb5265cd333e0"
+    ],
+    "slot_deltas_sample": {
+      "0x0": [
+        "0x757eb5265cd333e0"
+      ],
+      "0xe0": [
+        "0x10816cc5b9def1e3",
+        "0x1b20da73e8350b80",
+        "0x1c6a17e78cadeecf",
+        "0x1dd8c35115269f20"
+      ],
+      "0x148": [
+        "0x11c81100001b835b",
+        "0x1257681259db341",
+        "0x256fea08a8bffb79",
+        "0x2947b027781e84ab"
+      ],
+      "0x1c0": [
+        "0x178cc7ddb12fc7a0"
+      ],
+      "0x2c0": [
+        "0x159e578d6ca784a5",
+        "0x1b4706d4836c8700",
+        "0x1c8df36b1a278714",
+        "0x1cf60bea80b7d44"
+      ],
+      "0x2d0": [
+        "0x1d5294ca5f49a2db",
+        "0x24aad47f82c33c4",
+        "0x27f0006c4b785e80",
+        "0x2d4d3bcc7a08120f"
+      ]
+    },
+    "decoded_v750_first": [
+      "0x82ab0",
+      "0x82a90",
+      "0x82a70",
+      "0x82a50",
+      "0x82a30",
+      "0x82a10",
+      "0x829f0",
+      "0x829d0"
+    ],
+    "frame_sha256_first": [
+      "16bd9b05880c4092b7b628244337a815da2c1ea6f53b8dc4e8a19f91c420e967",
+      "1fe313b4d56ff8d867079d1ad4e3e2096e1e9f904032459f56df30130a80bad8",
+      "2993fffd28144f481595669ce4b3d2e777e2e4b3325bb20d4144f525bd80188e",
+      "0fa2ef4dc8c407ccb5dcfff357e087617468337f0aec125e4179c21d7346c7aa"
+    ]
+  },
+  "algebra": {
+    "v750": "0x89BFE1D53611BDA1 * ctx[0]  (0x1DEC84)",
+    "K_times_M_mod_2_64": "-1 (K = 0x3ABF5A932E6999F from 0x1E06F8)",
+    "ctx0_stride_32K": "0x757eb5265cd333e0",
+    "ctx0_update": "0x1E0B78: ctx[0]' = v717 + ctx[0] - v717*v692; with v692=0, v682=1: v717 = -ctx[0] - K*v673"
+  },
+  "z3_hexrays_proofs": {
+    "v680 == !v674 (state fixed)": "unsat",
+    "v677 == !(0x20 <= v750 <= 0x3F) when !v674": "unsat",
+    "v682 == !v674 && !(0x20 <= v750 <= 0x3F)": "unsat",
+    "v673 == v750 - 32": "unsat",
+    "M * (-K * v673) == v750 - 32": "unsat"
+  },
+  "z3_v674_never_true": "unknown",
+  "selector_closed_form": "v682 = !v674 && !(0x20 <= v750 <= 0x3F) (unsigned)",
+  "machine_oracle": {
+    "description": "unmodified bytes 0x1DEA88..0x1E072C in Unicorn from synthetic frame 0, only ctx[0] varied",
+    "points": 2771,
+    "mismatches_vs_closed_form_and_model": [],
+    "v682_zero_points": [
+      "0x20",
+      "0x21",
+      "0x22",
+      "0x23",
+      "0x24",
+      "0x25",
+      "0x26",
+      "0x27",
+      "0x28",
+      "0x29",
+      "0x2a",
+      "0x2b",
+      "0x2c",
+      "0x2d",
+      "0x2e",
+      "0x2f",
+      "0x30",
+      "0x31",
+      "0x32",
+      "0x33",
+      "0x34",
+      "0x35",
+      "0x36",
+      "0x37",
+      "0x38",
+      "0x39",
+      "0x3a",
+      "0x3b",
+      "0x3c",
+      "0x3d",
+      "0x3e",
+      "0x3f"
+    ],
+    "v680_zero_points": 1,
+    "slots_other_than_0x0_0x310_changing_selector": []
+  },
+  "machine_free_run": {
+    "description": "unmodified code from synthetic frame 0, no patch, range hooks only; no unmapped access allowed",
+    "start_v750": "0x82ab0",
+    "predicted_continue_count": 16724,
+    "handler_entries": 16725,
+    "continue_transitions": 16724,
+    "last_entry_v750": "0x30",
+    "last_entry_state": "0x803648207fd9eced",
+    "stop_pc": "0xd4d50",
+    "state_after": "0xa18a6d67a5718abd",
+    "v750_after": "0x5d6998e3301a89d0"
+  }
+}

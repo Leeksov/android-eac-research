@@ -1,0 +1,7 @@
+{
+  "claim": "v674 => v750 == 0x3F",
+  "query": "v674 && v750 != 0x3F",
+  "status": "unknown",
+  "seconds": 600.0,
+  "model": null
+}

@@ -1,5 +1,7 @@
 # `JNI_OnLoad`: computed-state control cycle at handler `0x1DEA88`
 
+> **Update (2026-12-03).** The selector and the "cycle" are resolved in [the RX-segment checksum report](libeac-jni-text-checksum.md). `v682 = !v674 ∧ !(0x20 ≤ v750 ≤ 0x3F)` with `v750 = 0x89BFE1D53611BDA1·ctx[0]` (Z3), and `v750` drops by 32 per iteration. Unmodified code leaves the loop naturally after 16,725 entries, i.e. the `v682=0` pair below **is reached**. The forced `exit_group` route is reproduced by a one-byte change inside `[0x35550,0xB7FF0)`, so it reflects a checksum mismatch. `v674` is not always false: it holds at `v750=0x3F`. Statements below that call the loop a cycle with an unresolved `v682=0` condition are superseded.
+
 Fortnite Android 43.11 ARM64 `libeac.so`, SHA-256 `a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191`; IDA base zero. This analysis starts from the **synthetic** `JNI_OnLoad` continuation described in [the earlier trace](libeac-jni-onload-extended.md). The state below is a computed entry in that trace, not one of the 1,137 exact literal thunk inputs counted by the coverage ledger.
 
 ## Local paired exit proof
