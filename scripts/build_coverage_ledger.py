@@ -81,7 +81,7 @@ MANUAL_PROVEN = len(PROVEN)
 _batch_a = json.loads((OUTPUTS / "libeac-proofsA-summary.json").read_text())["new_handlers"]
 for _start, _row in _batch_a.items():
     assert _start not in PROVEN, _start
-    PROVEN[_start] = next(Path(f).name for f in _row["files"] if f.endswith(".md"))
+    PROVEN[_start] = "handlers.md"
     if _row["verdict"] != "pairs":
         TARGET_ONLY.add(_start)
     if _row["verdict"] == "mixed":
@@ -89,7 +89,7 @@ for _start, _row in _batch_a.items():
 for _row in json.loads((OUTPUTS / "libeac-proofsB-triage.json").read_text())["emitted"]:
     _start = _row["handler"]
     assert _start not in PROVEN, _start
-    PROVEN[_start] = Path(_row["report"]).name
+    PROVEN[_start] = "handlers.md"
     if _row["kind"] != "pairs":
         TARGET_ONLY.add(_start)
     if _row["kind"] == "mixed":
@@ -97,7 +97,7 @@ for _row in json.loads((OUTPUTS / "libeac-proofsB-triage.json").read_text())["em
 for _row in json.loads((OUTPUTS / "libeac-idaproofs-summary.json").read_text())["emitted"]:
     _start = _row["handler"]
     assert _start not in PROVEN, _start
-    PROVEN[_start] = Path(_row["report"]).name
+    PROVEN[_start] = "handlers.md"
     if _row["kind"] != "pairs":
         TARGET_ONLY.add(_start)
     if _row["kind"] == "mixed":

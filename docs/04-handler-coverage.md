@@ -25,6 +25,11 @@ Each set is checked three ways: the recorded synthetic samples fall inside it, e
 
 Four paired exits from entry state `0x2EF4BCCB21A6C373` to `0xCB14C` / `0xD8710` / `0xD1038`. It was stuck because the target had been misread (an `SMADDL` overwrites it before the branch) and because the hash predicate `v664` looked opaque — it is just an obfuscated `v166 == 0`, taken as a free boolean in the proof. The hash-predicate family (including `v674` in the checksum) is an obfuscated equality `x == C`; `C` is the only solution in `[−2^40, 2^40)` by exhaustive scan, but global uniqueness over 2^64 is not proven and is infeasible with these tools.
 
+## Artifacts
+
+- [`reports/handlers.md`](../reports/handlers.md) — one concise table: every handler, its input count, verdict and write-up link.
+- [`reports/libeac-handler-exit-sets.json`](../reports/libeac-handler-exit-sets.json) — machine-readable `(next state, target)` sets per literal input (consolidated; replaces the former per-handler proof files).
+
 ## Reports
 
 - [Coverage ledger](../reports/libeac-coverage-ledger.json) · [proof pipeline](../reports/libeac-proof-pipeline.md)

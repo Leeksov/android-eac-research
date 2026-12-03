@@ -46,7 +46,7 @@ The detail is split by topic under [`docs/`](docs/):
 | 08 | [Objects & scheduler](docs/08-objects-and-scheduler.md) | RTTI object graph, task scheduler |
 | 09 | [Evidence & reproduction](docs/09-evidence-and-reproduction.md) | proof levels, how to re-run |
 
-`reports/` holds the detailed write-ups and JSON artifacts; `scripts/` holds the Python (proofs, emulator probes, builders). Open questions are tracked in [ROADMAP.md](ROADMAP.md).
+`reports/` holds the write-ups and JSON artifacts — including [`handlers.md`](reports/handlers.md) (concise per-handler table) and the consolidated [`libeac-handler-exit-sets.json`](reports/libeac-handler-exit-sets.json); `scripts/` holds the Python (proof engines, emulator probes, builders). Open questions are tracked in [ROADMAP.md](ROADMAP.md).
 
 ---
 

@@ -22,8 +22,8 @@ flowchart LR
 | Folder | Contents |
 | --- | --- |
 | `docs/` | these topic pages |
-| `reports/` | detailed write-ups (`.md`) and machine-readable artifacts (`.json`) |
-| `scripts/` | Python: proof engines, emulator probes, builders, proof configs |
+| `reports/` | write-ups (`.md`) and machine-readable artifacts (`.json`), including [`handlers.md`](../reports/handlers.md) and the consolidated [`libeac-handler-exit-sets.json`](../reports/libeac-handler-exit-sets.json) |
+| `scripts/` | Python: proof engines, emulator probes, builders. Per-handler proof configs/results were consolidated into `reports/libeac-handler-exit-sets.json`; regenerate full detail with the symbolic-execution engines. |
 
 ## Reproduction
 
