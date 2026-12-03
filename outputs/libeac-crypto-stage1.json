@@ -1,0 +1,52 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic (relocated Unicorn model after BeginSession mode 1; artificial /proc/self/maps paths). Cipher taps on the protected reporter byte loop (handler block near model VA 0x222C4C/0x222D08) and context slots 0x7100838/0x7100840. Nothing device/server observed.",
+ "layered_generator": {
+  "counter_X": {
+   "ctx_slot": "0x7100840",
+   "width_bits": 64,
+   "update": "X_{n+1} = (X_n + 0x206B2E6C99E77DAF) mod 2^64 (Weyl/additive)",
+   "plaintext_independent": true,
+   "weyl_stride_unique_across_runs": true,
+   "seed": "per-record; identical across equal-length synthetic runs (model PRNG/clock deterministic); seed source on-device not pinned"
+  },
+  "state_S": {
+   "ctx_slot": "0x7100838 (high 32 of (S<<32|pos))",
+   "width_bits": 32,
+   "update": "S_{n} = MIX(S_{n-1}, X_n, plaintext) ; nonlinear mul(0x12FD3B7B)+xorshift in 10-bit limbs reassembled via 'bfi w,w,#20,#12'; additive 0x86E664E0 present",
+   "plaintext_dependent": true,
+   "feedback": "a change in plaintext byte p[i] propagates into S from position i+1 onward (self-synchronizing)"
+  }
+ },
+ "multiplier_const": "0x12FD3B7B",
+ "additive_const": "0x86E664E0",
+ "weyl_gamma": "0x206B2E6C99E77DAF",
+ "mixer_linearity_tests": {
+  "arithmetic_affine_mod2^32 (S,X,p)": "UNSAT (z3)",
+  "gf2_affine (S,p)": "UNSAT (z3)",
+  "per-limb affine 20/12 with X": "UNSAT (z3)",
+  "conclusion": "genuine nonlinear multiply+xorshift finalizer; no affine closed form over the 32-bit observable"
+ },
+ "keystream_law": {
+  "formula": "K[pos] = byte(pos mod 4) of the updated state S[pos]; c[pos] = p[pos] ^ K[pos]",
+  "validated": "151/151 byte positions across 6 synthetic runs"
+ },
+ "end_to_end": {
+  "stage1_body_reproduction": "25/25 record body bytes reproduced for the memory record (/data/local/tmp/sample.so); decrypts to the module path",
+  "stage2": "RC4+ variant (reporters2_rc4plus.crypt(stage1_out, trailer)) reproduces queued_payload for root/memory(x2)/hardware records",
+  "pipeline": "queued = stage2( stage1(plaintext) , trailer )"
+ },
+ "open_items": [
+  "exact one-line algebraic reduction of the MIX finalizer",
+  "plaintext header bytes 0-37 (produced by other inlined code, not covered by this loop)",
+  "on-device X seed derivation"
+ ],
+ "files": [
+  "work/crypto_stage1_wide.py",
+  "work/crypto_stage1_fit2.py",
+  "work/crypto_stage1_repro.py",
+  "work/crypto_stage1_gf2.py",
+  "work/crypto_stage1_explore.py",
+  "work/crypto_stage1_capture.py"
+ ]
+}

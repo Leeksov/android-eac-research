@@ -1,0 +1,187 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+ "evidence": "synthetic: unmodified libeac code in the relocated Unicorn model; artificial options, data and server packets",
+ "mode1_after_begin_session": {
+  "GetProtectMessageOutputLength_len100": {
+   "code": 0,
+   "out": 122,
+   "protected_transitions": 0
+  },
+  "GetProtectMessageOutputLength_len1": {
+   "code": 0,
+   "out": 23,
+   "protected_transitions": 0
+  },
+  "GetProtectMessageOutputLength_null_out": {
+   "code": 10,
+   "out": null,
+   "protected_transitions": 0
+  },
+  "Protect_len100_out122": {
+   "code": 0,
+   "bytes_written": 122,
+   "protected_transitions": 0,
+   "ciphertext_differs_from_plaintext": true,
+   "trailer": {
+    "hex": "943abb430100af204603e75929c92c9c913b6eedd23f",
+    "u32_counter": 1136343700,
+    "byte4_format": 1,
+    "byte5_session_key_flag": 0,
+    "tag16": "af204603e75929c92c9c913b6eedd23f"
+   }
+  },
+  "Protect_again_same_input": {
+   "code": 0,
+   "bytes_written": 122,
+   "protected_transitions": 0,
+   "same_output_as_first": false,
+   "trailer": {
+    "hex": "953abb430100c43926a905d5489cc09a49b29ec19daf",
+    "u32_counter": 1136343701,
+    "byte4_format": 1,
+    "byte5_session_key_flag": 0,
+    "tag16": "c43926a905d5489cc09a49b29ec19daf"
+   }
+  },
+  "Protect_out_too_small_121": {
+   "code": 10,
+   "bytes_written": 121,
+   "protected_transitions": 0
+  },
+  "Protect_null_out_buffer": {
+   "code": 10,
+   "bytes_written": 3722304989,
+   "protected_transitions": 0
+  },
+  "Unprotect_roundtrip": {
+   "code": 0,
+   "bytes_written": 100,
+   "protected_transitions": 0,
+   "plaintext_recovered": true
+  },
+  "Unprotect_tag_bit_flipped": {
+   "code": 2147483647,
+   "bytes_written": 100,
+   "protected_transitions": 0
+  },
+  "Unprotect_ciphertext_bit_flipped": {
+   "code": 2147483647,
+   "bytes_written": 100,
+   "protected_transitions": 0
+  },
+  "Unprotect_session_key_flag_set_without_key": {
+   "code": 12004,
+   "bytes_written": 100,
+   "protected_transitions": 0
+  },
+  "Unprotect_format_byte_2": {
+   "code": 13,
+   "bytes_written": 100,
+   "protected_transitions": 0
+  },
+  "Unprotect_shorter_than_trailer_21": {
+   "code": 10,
+   "bytes_written": 100,
+   "protected_transitions": 0
+  },
+  "Unprotect_out_too_small_99": {
+   "code": 10,
+   "bytes_written": 99,
+   "protected_transitions": 0
+  },
+  "Receive_null_data": {
+   "code": 10,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  },
+  "Receive_zero_length": {
+   "code": 10,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  },
+  "Receive_apiversion_99_valid_packet": {
+   "code": 0,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  },
+  "poll_after_receive": [
+   {
+    "client_data": "0x7c0e000",
+    "data_ptr": "0x75015b8",
+    "size": 24,
+    "data_hex": "0200130088776655443322114324d4c95b6621e106115af5"
+   }
+  ],
+  "Receive_bad_crc_packet": {
+   "code": 11,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  },
+  "poll_after_bad_crc": []
+ },
+ "mode0_no_session": {
+  "get_interface": {
+   "reason": "returned",
+   "x0": "0x0",
+   "transitions": 33786
+  },
+  "GetProtectMessageOutputLength_len100": {
+   "code": 12001,
+   "out": 4008636142,
+   "protected_transitions": 0
+  },
+  "Protect_len100": {
+   "code": 12001,
+   "bytes_written": 3722304989,
+   "protected_transitions": 0
+  },
+  "Unprotect_mode1_ciphertext": {
+   "code": 12001,
+   "bytes_written": 3722304989,
+   "protected_transitions": 0
+  },
+  "Receive_valid_packet": {
+   "code": 12001,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  }
+ },
+ "mode2_after_begin_session": {
+  "GetProtectMessageOutputLength_len100": {
+   "code": 12001,
+   "out": 4008636142,
+   "protected_transitions": 0
+  },
+  "Protect_len100": {
+   "code": 12001,
+   "bytes_written": 3722304989,
+   "protected_transitions": 0
+  },
+  "Receive_valid_packet": {
+   "code": 0,
+   "protected_transitions": 0,
+   "callback_calls_during_receive": 0
+  }
+ },
+ "eos_sdk_invoker_9D6654": {
+  "evidence": "synthetic: real libEOSSDK bytes for sub_9D6654, artificial capture/message, RET stub as game callback",
+  "input": {
+   "capture_client_data": "0x1111222233334444",
+   "message_len": 24,
+   "message_buffer": "0x72001000"
+  },
+  "game_callback_received": {
+   "info_ptr": "0x70007fc0",
+   "info_raw": "444433332222111100100072000000001800000000000000",
+   "ClientData": "0x1111222233334444",
+   "MessageData": "0x72001000",
+   "MessageDataSizeBytes": 24,
+   "pad_0x14": 0,
+   "data_is_caller_buffer": true,
+   "data_hex": "0200130088776655443322114324d4c95b6621e106115af5"
+  },
+  "error": null,
+  "layout": "EOS_AntiCheatClient_OnMessageToServerCallbackInfo {+0 void* ClientData; +8 const void* MessageData; +0x10 u32 MessageDataSizeBytes}"
+ }
+}

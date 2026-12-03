@@ -1,0 +1,62 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic: forced hydra traffic-state nudges after synthetic handshake; not real-server",
+ "scenarios": {
+  "baseline": {
+   "name": "baseline",
+   "proto_before": "0x0",
+   "established_98": 1,
+   "hydra_13cc_after_nudge": 0,
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_writes": [],
+   "emitted_sizes": [],
+   "emitted_nonctrl": []
+  },
+  "burst_13cc1": {
+   "name": "burst_13cc1",
+   "proto_before": "0x0",
+   "established_98": 1,
+   "hydra_13cc_after_nudge": 1,
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_writes": [],
+   "emitted_sizes": [],
+   "emitted_nonctrl": []
+  },
+  "steady_13cc2": {
+   "name": "steady_13cc2",
+   "proto_before": "0x0",
+   "established_98": 1,
+   "hydra_13cc_after_nudge": 2,
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_writes": [],
+   "emitted_sizes": [],
+   "emitted_nonctrl": []
+  },
+  "timers": {
+   "name": "timers",
+   "proto_before": "0x0",
+   "established_98": 1,
+   "hydra_13cc_after_nudge": 0,
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_writes": [],
+   "emitted_sizes": [],
+   "emitted_nonctrl": []
+  }
+ }
+}

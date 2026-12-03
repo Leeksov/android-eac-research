@@ -1,0 +1,196 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic: forced hydra+0x10 (v6) after synthetic handshake; not real-server",
+ "type9_10_detail": {
+  "type9": {
+   "mtype": 9,
+   "word0": 0,
+   "transitions": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ],
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "analytics": [],
+   "protector_ctx": false,
+   "proto": "0x7500a70"
+  },
+  "type10": {
+   "mtype": 10,
+   "word0": 0,
+   "transitions": 14,
+   "funcs": [
+    "0x4e1a0",
+    "0x49504"
+   ],
+   "named": {
+    "byte_getter_49504": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "analytics": [],
+   "protector_ctx": false,
+   "proto": "0x7500a70"
+  }
+ },
+ "sequence_tests": {
+  "first9_w0_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  },
+  "first9_w1_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  },
+  "first9_w2_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  },
+  "first10_w0_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  },
+  "first10_w1_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  },
+  "first10_w2_then12": {
+   "first": [],
+   "then12_analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "key": [
+    "sub_4e7e4",
+    "sub_4e7e4"
+   ],
+   "ctx": false
+  }
+ },
+ "type9_word0_sweep": {
+  "w0_0": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  },
+  "w0_1": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  },
+  "w0_2": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  },
+  "w0_3": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  },
+  "w0_100": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  },
+  "w0_ffffffff": {
+   "named": {},
+   "key": [
+    "sub_4e7e4"
+   ],
+   "an": [],
+   "tr": 24,
+   "funcs": [
+    "0x4dec0",
+    "0x62124",
+    "0x4ccd8",
+    "0x4c81c"
+   ]
+  }
+ }
+}

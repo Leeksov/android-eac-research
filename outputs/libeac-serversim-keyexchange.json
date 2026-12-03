@@ -1,0 +1,400 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic: transport established + optional forced hydra+0x10; not real-server",
+ "runs": {
+  "None_t0": {
+   "mtype": 0,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t1": {
+   "mtype": 1,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t2": {
+   "mtype": 2,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t9": {
+   "mtype": 9,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t10": {
+   "mtype": 10,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t11": {
+   "mtype": 11,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t12": {
+   "mtype": 12,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t13": {
+   "mtype": 13,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t15": {
+   "mtype": 15,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "None_t20": {
+   "mtype": 20,
+   "force": null,
+   "transitions": 0,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [],
+   "proto_after": "0x0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t0": {
+   "mtype": 0,
+   "force": "v6",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t1": {
+   "mtype": 1,
+   "force": "v6",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t2": {
+   "mtype": 2,
+   "force": "v6",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t9": {
+   "mtype": 9,
+   "force": "v6",
+   "transitions": 24,
+   "nfuncs": 4,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t10": {
+   "mtype": 10,
+   "force": "v6",
+   "transitions": 14,
+   "nfuncs": 2,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t11": {
+   "mtype": 11,
+   "force": "v6",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t12": {
+   "mtype": 12,
+   "force": "v6",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2B"
+   ]
+  },
+  "v6_t13": {
+   "mtype": 13,
+   "force": "v6",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v6_t15": {
+   "mtype": 15,
+   "force": "v6",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ]
+  },
+  "v6_t20": {
+   "mtype": 20,
+   "force": "v6",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x7500a70",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ]
+  },
+  "v5_t0": {
+   "mtype": 0,
+   "force": "v5",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t1": {
+   "mtype": 1,
+   "force": "v5",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t2": {
+   "mtype": 2,
+   "force": "v5",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t9": {
+   "mtype": 9,
+   "force": "v5",
+   "transitions": 24,
+   "nfuncs": 4,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t10": {
+   "mtype": 10,
+   "force": "v5",
+   "transitions": 14,
+   "nfuncs": 2,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t11": {
+   "mtype": 11,
+   "force": "v5",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t12": {
+   "mtype": 12,
+   "force": "v5",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2B"
+   ]
+  },
+  "v5_t13": {
+   "mtype": 13,
+   "force": "v5",
+   "transitions": 12,
+   "nfuncs": 0,
+   "named": {},
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": []
+  },
+  "v5_t15": {
+   "mtype": 15,
+   "force": "v5",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ]
+  },
+  "v5_t20": {
+   "mtype": 20,
+   "force": "v5",
+   "transitions": 14,
+   "nfuncs": 90,
+   "named": {
+    "analytics": 1
+   },
+   "key_events": [
+    "sub_4e7e4"
+   ],
+   "proto_after": "0x75000b0",
+   "protector_ctx": false,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ]
+  }
+ }
+}

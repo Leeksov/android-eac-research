@@ -1,0 +1,63 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "Fortnite Android 43.11 ARM64 libeac.so; Protect/UnprotectMessage AEAD. Documentation only.",
+ "conclusion": "AES-256-GCM, implemented with mbed TLS (mbedtls_gcm_context), 12-byte IV, 16-byte tag.",
+ "identity_evidence": {
+  "level": "static",
+  "cxx_type_names_in_rodata": [
+   {
+    "va": "0x168ee",
+    "name": "cAES_GCM_mbedtls"
+   },
+   {
+    "va": "0x16908",
+    "demangled": "Epic::OnlineServices::anticheat::IAES_GCM"
+   },
+   {
+    "va": "0x16933",
+    "demangled": "cResourcePool<mbedtls_gcm_context, 8ul>"
+   },
+   {
+    "va": "0x1693b",
+    "substr": "mbedtls_gcm_context"
+   }
+  ],
+  "no_static_aes_sbox_or_Te_tables": true,
+  "no_chacha_sigma_string": true,
+  "no_armv8_crypto_insns_aese_pmull_sha": true,
+  "note": "mbed TLS software AES generates its FSb/forward tables at runtime, so absence of static S-box is expected."
+ },
+ "wrappers": {
+  "aead_encrypt_path": "0x53310 (mbedtls_gcm_starts(ctx, mode=1, iv, iv_len=12) -> 0x7dd50; aad/update -> 0x7e248; finish/tag -> 0x7e554)",
+  "aead_decrypt_path": "0x53638 (-> 0x7e81c crypt_and_tag/auth_decrypt)",
+  "ctx_init": "0x53414 (per-op acquire of a pooled context + lock)",
+  "setkey": "0x52fc0 -> 0x7db48 (mbedtls_gcm_setkey): sets same key into all 8 pooled gcm contexts",
+  "block_cipher_entry": "0x7ece0 (AES-ECB single block, virtualized -> 0xd50a0)",
+  "aes_key_setup": "0x7ec74",
+  "cipher_registry_lookup": "0x7eb00 over table at 0xba538 keyed by (alg_id,key_bits,field); block size field = 0x10 (128-bit block)",
+  "pool": "cResourcePool<mbedtls_gcm_context,8>: 8 contexts, stride 0x1A0 (416 B = sizeof mbedtls_gcm_context); 40-byte lock/slot array at protector+0xD08"
+ },
+ "protector_object": {
+  "ctor": "0x62914",
+  "global": "0xC2AC0",
+  "default_key": {
+   "va": "0x1758b",
+   "length_bytes": 32,
+   "note": "AES-256 key; value withheld. keybits computed as len*8 = 256."
+  },
+  "session_key_ctx_offset": "+0x40 (set via 0x4BBB4 -> mbedtls_gcm_setkey, 16..32 bytes)",
+  "default_key_ctx_offset": "+0xED8",
+  "output_format": "ciphertext || u32 counter || u8 format(=1) || u8 session_key_flag || 16-byte GCM tag (22 bytes overhead)"
+ },
+ "ghash_machine_confirmation": {
+  "level": "machine (Unicorn on real native bytes 0x7dbf0..0x7dd1c)",
+  "method": "Fed H = AES256-ECB(default_key, 0^128) (H via pyca cryptography) into the native GHASH-table-build snippet inside mbedtls_gcm_setkey (0x7db48); captured ctx+0x50..+0x168.",
+  "result": "All 35 context words match mbed TLS gcm_gen_table(H) EXACTLY: ctx+0x58..+0xd0 = HL[0..15], ctx+0xd8..+0x150 = HH[0..15]; reduction constant 0xE1000000... (GCM polynomial).",
+  "match": "35/35 words"
+ },
+ "files": [
+  "work/crypto_common.py",
+  "work/crypto_sigscan.py",
+  "work/crypto_ghash_machine.py"
+ ]
+}

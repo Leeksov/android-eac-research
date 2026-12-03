@@ -1,0 +1,59 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "stream": "serversim",
+ "evidence": "synthetic: unmodified libeac code in the relocated Unicorn model (model_probe.Model) driven from the post-BeginSession(mode1) / post-handshake snapshots with forged server packets; several protocol fields are FORCED by hand. Nothing is Android or real-server evidence. Session key material here is synthetic, from a forged exchange.",
+ "ida_cross_checks": {
+  "key_setter_0x4BBB4_only_static_caller": "0x4c294 in sub_4C120 (transport reset -> CLEARS key); install caller is sub_4E7E4 via VM call_state_target, no static xref",
+  "sub_4D79C": "thunk -> sub_D41E8 (VM); inbound message dispatcher is VM-dispatched",
+  "modp_prime_2048bit_group14": "0x12e3c (512 hex chars)"
+ },
+ "item1_handshake": {
+  "reached": "transport (version-2) handshake completes synthetically; transport established flag queue+0x98=1",
+  "not_reached": "the v2 protocol CONNECTION (active-connection container at hydra+0x1620/+0x1628 stays begin=end=0) and the active protocol pointer hydra+0x10 are never installed by any forged server packet; the client never emits a protocol hello / DH public value; the flush therefore never emits a report transport packet on its own",
+  "forged_handshake_packets": {
+   "header": "u16 ver=2 | u16 flags | u64 conn_id | u64 seq | u32 crc32c(field zeroed, init 0) | fragment(<=0x200)",
+   "server_connect_0x8": "02000800887766554433221100000000000000007f8cb904",
+   "client_reply_0x13_plus_nonce": "0200130088776655443322114324d4c95b6621e106115af5",
+   "server_accept_0x20_seq_eq_nonce": "0200200088776655443322114324d4c95b6621e1b49e8d61",
+   "client_reply_0x47_conn_stored": "02004700887766554433221100000000000000000769723c",
+   "server_data_0x3_msgtype0": "0200030088776655443322110000000000000000972ccfb62c00000000000000...",
+   "client_ack_0x07": "0200070088776655443322110000000000000000c0eb4b7e",
+   "artificial_connection_id": "0x1122334455667788",
+   "client_nonce_queue_plus0x30": "0xe121665bc9d42443"
+  }
+ },
+ "item2_key_install": {
+  "key_setter_abi": "0x4BBB4(X0=key_ptr, X1=len): if guard byte [0xC4810]&1 tail-calls 0x62AA0(protector 0xC2AC0, key, len); else lazily builds the protector (pthread_once-like 0x96500 / ctor 0x62914) and installs. Accepts 16..32 bytes; 16-byte keys expanded via 0x51C88. Session-key context lands at protector+0x40.",
+  "universal_inbound_handler": "sub_4E7E4 (readable stub `b 0xC899C`, VM) is entered for EVERY inbound DATA message; message type is the u32 at message-body+4 (dispatcher sub_4D79C -> sub_D41E8).",
+  "key_is_derived_not_carried": "the session key is a 2048-bit MODP (RFC3526 group 14) Diffie-Hellman shared secret set up in BeginSession; it is computed inside the VM and handed to 0x4BBB4, not copied from the server message.",
+  "trigger_isolated": false,
+  "why_not": "the install is gated behind the v2 protocol connection (hydra+0x1620 container) which is never created offline. No forged inbound message (every type 0..39/0x100/0x1000/0xffffffff, trivial 24-byte and structured 300-byte bodies, with and without hydra+0x10 forced to v5/v6) reached 0x4BBB4 or 0x62AA0; protector+0x40 stayed empty. Types 12/15/20 log NoConnectionResetV2{B,D,E} because the connection container is empty; types 9/10 run harmlessly once hydra+0x10 is forced (version query / byte flag). The real trigger is a protocol key-exchange message on an ESTABLISHED v2 connection, which an offline forged server cannot complete (DH + presumed authentication).",
+  "protector_key_vs_report_key": "the 0x4BBB4 protector key (0xC2AC0+0x40, used by EOS ProtectMessage/UnprotectMessage) is DISTINCT from the v5/v6 report-encryption key (v6-object +0x1d0, 16 bytes). Installing a synthetic protector key via 0x4BBB4 did NOT unblock report serialization."
+ },
+ "item3_report_serialization": {
+  "where_reached": "forced outbound path: hydra+0x10 = v5(+0x18)/v6(+0x9D8) object, hydra+0x13CC=2 (steady), fresh 120s timers; 6 real reporter records queued at 0xC2A30; flush 0x4CCF8 -> protected 0xCDBEC run.",
+  "per_record_envelope_builder": "0xca7e0 (VM)",
+  "per_record_body_builder": "0xd24bc (VM)",
+  "envelope_18_byte_header": "u32 0x00000004 | u32 0x00000007 | u32 0x00000000 | u16 record_seq | u32 record_type, then body",
+  "envelope_header_constants_hypothesis": "the 0x04 and 0x07 words are fixed across all record types/sizes; likely a report-container tag and a message opcode (not the protocol version, which v6 slot16 0x62124 returns as 6, nor slot17 0x6212C which returns 3/15).",
+  "record_seq_field": "the per-record u16 is the process-wide record sequence counter (1,2,3,4,5,6 here)",
+  "record_type_field": "the record type tag (0x4201BDDC JNI_OnLoad, 0x3FE8E969 HardwareID, 0x9591F867 Root, 0xA6BB9CB5 Memory, 0x6023FF3E Sandbox)",
+  "body_is_stage1_ciphertext": "the envelope body equals the bytes handed to the record constructor 0x50FD4 (stage-1 output): the at-rest stage-2 RC4+ transform is REVERSED during flush. Confirmed: envelope body == 0xd24bc body == model2-C pre-constructor bytes.",
+  "cipher_layering": [
+   "stage-1: per-byte XOR against a nonlinear chained state, applied INSIDE the reporter's protected handler before 0x50FD4 (innermost, per record).",
+   "stage-2: RC4+-style stream keyed by the record's own 32-byte trailer, applied in the record constructor (0x51240 -> 0xCEC1C); this is an AT-REST obfuscation only and is REVERSED at flush, so it is not on the wire.",
+   "protocol (v5/v6): would encrypt the 18-byte-framed envelope using the 16-byte key at v6-object+0x1d0 (read byte-by-byte by the serializer) plus state at +0xb0/+0xf0/+0x130/+0x170; NOT completed offline.",
+   "transport: the protocol message is fragmented (0x5BB90/0x5C2CC) into <=0x200-byte packets each with the 24-byte header (ver2, flags, conn-id, seq, CRC-32C). The CRC-32C is outermost integrity, not secrecy."
+  ],
+  "aes_gcm_0x53310_0x53638_called": false,
+  "transport_packet_produced": false,
+  "why_no_packet": "with v6-object+0x1d0 key zero the protocol produces nothing and the envelopes are freed (matches model2 C). Forcing a synthetic 16-byte key at +0x1d0 (and +0x1e0, and state at +0xb0/+0xf0/+0x130/+0x170) still produced no transport packet, called no GCM, and reached no new readable functions; the synthetic key was consumed by obfuscated arithmetic (wiped as 1c3dfffffffffffe3011111111111110) but serialization did not complete. The protocol-to-transport step needs real connection/session state a forged offline server cannot create."
+ },
+ "files_py": ["work/serversim_probe.py", "work/serversim_trace.py", "work/serversim_connect.py", "work/serversim_keyexchange.py", "work/serversim_type9.py", "work/serversim_connslot.py", "work/serversim_serialize.py", "work/serversim_serialize2.py"],
+ "files_out": ["outputs/libeac-serversim-msgscan.json", "outputs/libeac-serversim-trace.json", "outputs/libeac-serversim-connect.json", "outputs/libeac-serversim-keyexchange.json", "outputs/libeac-serversim-type9.json", "outputs/libeac-serversim-connslot.json", "outputs/libeac-serversim-serialize.json", "outputs/libeac-serversim-serialize2.json", "outputs/libeac-serversim-findings.md", "outputs/libeac-serversim-summary.json"],
+ "needs_real_server": [
+  "a genuine v2 protocol connect/accept that inserts an entry into the active-connection container hydra+0x1620 (offline it stays empty; types 12/15/20 reset)",
+  "the DH key exchange (2048-bit MODP) completed against a real server public value, so sub_4E7E4 derives and installs the real session key via 0x4BBB4, and the v6-object+0x1d0 report key is set",
+  "the protocol/session state that lets flush 0xCDBEC actually encrypt and queue a v5/v6 report transport packet (never produced offline even with forced keys)"
+ ]
+}
