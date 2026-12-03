@@ -43,6 +43,7 @@ The protocol connection never comes up offline and the session key is never inst
 
 ## Reports
 
+- [Wire format & handshake](../reports/libeac-wire-format.md) — parseable packet/record spec
 - [EOS transport ABI](../reports/libeac-eos2-findings.md)
 - [Synthetic server exchange](../reports/libeac-serversim-findings.md)
 - [EOS method status](../reports/libeac-eos-public-method-status.md) · [raw adapter](../reports/libeac-eos-raw-adapter-map.md)

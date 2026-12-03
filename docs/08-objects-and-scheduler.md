@@ -29,4 +29,5 @@ New in this inventory: `cUnixSocket`, `cHttpsClientImpl_mbedtls`, a `cResourcePo
 
 ## Reports
 
+- [`libeac-types.h`](../reports/libeac-types.h) — recovered C structs (context, cEAC, task, record, transport)
 - [Object map](../reports/libeac-objmap-report.md) · [object graph JSON](../reports/libeac-objmap-object-graph.json)

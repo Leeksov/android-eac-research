@@ -36,6 +36,8 @@ A record is a type tag, a `u16` sequence counter at +4, an encrypted body, and a
 
 ## Reports
 
+- [Detection & telemetry inventory](../reports/libeac-detection-inventory.md) — every signal → source → record → wire
+- [Field layouts](../reports/libeac-reporters3-fields.md)
 - [Pipeline](../reports/libeac-reporters-pipeline.md) · [follow-up](../reports/libeac-reporters2-findings.md)
 - [Thread/task model run](../reports/libeac-model2-run.md)
 - [Callback inventory](../reports/libeac-reporter-callback-inventory.md) · [root](../reports/libeac-root-reporter-behavior.md) · [hardware ID](../reports/libeac-hardware-id-reporter.md)

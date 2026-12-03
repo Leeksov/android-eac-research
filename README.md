@@ -47,6 +47,8 @@ The detail is split by topic under [`docs/`](docs/):
 | 09 | [Evidence & reproduction](docs/09-evidence-and-reproduction.md) | proof levels, how to re-run |
 | 10 | [Environment, strings & syscalls](docs/10-environment-strings-syscalls.md) | anti-analysis probes, decrypted strings, syscall surface |
 
+**Quick reference:** [detection & telemetry inventory](reports/libeac-detection-inventory.md) · [`libeac-types.h`](reports/libeac-types.h) (recovered structs) · [wire format](reports/libeac-wire-format.md).
+
 `reports/` holds the write-ups and JSON artifacts — including [`handlers.md`](reports/handlers.md) (concise per-handler table) and the consolidated [`libeac-handler-exit-sets.json`](reports/libeac-handler-exit-sets.json); `scripts/` holds the Python (proof engines, emulator probes, builders). Open questions are tracked in [ROADMAP.md](ROADMAP.md).
 
 ---
