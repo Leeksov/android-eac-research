@@ -5,7 +5,7 @@ This note covers Fortnite Android 43.11 ARM64. `libEOSSDK.so` has SHA-256 `fe03b
 It documents interfaces and data flow only. Nothing here was observed on a device or against a real server.
 
 Evidence levels:
-- **[static]**: IDA MCP on the libEOSSDK database (read-only). The sites are re-checked from raw bytes by `scripts/eos2_static.py`, which runs 28 capstone/ELF checks; all pass.
+- **[static]**: IDA MCP on the libEOSSDK database (read-only). The sites are re-checked from raw bytes by `scripts/eos2_static.py`, which runs 32 capstone/ELF checks; all pass.
 - **[synthetic]**: unmodified code in Unicorn with artificial inputs.
   - `scripts/eos2_synthetic.py` runs libeac in the existing relocated model, starting from the reporters2 snapshots.
   - `scripts/eos2_sdk_invoker.py` runs a real libEOSSDK leaf function.
@@ -13,6 +13,7 @@ Evidence levels:
 Machine-readable output:
 - `reports/libeac-eos2-findings.json`: static checks, layouts and the synthetic summary.
 - `reports/libeac-eos2-synthetic.json`: raw synthetic results.
+- `reports/libeac-eos2-gcm-check.json`: AES-GCM verification of a libeac Protect output (`scripts/eos2_gcm_check.py`).
 
 Result codes are numeric. Their names follow the public `eos_result.h` numbering and are an interpretation:
 - 3 InvalidUser
@@ -52,7 +53,7 @@ Result codes are numeric. Their names follow the public `eos_result.h` numbering
 | --- | --- | --- |
 | +0x00 | `u32 3`, `u32 0` | internal struct version |
 | +0x08 | `sub_9B3554` (always) | MessageToServer sink; libeac stores it at `0xC2A80` |
-| +0x10..+0x27 | 0 | Unused in this build. libeac copies +0x10 to `0xC2A88`. Possibly reserved for platform-user or token fields; hypothesis only. |
+| +0x10..+0x27 | 24 zero bytes: `000000000000000000000000000000000000000000000000` | The SDK zeroes them (`STP Q0,Q0` at `0x999984`/`0x99999C`, `STP XZR,XZR` at `0x9999A0`, `STP XZR,X20` at `0x9999AC`) and never writes them again, so they are zero on every BeginSession in this build [static]. libeac copies +0x10 to `0xC2A88`. Their intended purpose (possibly platform-user or token fields) is a hypothesis only. |
 | +0x28 | `service` (this) | ClientData; libeac stores it at `0xC2AB8` and passes it back unchanged |
 | +0x30 | `char*` | ProductUserId string (platform `vtable+0x2B8`/`+0x218` ToString of LocalUserId, converted from UTF-16 to UTF-8 by `sub_9C6BC4`/`sub_9C6DD8`) |
 | +0x38 | `i32` length | UTF-8 byte count, without the NUL; +0x3C is 0 |
@@ -174,7 +175,18 @@ The SDK does nothing else on this path.
   - A key flag without a session key returned 12004.
   - Format byte 2 returned 13.
   - An output buffer one byte too small returned 10.
-- Without a session key, messages are protected with an embedded default key context (`+0xED8`; the bytes are not reproduced here) and flag 0.
+- Without a session key, messages are protected with an embedded default key and flag 0.
+  - **Default protector key, used when no session key is installed** (context `0xC2AC0+0xED8`, read from libeac `0x1758B`, 32 bytes):
+    `70748db6439e4e4c36ef91d43d3745734a5142b7b93bebe10ba367a1eac7353a`
+  - The constructor `0x62914` passes these bytes unchanged to the key setter: `0x52FC0(ctx+0xED8, key, 0x20)` [static; also synthetic, by hooking the setter].
+- **Cipher: AES-256-GCM via mbed TLS** [static + synthetic].
+  - A sibling analysis reported AES-256-GCM via mbed TLS. My checks agree with that, independently.
+  - Static evidence:
+    - `0x53310` calls `0x7DD50(ctx, 1, iv, 12, NULL, 0)`, then `0x7E248(ctx, len, in, out)`, then `0x7E554(ctx, tag, 16)`. That is the mbed TLS 2.x `gcm_starts`/`update`/`finish` sequence, with no AAD.
+    - libeac's RTTI includes `cAES_GCM_mbedtls`, `Epic::OnlineServices::anticheat::IAES_GCM` and `cResourcePool<mbedtls_gcm_context, 8>`, a pool of 8 GCM contexts.
+  - IV: only 12 of the 16 nonce bytes are used, which gives `u32 counter LE || 00000000 || 01000000`.
+  - Synthetic evidence (`scripts/eos2_gcm_check.py`, `reports/libeac-eos2-gcm-check.json`): libeac's Protect output for 100 artificial bytes decrypted and passed tag verification with python `cryptography` AES-GCM, using the key above and IV `943abb430000000001000000`. The 16-byte nonce candidates failed.
+  - The session-key context at `+0x40` goes through the same `0x53310`/`0x53638` wrapper [static]. It was not exercised, because no session key was installed offline.
 - The **session key** context is at `+0x40`. It is set only inside libeac, through `0x4BBB4(key, len)` → `0x62AA0`, which accepts 16..32 bytes and expands 16-byte keys via `0x51C88`.
   - `0x4BBB4` is reached from the protected inbound function `sub_4E7E4` through `call_state_target` [synthetic, VM function map].
   - It is cleared with `(NULL, 0)` at `0x4C294` inside the transport reset function `0x4C120` [static].
@@ -184,7 +196,7 @@ The SDK does nothing else on this path.
 
 1. What the null client (`sub_9A5FF0`, 800 bytes) does for each bridge. This only matters when libeac is absent.
 2. Which server message type makes `sub_4E7E4` install the Protect session key, and whether that key relates to v5/v6 protocol keys. This needs a real server exchange.
-3. The purpose of internal-options +0x10..+0x27, which are always zero in this build.
+3. The intended purpose of internal-options +0x10..+0x27. Their bytes are known: always 24 zero bytes in this build.
 4. Full semantics of the mode-2 sinks `sub_99A1A0`/`sub_99A3EC` and the EOS-side parser `sub_9A7458`.
-5. The identity of the AEAD primitive at `0x53310`/`0x53638`; it was not identified.
+5. Resolved: `0x53310`/`0x53638` are AES-256-GCM (mbed TLS) with a 12-byte IV and no AAD. What remains open is an unprotect check under a session key.
 6. Android runtime confirmation of all of the above.

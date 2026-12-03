@@ -129,7 +129,20 @@ W = eac.text(0x4BBB4, 30)
 check('wrapper 0x4BBB4(key,len) -> 0x62AA0(&0xC2AC0, key, len) after lazy ctor 0x62914(&0xC2AC0, 1)', has(W, 'b #0x62aa0', 'adr x0, #0xc2ac0', 'bl #0x62914'), W)
 check('0x4BBB4 called with (NULL,0) at 0x4C294 (session-key clear on transport reset path)', has(eac.text(0x4C28C, 3), 'mov x0, xzr', 'mov x1, xzr', 'bl #0x4bbb4'), eac.text(0x4C28C, 3))
 
+L0 = sdk.text(0x999970, 20)
+check('BeginSession internal +0x00..+0x3F zeroed (STP Q0,Q0 at sp+0x10 and sp+0x30, Q0=0; STP XZR,XZR at sp+0x20) before +0/+8/+0x28.. are set: +0x10..+0x27 stay 24 zero bytes',
+      has(L0, 'movi v0.2d, #0', 'stp q0, q0, [sp, #0x10]', 'stp q0, q0, [sp, #0x30]', 'stp xzr, xzr, [sp, #0x20]', 'stp xzr, x20, [sp, #0x30]'), L0)
+DEFAULT_KEY = eac.rd(0x1758B, 32)
+Lk = eac.text(0x629B4, 12)
+check('protector ctor 0x62914 keys default context +0xED8 with the 32 bytes at 0x1758B (0x52FC0(ctx, key, 0x20))',
+      has(Lk, 'add x9, x9, #0x58b' if False else 'mov w2, #0x20', 'bl #0x52fc0') and any('0x1758b' in l for l in Lk), Lk)
+Lg2 = eac.text(0x53350, 22)
+check('0x53310 = GCM encrypt wrapper: 0x7DD50(ctx, 1, iv, 12, NULL, 0) / 0x7E248(ctx, len, in, out) / 0x7E554(ctx, tag, taglen)',
+      has(Lg2, 'mov w1, #1', 'mov w3, #0xc', 'mov x4, xzr', 'mov x5, xzr', 'bl #0x7dd50', 'bl #0x7e248', 'bl #0x7e554'), Lg2)
+names = [n for n in (b'16cAES_GCM_mbedtls', b'13cResourcePoolI19mbedtls_gcm_contextLm8EE', b'N4Epic14OnlineServices9anticheat8IAES_GCME') if n in EAC.read_bytes()]
+check('RTTI names identify the primitive as mbed TLS AES-GCM with an 8-context pool', len(names) == 3, [n.decode() for n in names])
 syn = json.loads((ROOT / 'reports/libeac-eos2-synthetic.json').read_text())
+gcm = json.loads((ROOT / 'reports/libeac-eos2-gcm-check.json').read_text())
 res = dict(
     stream='eos2', sample_sha256=dict(libeac='a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191',
                                       libEOSSDK='fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0'),
@@ -138,7 +151,7 @@ res = dict(
         public_options=dict(layout='{+0 i32 ApiVersion (must be 3); +8 EOS_ProductUserId LocalUserId; +0x10 i32 Mode (1 ClientServer, 2 PeerToPeer)}', evidence='static'),
         internal_options=dict(evidence='static (0x999970..0x999A18) + synthetic acceptance (reporters2)', size=0x58, fields={
             '0x00': 'u32 3 (internal version; upper 32 bits 0)', '0x08': 'MessageToServer callback = libEOSSDK sub_9B3554 (always)',
-            '0x10..0x27': 'zero (unused by this SDK build)', '0x28': 'ClientData = service object (this)',
+            '0x10..0x27': 'concrete bytes in this build: 000000000000000000000000000000000000000000000000 (24 zero bytes; zeroed by STP Q0/XZR at 0x999984/0x99999C/0x9999A0/0x9999AC, never written afterwards)', '0x28': 'ClientData = service object (this)',
             '0x30': 'char* UTF-8 ProductUserId string (ToString of LocalUserId, UTF-16 -> UTF-8)', '0x38': 'i32 UTF-8 length (no NUL)',
             '0x3C': 'i32 0', '0x40': 'Mode==2 ? sub_99A1A0 : NULL (P2P outgoing-message callback)', '0x48': 'Mode==2 ? sub_99A3EC : NULL (P2P second callback)',
             '0x50': 'u64 CLOCK_MONOTONIC microseconds at call'}),
@@ -161,7 +174,10 @@ res = dict(
                  raw_slot_checks='Data!=0 and Len!=0 else 10; libeac mode 1 or 2 else 12001',
                  emulator_call='raw[0x30](&{1, len, data}) with the exact bytes the server sent; replies appear on the next raw[0x08] poll'),
     protect=dict(evidence='static + synthetic', sdk_side='no key handling; options pointer, out buffer and out-length pointer forwarded unchanged',
-                 libeac_side='global protector 0xC2AC0; overhead 22 bytes; session key set only from libeac code (0x4BBB4, called from protected sub_4E7E4 and cleared at 0x4C294); default embedded key used when no session key; only libeac mode 1'),
+                 libeac_side='global protector 0xC2AC0; overhead 22 bytes; session key set only from libeac code (0x4BBB4, called from protected sub_4E7E4 and cleared at 0x4C294); default embedded key used when no session key; only libeac mode 1',
+                 default_key=dict(label='default protector key, used when no session key is installed (context 0xC2AC0+0xED8)', va='0x1758B', length=32, hex=DEFAULT_KEY.hex()),
+                 cipher=dict(primitive='AES-256-GCM via mbed TLS (RTTI cAES_GCM_mbedtls, cResourcePool<mbedtls_gcm_context,8>)', iv='first 12 bytes of {u64 counter, u64 1}: u32 counter LE || 4 zero || u32 1 LE', aad='none', tag_len=16,
+                             wire='ciphertext || u32 counter || u8 1 || u8 session_key_flag || tag16', evidence='static (0x53310 call shape, RTTI) + synthetic (libeac output verified with python AESGCM)', check=gcm)),
     static_checks=checks, static_checks_ok=all(c['ok'] for c in checks),
     synthetic=syn)
 (ROOT / 'reports/libeac-eos2-findings.json').write_text(json.dumps(res, indent=1, default=str) + '\n')

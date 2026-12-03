@@ -42,11 +42,76 @@
   "on-device X seed derivation"
  ],
  "files": [
-  "work/crypto_stage1_wide.py",
-  "work/crypto_stage1_fit2.py",
-  "work/crypto_stage1_repro.py",
-  "work/crypto_stage1_gf2.py",
-  "work/crypto_stage1_explore.py",
-  "work/crypto_stage1_capture.py"
- ]
+  "scripts/crypto_stage1_wide.py",
+  "scripts/crypto_stage1_fit2.py",
+  "scripts/crypto_stage1_repro.py",
+  "scripts/crypto_stage1_gf2.py",
+  "scripts/crypto_stage1_explore.py",
+  "scripts/crypto_stage1_capture.py"
+ ],
+ "concrete_examples": [
+  {
+   "reporter": "root",
+   "variant": "root_zygisk",
+   "type": "0x9591f867",
+   "len": 64,
+   "trailer_32B_hex": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "stage1_ciphertext_hex": "a684cef1c0e15374def6b83d648ab0f256c6fc102ab1cf65e858c8a00bc2cbd989bf1f72f3742be8ff7f1c98629ef7b7ec1c9f66a00d1c76cabf9d3784995b14",
+   "stage2_queued_hex": "2759fbed4d9e0b9c32c60fcbd83a09b1d738b7dc1bcec9035484c5f6a9260f48ce62871cd97a3638832c0397e736009dc3c8234540f91e246671286e3a3553dc"
+  },
+  {
+   "reporter": "memory",
+   "variant": "memory_one",
+   "type": "0xa6bb9cb5",
+   "len": 128,
+   "trailer_32B_hex": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "stage1_ciphertext_hex": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b454463202aceb7daded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc237339e4232e35920c12e748f9906e43f2cfb8e17af60b484d2d9fe6688c052317ec62c23e58f93b2b118fe354443867c949a8a4593c5b8b02c5417c0c36d342f4d08",
+   "stage2_queued_hex": "70d2735a8a275eddba285002ab42e05b65e8e82575cde0facf68591090e6687a3a7075fffbf9f798cec6a81b10a8c74b7aa9cc8dbf15640b3f14d540f36e3ffb46995a6bf5c0ab904cd44ae46974736a9f0d8b0c9c95cea8613061b31cef5e3449d7b201b1ca8ec07c6cc2896d427866c9f48994edc0b76ab47ad54fc52161b2"
+  },
+  {
+   "reporter": "memory",
+   "variant": "memory_one_b",
+   "type": "0xa6bb9cb5",
+   "len": 128,
+   "trailer_32B_hex": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "stage1_ciphertext_hex": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b4544655a7e4da7caded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc2416ce61daa7f14263c4ed93be78a44ee719014d2ea9aef48eea0370216079c905c765290633c97b170486cacbad973881c8c342aaf6202d0cd6f854a2fefe91e018b",
+   "stage2_queued_hex": "70d2735a8a275eddba285002ab42e05b65e8e82575cde0facf685910f743204b3b7075fffbf9f798cec6a81b10a8c74b7aa9cc8dbf15640b3f14d540f36e49a43ec6c2f7b8c656f0e1603468c9a52e0105c8cef6c759f2d1a854ff74d24e7c84376434b2b5c94f90eef53c1398b6f070779bb53357a0565126f039cd18102d31"
+  },
+  {
+   "reporter": "hardware",
+   "variant": "hardware",
+   "type": "0x3fe8e969",
+   "len": 128,
+   "trailer_32B_hex": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "stage1_ciphertext_hex": "e8a5a9a9742f67dcf9576b73642013d46ab024cf437b66ecf9636dbcfa4a0c1e0c9fa91253d6ea63b006d9aa6345b4354cc9a49714ea9c51a156fd47178bdd18d38b31309eb3e561cb2b154f05b36799742f9367afd5172fded0b7d4f8e261a4d8cd3cea79721563663b3ca909f7e01f70a10b348af13a06974566487f22c40f",
+   "stage2_queued_hex": "69789cb5f9503f341567dc85d890aa97eb4e6f037204608a45bf60ea58aec88f4b42317c79d8f7b3cc55c6a5e6ed431f631d18b4f41e9e030d98481ea927d5d00b5059b832538fdff370c6ad88f838086535b70b87c40b5e41865ea7b63c4156bd396b645b0a2abbe462ba63e2c90ce333101165df81a13834ff706a8e2ce8b5"
+  }
+ ],
+ "trailer_note": "All synthetic runs share trailer c5e5...fa86 because the model PRNG/clock is deterministic; on device each record draws a fresh random 32-byte trailer (reporters2).",
+ "memory_body_plaintext": {
+  "record_positions": "39..64",
+  "bytes": "202f646174612f6c6f63616c2f746d702f73616d706c652e736f",
+  "ascii": " /data/local/tmp/sample.so",
+  "note": "byte39=0x20 space, 40+=module path; recovered via keystream law, 25/25 vs stage1 ciphertext"
+ },
+ "feedback_delay": "plaintext byte p[i] first perturbs state S at position i+2, then propagates (chained). Verified sample.so vs Yample.so: p diverges at pos55, S diverges at pos57.",
+ "mixer_status": {
+  "proven_z3": [
+   "keystream law c[pos]=p[pos]^byte(pos mod4)(updated S): 151/151",
+   "NOT arithmetic-affine mod2^32 in (S_{n-1},S_{n-2},Xlo,Xhi,p_{n-1},p_{n-2}): UNSAT",
+   "NOT GF(2)-affine: UNSAT",
+   "NOT per-limb(20/12) affine: UNSAT"
+  ],
+  "observed_real_code_static_machine": [
+   "multiplier 0x12FD3B7B (madd w25,w0,w13,w27)",
+   "additive 0x86E664E0",
+   "10-bit-limb schoolbook multiply reassembled via bfi w,w,#20,#12",
+   "64-bit Weyl counter X: +0x206B2E6C99E77DAF per byte, p-independent"
+  ],
+  "not_reduced": "exact one-line algebra of MIX(S_{n-1},X_n,plaintext). Inputs S and X are register-carried across the loop (not reloaded from slots within any single clean window), so isolating MIX needs a full symbolic trace over the register-carried loop; that reduction is NOT completed. Single-iteration trace saved in scripts/crypto_stage1_iter_50.pkl."
+ },
+ "header_and_other_bodies": {
+  "header_bytes_0_37": "NOT reachable via this tap: the state slot 0x7100838 is written only for positions 38..64 (the memory reporter's module-path field). Header 0-37 is emitted by other inlined code with no state-slot writes, so no keystream is available offline. The header ciphertext IS present in stage1_ciphertext_hex[0:38] but cannot be decrypted without tapping the header producer.",
+  "root_hardware_integrity": "NOT reachable via this tap: running the root and hardware reporters produced ZERO writes to 0x7100838. Their pre-ctor payloads are built by different handlers; the 'running-state XOR' is specific to the memory reporter's path field. Decrypting those bodies requires reversing each reporter's own payload builder (not done here)."
+ }
 }

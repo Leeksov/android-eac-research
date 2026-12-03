@@ -1,0 +1,31 @@
+{
+ "evidence": "synthetic: unmodified libeac Protect in Unicorn + AES-256-GCM in python cryptography",
+ "key_va": "0x1758b",
+ "key_hex": "70748db6439e4e4c36ef91d43d3745734a5142b7b93bebe10ba367a1eac7353a",
+ "protected_hex": "2a446c3d81e14aaa09886b4b25a13775b3aceb44b0c246c99b47e60eed0ce9a72b2d948252a28bdbc73a5f2a7363478fc2f8f99e4925fdabae140dd7d7d35877df2398d841e32f1e3d04b8fa5c5414510bb4002636b37a9a1b20853e8a411d417b7474a5943abb430100af204603e75929c92c9c913b6eedd23f",
+ "trailer_hex": "943abb430100af204603e75929c92c9c913b6eedd23f",
+ "counter": 1136343700,
+ "candidates": {
+  "first 12 bytes of (u64 counter || u64 1) [ivlen 0xC at 0x5335C]": {
+   "iv": "943abb430000000001000000",
+   "tag_verifies_and_plaintext_matches": true
+  },
+  "u64 counter || u64 1": {
+   "iv": "943abb43000000000100000000000000",
+   "tag_verifies_and_plaintext_matches": false
+  },
+  "u32 counter || 12 zero": {
+   "iv": "943abb43000000000000000000000000",
+   "tag_verifies_and_plaintext_matches": false
+  },
+  "u64 counter || u64 0": {
+   "iv": "943abb43000000000000000000000000",
+   "tag_verifies_and_plaintext_matches": false
+  },
+  "u64 1 || u64 counter": {
+   "iv": "0100000000000000943abb4300000000",
+   "tag_verifies_and_plaintext_matches": false
+  }
+ },
+ "aes256_gcm_confirmed": true
+}

@@ -6,7 +6,7 @@
  },
  "evidence_levels": {
   "static": "IDA MCP (read-only) + capstone/ELF re-derivation in this script",
-  "synthetic": "work/eos2_synthetic.py, work/eos2_sdk_invoker.py"
+  "synthetic": "scripts/eos2_synthetic.py, scripts/eos2_sdk_invoker.py"
  },
  "begin_session": {
   "public_options": {
@@ -19,7 +19,7 @@
    "fields": {
     "0x00": "u32 3 (internal version; upper 32 bits 0)",
     "0x08": "MessageToServer callback = libEOSSDK sub_9B3554 (always)",
-    "0x10..0x27": "zero (unused by this SDK build)",
+    "0x10..0x27": "concrete bytes in this build: 000000000000000000000000000000000000000000000000 (24 zero bytes; zeroed by STP Q0/XZR at 0x999984/0x99999C/0x9999A0/0x9999AC, never written afterwards)",
     "0x28": "ClientData = service object (this)",
     "0x30": "char* UTF-8 ProductUserId string (ToString of LocalUserId, UTF-16 -> UTF-8)",
     "0x38": "i32 UTF-8 length (no NUL)",
@@ -69,7 +69,52 @@
  "protect": {
   "evidence": "static + synthetic",
   "sdk_side": "no key handling; options pointer, out buffer and out-length pointer forwarded unchanged",
-  "libeac_side": "global protector 0xC2AC0; overhead 22 bytes; session key set only from libeac code (0x4BBB4, called from protected sub_4E7E4 and cleared at 0x4C294); default embedded key used when no session key; only libeac mode 1"
+  "libeac_side": "global protector 0xC2AC0; overhead 22 bytes; session key set only from libeac code (0x4BBB4, called from protected sub_4E7E4 and cleared at 0x4C294); default embedded key used when no session key; only libeac mode 1",
+  "default_key": {
+   "label": "default protector key, used when no session key is installed (context 0xC2AC0+0xED8)",
+   "va": "0x1758B",
+   "length": 32,
+   "hex": "70748db6439e4e4c36ef91d43d3745734a5142b7b93bebe10ba367a1eac7353a"
+  },
+  "cipher": {
+   "primitive": "AES-256-GCM via mbed TLS (RTTI cAES_GCM_mbedtls, cResourcePool<mbedtls_gcm_context,8>)",
+   "iv": "first 12 bytes of {u64 counter, u64 1}: u32 counter LE || 4 zero || u32 1 LE",
+   "aad": "none",
+   "tag_len": 16,
+   "wire": "ciphertext || u32 counter || u8 1 || u8 session_key_flag || tag16",
+   "evidence": "static (0x53310 call shape, RTTI) + synthetic (libeac output verified with python AESGCM)",
+   "check": {
+    "evidence": "synthetic: unmodified libeac Protect in Unicorn + AES-256-GCM in python cryptography",
+    "key_va": "0x1758b",
+    "key_hex": "70748db6439e4e4c36ef91d43d3745734a5142b7b93bebe10ba367a1eac7353a",
+    "protected_hex": "2a446c3d81e14aaa09886b4b25a13775b3aceb44b0c246c99b47e60eed0ce9a72b2d948252a28bdbc73a5f2a7363478fc2f8f99e4925fdabae140dd7d7d35877df2398d841e32f1e3d04b8fa5c5414510bb4002636b37a9a1b20853e8a411d417b7474a5943abb430100af204603e75929c92c9c913b6eedd23f",
+    "trailer_hex": "943abb430100af204603e75929c92c9c913b6eedd23f",
+    "counter": 1136343700,
+    "candidates": {
+     "first 12 bytes of (u64 counter || u64 1) [ivlen 0xC at 0x5335C]": {
+      "iv": "943abb430000000001000000",
+      "tag_verifies_and_plaintext_matches": true
+     },
+     "u64 counter || u64 1": {
+      "iv": "943abb43000000000100000000000000",
+      "tag_verifies_and_plaintext_matches": false
+     },
+     "u32 counter || 12 zero": {
+      "iv": "943abb43000000000000000000000000",
+      "tag_verifies_and_plaintext_matches": false
+     },
+     "u64 counter || u64 0": {
+      "iv": "943abb43000000000000000000000000",
+      "tag_verifies_and_plaintext_matches": false
+     },
+     "u64 1 || u64 counter": {
+      "iv": "0100000000000000943abb4300000000",
+      "tag_verifies_and_plaintext_matches": false
+     }
+    },
+    "aes256_gcm_confirmed": true
+   }
+  }
  },
  "static_checks": [
   {
@@ -884,6 +929,87 @@
     "0x4c28c mov x0, xzr",
     "0x4c290 mov x1, xzr",
     "0x4c294 bl #0x4bbb4"
+   ]
+  },
+  {
+   "check": "BeginSession internal +0x00..+0x3F zeroed (STP Q0,Q0 at sp+0x10 and sp+0x30, Q0=0; STP XZR,XZR at sp+0x20) before +0/+8/+0x28.. are set: +0x10..+0x27 stay 24 zero bytes",
+   "ok": true,
+   "evidence": [
+    "0x999970 movi v0.2d, #0000000000000000",
+    "0x999974 mov w10, #3",
+    "0x999978 ldr x21, [sp, #8]",
+    "0x99997c add x1, sp, #0xb0",
+    "0x999980 mov w0, #1",
+    "0x999984 stp q0, q0, [sp, #0x10]",
+    "0x999988 str w10, [sp, #0x10]",
+    "0x99998c nop ",
+    "0x999990 adr x10, #0x9b3554",
+    "0x999994 str x10, [sp, #0x18]",
+    "0x999998 ldr w10, [x21, #0x10]",
+    "0x99999c stp q0, q0, [sp, #0x30]",
+    "0x9999a0 stp xzr, xzr, [sp, #0x20]",
+    "0x9999a4 cmp w10, #2",
+    "0x9999a8 adrp x10, #0x245a000",
+    "0x9999ac stp xzr, x20, [sp, #0x30]",
+    "0x9999b0 str x9, [sp, #0x40]",
+    "0x9999b4 adrp x9, #0x245a000",
+    "0x9999b8 ldr x9, [x9, #0x2c8]",
+    "0x9999bc ldr x10, [x10, #0x2c0]"
+   ]
+  },
+  {
+   "check": "protector ctor 0x62914 keys default context +0xED8 with the 32 bytes at 0x1758B (0x52FC0(ctx, key, 0x20))",
+   "ok": true,
+   "evidence": [
+    "0x629b4 nop ",
+    "0x629b8 adr x9, #0x1758b",
+    "0x629bc mov w8, #0x1d4c",
+    "0x629c0 str wzr, [x19, #0x1d48]",
+    "0x629c4 add x24, x19, x8",
+    "0x629c8 ldp q0, q1, [x9]",
+    "0x629cc strb wzr, [x24]",
+    "0x629d0 stp q0, q1, [sp]",
+    "0x629d4 mov x1, sp",
+    "0x629d8 mov x0, x22",
+    "0x629dc mov w2, #0x20",
+    "0x629e0 bl #0x52fc0"
+   ]
+  },
+  {
+   "check": "0x53310 = GCM encrypt wrapper: 0x7DD50(ctx, 1, iv, 12, NULL, 0) / 0x7E248(ctx, len, in, out) / 0x7E554(ctx, tag, taglen)",
+   "ok": true,
+   "evidence": [
+    "0x53350 bl #0x53414",
+    "0x53354 mov w1, #1",
+    "0x53358 mov x2, x23",
+    "0x5335c mov w3, #0xc",
+    "0x53360 mov x4, xzr",
+    "0x53364 mov x5, xzr",
+    "0x53368 mov x22, x0",
+    "0x5336c bl #0x7dd50",
+    "0x53370 mov w23, w0",
+    "0x53374 cbnz w0, #0x533a8",
+    "0x53378 mov x0, x22",
+    "0x5337c mov x1, x26",
+    "0x53380 mov x2, x27",
+    "0x53384 mov x3, x25",
+    "0x53388 bl #0x7e248",
+    "0x5338c mov w23, w0",
+    "0x53390 cbnz w0, #0x533a8",
+    "0x53394 mov x0, x22",
+    "0x53398 mov x1, x24",
+    "0x5339c mov x2, x21",
+    "0x533a0 bl #0x7e554",
+    "0x533a4 mov w23, w0"
+   ]
+  },
+  {
+   "check": "RTTI names identify the primitive as mbed TLS AES-GCM with an 8-context pool",
+   "ok": true,
+   "evidence": [
+    "16cAES_GCM_mbedtls",
+    "13cResourcePoolI19mbedtls_gcm_contextLm8EE",
+    "N4Epic14OnlineServices9anticheat8IAES_GCME"
    ]
   }
  ],

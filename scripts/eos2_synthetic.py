@@ -9,6 +9,7 @@ Option layouts are the public EOS ones; the SDK forwards the caller's options po
   Protect/UnprotectMessageOptions   {i32 ApiVersion=1; u32 DataLengthBytes; const void* Data; u32 OutBufferSizeBytes}
 All inputs are artificial; libeac code is unmodified; nothing is Android runtime evidence.
 Writes outputs/libeac-eos2-synthetic.json."""
+_REPO = str(__import__('pathlib').Path(__file__).resolve().parents[1])
 import json, struct, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
