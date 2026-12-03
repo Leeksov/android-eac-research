@@ -1,0 +1,74 @@
+{
+ "sandbox": {
+  "filesDir": {
+   "len": 256,
+   "changed": [
+    "12-15",
+    "32",
+    "36-255"
+   ],
+   "first": 12
+  },
+  "dataDir": {
+   "len": 256,
+   "changed": [
+    "91-255"
+   ],
+   "first": 28
+  },
+  "sourceDir": {
+   "len": 256,
+   "changed": [
+    "173-255"
+   ],
+   "first": 29
+  },
+  "nativeLibDir": {
+   "len": 256,
+   "changed": [
+    "245-255"
+   ],
+   "first": 28
+  }
+ },
+ "sandbox_baseline_hex": "a5c74d42c15ccedda437c10f9b00ddee1b4f694346cab0788e7fb418b714a40340e4419540defb1adce844f746085b47c54ba58c6787b4670b85acf0392b22cf4eecf641f8fb0517c693226351c64ad0131c0e8f6d4cece8ec524246b800d5c0491a69b71d7a8e64e1f53c68343696adfcbc7ad354d02adce08717f83ea3b243ebb7435473020e5ead13da166a5f7cc19a4eedfcec6628d7d9338ee9c9ec4365656feb5abaa0d67de09c867da6ae2d8ff846134d2e646a02e55e07adb0f6e201f3a043c556d0222b82970823200b68ff613f6f5d2ef372eafb399c6ebb4eafbd3aaf5b2d6e05b97f820fedeb20258458f77ae2109633d9afcdbece9c3b645fb7",
+ "memory": {
+  "path_char": {
+   "len": 128,
+   "changed": [
+    "55-127"
+   ],
+   "first": 28
+  },
+  "path_len+1": {
+   "len": 128,
+   "changed": [
+    "32",
+    "61-127"
+   ],
+   "first": 28
+  },
+  "perms_rwxp": {
+   "len": 128,
+   "changed": [
+    "36-127"
+   ],
+   "first": 28
+  },
+  "two_lines": {
+   "len": 128,
+   "changed": [
+    "12-15",
+    "32",
+    "36-127"
+   ],
+   "first": 12
+  },
+  "region_only": {
+   "len": 128,
+   "changed": [],
+   "first": null
+  }
+ },
+ "memory_baseline_hex": "f10f4646075806355618e7f40b18ebe2e416a3e944b2e69c73b45446008780247eaded91c9d3bcbc6d1cc355bb5a745bf843080a1a1f957bb174b6c8829dd0fa142ace6a8441bc1bef86f919be5430d086565ed90fdc91ece5c8127f2cb560a8d49b2c8fc5380f392ee3882b9d1f8217cbbdf8ab10b50795083321cc6dfd3fe4"
+}

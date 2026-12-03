@@ -1,0 +1,703 @@
+{
+ "0x6e414": {
+  "number": 113,
+  "name": "clock_gettime",
+  "texts": [],
+  "args": [
+   "0x0",
+   "0x7102cf8",
+   "0x200",
+   "0xffffffffffffffff",
+   "0xdc00",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x6e464": {
+  "number": 113,
+  "name": "clock_gettime",
+  "texts": [],
+  "args": [
+   "0x0",
+   "0x7102cf8",
+   "0x200",
+   "0xffffffffffffffff",
+   "0xdc00",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x6e494": {
+  "number": 113,
+  "name": "clock_gettime",
+  "texts": [],
+  "args": [
+   "0x0",
+   "0x7102cf8",
+   "0x200",
+   "0xffffffffffffffff",
+   "0xdc00",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xcfba8": {
+  "number": 113,
+  "name": "clock_gettime",
+  "texts": [],
+  "args": [
+   "0x0",
+   "0x7102bf8",
+   "0x0",
+   "0x60ff548eabf21eff",
+   "0x91d5cd4c675ae42a",
+   "0xe8d4f22adacc1ab5"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0xd6a50": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/sys/fs/selinux/context"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7efece0",
+   "0x1",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd1650": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/sys/fs/selinux/context"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7102f00",
+   "0x1",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd05c8": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/sys/fs/selinux/context"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7102f00",
+   "0x1",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xc8614": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/sbin/.magisk"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7efecb0",
+   "0x7effce0",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd7a70": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/sbin/.magisk/device/socket"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xc9718": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/debug_ramdisk/.magisk"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xce444": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/debug_ramdisk/.magisk/device/socket"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xcb9cc": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/data/adb/magisk"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd73d4": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/data/adb/modules"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd2454": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/system/bin/su"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd3050": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/system/xbin/su"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd6d18": {
+  "number": 79,
+  "name": "newfstatat",
+  "texts": [
+   "/vendor/bin/su"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7101ed0",
+   "0x7102f00",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xc8704": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/proc/self/mountinfo"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7efece0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xcac68": {
+  "number": 63,
+  "name": "read",
+  "texts": [],
+  "args": [
+   "0x64",
+   "0x7504900",
+   "0x7fff",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd8538": {
+  "number": 57,
+  "name": "close",
+  "texts": [],
+  "args": [
+   "0x64",
+   "0x75049bd",
+   "0x7f42",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xcaef8": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/system/build.prop"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7effce0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd0870": {
+  "number": 63,
+  "name": "read",
+  "texts": [],
+  "args": [
+   "0x65",
+   "0x750c900",
+   "0xffff",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xca7b8": {
+  "number": 57,
+  "name": "close",
+  "texts": [],
+  "args": [
+   "0x65",
+   "0x750c92e",
+   "0xffd1",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x45a40": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/data/app/synthetic/lib/arm64/libeac.so",
+   "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x75275e0",
+   "0x80000",
+   "0x0",
+   "0x100",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0x45a5c": {
+  "number": 80,
+  "name": "fstat",
+  "texts": [
+   "/data/app/synthetic/lib/arm64/libeac.so"
+  ],
+  "args": [
+   "0x66",
+   "0x7efebb8",
+   "0x80000",
+   "0x0",
+   "0x100",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0x459d8": {
+  "number": 67,
+  "name": "pread64",
+  "texts": [
+   "/data/app/synthetic/lib/arm64/libeac.so",
+   "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+  ],
+  "args": [
+   "0x66",
+   "0x7efed00",
+   "0x40",
+   "0x0",
+   "0x100",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0x45bd4": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/proc/self/smaps"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7efcbc0",
+   "0x80000",
+   "0x0",
+   "0x1a0040",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x45d20": {
+  "number": 63,
+  "name": "read",
+  "texts": [],
+  "args": [
+   "0x67",
+   "0x7efcbc0",
+   "0x2000",
+   "0x0",
+   "0x1a0040",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x46254": {
+  "number": 57,
+  "name": "close",
+  "texts": [],
+  "args": [
+   "0x67",
+   "0x0",
+   "0x6",
+   "0x7efc9a8",
+   "0x7efebd0",
+   "0x7efc9a0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x458d0": {
+  "number": 57,
+  "name": "close",
+  "texts": [],
+  "args": [
+   "0x3",
+   "0x0",
+   "0xb",
+   "0x70ffbb8"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0xd45f8": {
+  "number": 56,
+  "name": "openat",
+  "texts": [
+   "/proc/self/maps"
+  ],
+  "args": [
+   "0xffffffffffffff9c",
+   "0x7efdd70",
+   "0x0",
+   "0x0",
+   "0x7efebd0",
+   "0x7efc9a0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd4f30": {
+  "number": 63,
+  "name": "read",
+  "texts": [],
+  "args": [
+   "0x68",
+   "0x7efdd70",
+   "0x2000",
+   "0x0",
+   "0x7efebd0",
+   "0x7efc9a0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0xd5704": {
+  "number": 57,
+  "name": "close",
+  "texts": [],
+  "args": [
+   "0x68",
+   "0x7efdd70",
+   "0x2000",
+   "0x0",
+   "0x7efebd0",
+   "0x7efc9a0"
+  ],
+  "src": [
+   "existing_trace",
+   "gateway_probe"
+  ]
+ },
+ "0x6b324": {
+  "number": 113,
+  "name": "clock_gettime",
+  "texts": [],
+  "args": [
+   "0x0",
+   "0x7effd98",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "existing_trace"
+  ]
+ },
+ "0xc8a0c": {
+  "number": 57,
+  "name": "close",
+  "texts": [
+   "u:object_r:magisk_log_file:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7101f00",
+   "0x1d",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ },
+ "0xc8d64": {
+  "number": 57,
+  "name": "close",
+  "texts": [
+   "u:object_r:magisk_file:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7101f00",
+   "0x19",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ },
+ "0xcb900": {
+  "number": 64,
+  "name": "write",
+  "texts": [
+   "u:object_r:magisk_log_file:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7101f00",
+   "0x1d",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ },
+ "0xcbf88": {
+  "number": 64,
+  "name": "write",
+  "texts": [
+   "u:r:magisk:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7102f00",
+   "0xd",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ },
+ "0xd1840": {
+  "number": 64,
+  "name": "write",
+  "texts": [
+   "u:object_r:magisk_file:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7101f00",
+   "0x19",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ },
+ "0xd37ac": {
+  "number": 57,
+  "name": "close",
+  "texts": [
+   "u:r:magisk:s0"
+  ],
+  "args": [
+   "0x3",
+   "0x7102f00",
+   "0xd",
+   "0x0",
+   "0x0",
+   "0x0"
+  ],
+  "src": [
+   "gateway_probe"
+  ]
+ }
+}

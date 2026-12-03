@@ -1,0 +1,885 @@
+{
+ "sample": "Fortnite Android 43.11 ARM64 libeac.so",
+ "sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "ida_base": 0,
+ "svc_immediate": "all 76 sites are `svc #0` (standard AArch64 syscall)",
+ "counts": {
+  "total_svc": 76,
+  "inline": 33,
+  "gateway": 43,
+  "gateway_resolved": 29,
+  "gateway_unresolved": 14
+ },
+ "syscall_surface_numbers": {
+  "25": "fcntl",
+  "29": "ioctl",
+  "56": "openat",
+  "57": "close",
+  "63": "read",
+  "64": "write",
+  "67": "pread64",
+  "79": "newfstatat",
+  "80": "fstat",
+  "94": "exit_group",
+  "113": "clock_gettime",
+  "172": "getpid",
+  "270": "process_vm_readv"
+ },
+ "inline_number_histogram": {
+  "fcntl": 3,
+  "ioctl": 1,
+  "openat": 4,
+  "close": 9,
+  "read": 1,
+  "pread64": 6,
+  "fstat": 3,
+  "clock_gettime": 4,
+  "getpid": 1,
+  "process_vm_readv": 1
+ },
+ "gateway_number_histogram": {
+  "openat": 6,
+  "close": 6,
+  "read": 3,
+  "write": 3,
+  "newfstatat": 9,
+  "exit_group": 1,
+  "clock_gettime": 1
+ },
+ "absent_notable_syscalls": {
+  "ptrace(117)": "no direct SVC (inline or observed gateway)",
+  "mprotect(226)": "no direct SVC",
+  "mmap(222)/munmap(215)": "no direct SVC",
+  "futex(98)": "no direct SVC (pthread mutex/cond go through libc imports, not libeac)",
+  "getrandom(278)": "no direct SVC (randomness via /dev/urandom fopen + PRNG)",
+  "socket/connect/sendto": "no direct SVC; sockets via libc PLT imports; only ioctl/fcntl/close issued inline",
+  "execve(221)/clone(220)": "no direct SVC"
+ },
+ "rows": [
+  {
+   "address": "0x44b40",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "eac_read_self_memory",
+   "x8_setter": "0x44b3c",
+   "behaviour": "integrity reporter (ID 74) live-memory comparator 0x4313C/0x44AD4",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x44bc0",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 270,
+   "name": "process_vm_readv",
+   "evidence": "static",
+   "function": "eac_read_self_memory",
+   "x8_setter": "0x44bac",
+   "behaviour": "integrity reporter (ID 74) live-memory comparator 0x4313C/0x44AD4",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x44c38",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "static",
+   "function": "eac_read_self_memory",
+   "x8_setter": "0x44c2c",
+   "behaviour": "integrity reporter (ID 74) live-memory comparator 0x4313C/0x44AD4",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x44c84",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 172,
+   "name": "getpid",
+   "evidence": "static",
+   "function": "eac_read_self_memory",
+   "x8_setter": "0x44c80",
+   "behaviour": "integrity reporter (ID 74) live-memory comparator 0x4313C/0x44AD4",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x44f98",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x44f90",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x44fb4",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 80,
+   "name": "fstat",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x44fb0",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45014",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x45010",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45154",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x45150",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45238",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x45234",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45370",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x4536c",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x453dc",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x453d8",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45514",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_44CAC",
+   "x8_setter": "0x45510",
+   "behaviour": "integrity reporter: on-disk ELF reader (reads own/module ELF header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x458d0",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_458C4",
+   "x8_setter": "0x458cc",
+   "behaviour": "integrity reporter: fd close helper",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x458f0",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_458D8",
+   "x8_setter": "0x458ec",
+   "behaviour": "integrity reporter: fd close helper",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x4592c",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 80,
+   "name": "fstat",
+   "evidence": "static",
+   "function": "sub_45900",
+   "x8_setter": "0x45928",
+   "behaviour": "integrity reporter: fstat helper",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x459d8",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 67,
+   "name": "pread64",
+   "evidence": "static",
+   "function": "eac_pread_file_range",
+   "x8_setter": "0x459d4",
+   "behaviour": "integrity reporter: pread file-range helper",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45a40",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "static",
+   "function": "sub_45A00",
+   "x8_setter": "0x45a2c",
+   "behaviour": "integrity reporter: open+fstat+close module-file helper (openat O_CLOEXEC + fstat)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45a5c",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 80,
+   "name": "fstat",
+   "evidence": "static",
+   "function": "sub_45A00",
+   "x8_setter": "0x45a58",
+   "behaviour": "integrity reporter: open+fstat+close module-file helper (openat O_CLOEXEC + fstat)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45a88",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_45A00",
+   "x8_setter": "0x45a84",
+   "behaviour": "integrity reporter: open+fstat+close module-file helper (openat O_CLOEXEC + fstat)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45aa8",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_45A00",
+   "x8_setter": "0x45aa4",
+   "behaviour": "integrity reporter: open+fstat+close module-file helper (openat O_CLOEXEC + fstat)",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45bd4",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "static",
+   "function": "sub_45AD0",
+   "x8_setter": "0x45bd0",
+   "behaviour": "integrity reporter: /proc/self/smaps opener+reader+parser",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x45d20",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 63,
+   "name": "read",
+   "evidence": "static",
+   "function": "sub_45AD0",
+   "x8_setter": "0x45d18",
+   "behaviour": "integrity reporter: /proc/self/smaps opener+reader+parser",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x46254",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_45AD0",
+   "x8_setter": "0x46250",
+   "behaviour": "integrity reporter: /proc/self/smaps opener+reader+parser",
+   "path": "reporter(integrity)"
+  },
+  {
+   "address": "0x6942c",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 29,
+   "name": "ioctl",
+   "evidence": "static",
+   "function": "sub_693EC",
+   "x8_setter": "0x69424",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket ioctl",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x6992c",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 25,
+   "name": "fcntl",
+   "evidence": "static",
+   "function": "sub_698F0",
+   "x8_setter": "0x69924",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket fcntl (non-blocking setup)",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x69954",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 25,
+   "name": "fcntl",
+   "evidence": "static",
+   "function": "sub_698F0",
+   "x8_setter": "0x69948",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket fcntl (non-blocking setup)",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x699ac",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 25,
+   "name": "fcntl",
+   "evidence": "static",
+   "function": "sub_698F0",
+   "x8_setter": "0x699a0",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket fcntl (non-blocking setup)",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x6a01c",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_69ED4",
+   "x8_setter": "0x6a018",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket close",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x6a314",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "static",
+   "function": "sub_6A2DC",
+   "x8_setter": "0x6a310",
+   "behaviour": "cHTTPSClient / analytics TLS channel: socket close",
+   "path": "network(analytics)"
+  },
+  {
+   "address": "0x6b324",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 113,
+   "name": "clock_gettime",
+   "evidence": "static",
+   "function": "sub_6B2C4",
+   "x8_setter": "0x6b320",
+   "behaviour": "cHTTPSClient / worker timing: clock_gettime",
+   "path": "netscripts/worker"
+  },
+  {
+   "address": "0x6e414",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 113,
+   "name": "clock_gettime",
+   "evidence": "static",
+   "function": "sub_6E340",
+   "x8_setter": "0x6e410",
+   "behaviour": "Jenkins small-fast PRNG seed: 3x clock_gettime(CLOCK_REALTIME); runs at init and per report record",
+   "path": "init + reporter(record build)"
+  },
+  {
+   "address": "0x6e464",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 113,
+   "name": "clock_gettime",
+   "evidence": "static",
+   "function": "sub_6E340",
+   "x8_setter": "0x6e460",
+   "behaviour": "Jenkins small-fast PRNG seed: 3x clock_gettime(CLOCK_REALTIME); runs at init and per report record",
+   "path": "init + reporter(record build)"
+  },
+  {
+   "address": "0x6e494",
+   "kind": "inline",
+   "svc_imm": 0,
+   "number": 113,
+   "name": "clock_gettime",
+   "evidence": "static",
+   "function": "sub_6E340",
+   "x8_setter": "0x6e490",
+   "behaviour": "Jenkins small-fast PRNG seed: 3x clock_gettime(CLOCK_REALTIME); runs at init and per report record",
+   "path": "init + reporter(record build)"
+  },
+  {
+   "address": "0xc8614",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/sbin/.magisk"
+   ]
+  },
+  {
+   "address": "0xc8704",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/proc/self/mountinfo"
+   ]
+  },
+  {
+   "address": "0xc8a0c",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:object_r:magisk_log_file:s0"
+   ]
+  },
+  {
+   "address": "0xc8ba0",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xc8d64",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:object_r:magisk_file:s0"
+   ]
+  },
+  {
+   "address": "0xc9718",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/debug_ramdisk/.magisk"
+   ]
+  },
+  {
+   "address": "0xca7b8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xcac68",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 63,
+   "name": "read",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xcaef8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/system/build.prop"
+   ]
+  },
+  {
+   "address": "0xcb900",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 64,
+   "name": "write",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:object_r:magisk_log_file:s0"
+   ]
+  },
+  {
+   "address": "0xcb9cc",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/data/adb/magisk"
+   ]
+  },
+  {
+   "address": "0xcbc5c",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xcbf88",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 64,
+   "name": "write",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:r:magisk:s0"
+   ]
+  },
+  {
+   "address": "0xcc030",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xccd9c",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xce444",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/debug_ramdisk/.magisk/device/socket"
+   ]
+  },
+  {
+   "address": "0xce6b8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xcf0cc",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xcf9a4",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xcfba8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 113,
+   "name": "clock_gettime",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xd05c8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  {
+   "address": "0xd0870",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 63,
+   "name": "read",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xd1650",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  {
+   "address": "0xd16b0",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 94,
+   "name": "exit_group",
+   "evidence": "static+synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xd1840",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 64,
+   "name": "write",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:object_r:magisk_file:s0"
+   ]
+  },
+  {
+   "address": "0xd1f08",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd2244",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd2454",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/system/bin/su"
+   ]
+  },
+  {
+   "address": "0xd2b94",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd2fe0",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd3050",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/system/xbin/su"
+   ]
+  },
+  {
+   "address": "0xd37ac",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "u:r:magisk:s0"
+   ]
+  },
+  {
+   "address": "0xd45f8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/proc/self/maps"
+   ]
+  },
+  {
+   "address": "0xd4f30",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 63,
+   "name": "read",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xd5704",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": []
+  },
+  {
+   "address": "0xd61bc",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd6a50",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 56,
+   "name": "openat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  {
+   "address": "0xd6ad8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd6d18",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/vendor/bin/su"
+   ]
+  },
+  {
+   "address": "0xd73d4",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/data/adb/modules"
+   ]
+  },
+  {
+   "address": "0xd7a70",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 79,
+   "name": "newfstatat",
+   "evidence": "synthetic",
+   "observed_paths": [
+    "/sbin/.magisk/device/socket"
+   ]
+  },
+  {
+   "address": "0xd7dc8",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": null,
+   "name": "UNRESOLVED",
+   "evidence": "not_observed",
+   "note": "restore-context syscall gateway; virtual X8 is MBA-obfuscated (not statically determinable) and this site was not reached in any synthetic run. Confined to the root/memory reporter wrapper region; class limited to the observed set {openat,close,read,write,newfstatat,clock_gettime}."
+  },
+  {
+   "address": "0xd8538",
+   "kind": "gateway",
+   "svc_imm": 0,
+   "number": 57,
+   "name": "close",
+   "evidence": "synthetic",
+   "observed_paths": []
+  }
+ ]
+}

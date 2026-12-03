@@ -45,6 +45,7 @@ The detail is split by topic under [`docs/`](docs/):
 | 07 | [Cryptography](docs/07-crypto.md) | AES-256-GCM, the record ciphers, keys |
 | 08 | [Objects & scheduler](docs/08-objects-and-scheduler.md) | RTTI object graph, task scheduler |
 | 09 | [Evidence & reproduction](docs/09-evidence-and-reproduction.md) | proof levels, how to re-run |
+| 10 | [Environment, strings & syscalls](docs/10-environment-strings-syscalls.md) | anti-analysis probes, decrypted strings, syscall surface |
 
 `reports/` holds the write-ups and JSON artifacts — including [`handlers.md`](reports/handlers.md) (concise per-handler table) and the consolidated [`libeac-handler-exit-sets.json`](reports/libeac-handler-exit-sets.json); `scripts/` holds the Python (proof engines, emulator probes, builders). Open questions are tracked in [ROADMAP.md](ROADMAP.md).
 

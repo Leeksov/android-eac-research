@@ -1,0 +1,199 @@
+{
+ "baseline_hex": "e8a5a9a9742f67dcf9576b73642013d4de8fd13c437b66ecb3ad53eadd91eb1bf29fa91201bf703f177646693a63b3f9e5ac27e4ee75c6796fd259fe96cf942fbaf264c18ce70443692114fc899f887e36829c4883d47dfe53f81d70601e481dd4ddd3ccc47d618b883bf927fac21b9bd6022487f80c180b52b3dfe50aca07253bb01a5966a9cf0321984583b771f5644a6e19727b036d02f670989fd2911762ab63d85e2ba2f0c8175c62fd679e3600d2434a48408665979e4c757bf7ed142283279308bfd544239de894b0cd8539f45716e9985164eb16c8250c3b6b21fa5b2141f7da302d6710677244e3632b7b1fca8afe9993d0b30c249dafcd6aec1699b94ba66902d0c3179ac760c0b6585c5f53813670013d96f6740d689f541a28e4c1f692b46eb63ecac72ab23f4934bf755e61e21fe7a41e78d02c43bb271e9b90",
+ "baseline_len": 320,
+ "collected": [
+  [
+   "CallStaticObjectMethodV",
+   "'0123456789abcdef'"
+  ],
+  [
+   "jni_str",
+   "0123456789abcdef"
+  ]
+ ],
+ "props": [
+  [
+   "ro.build.date",
+   "Mon Jan 1 00:00:00 UTC 2024"
+  ],
+  [
+   "ro.product.manufacturer",
+   "SyntheticCo"
+  ],
+  [
+   "ro.product.model",
+   "SYN-1"
+  ],
+  [
+   "ro.product.board",
+   "synboard"
+  ],
+  [
+   "ro.soc.model",
+   "SYNSOC"
+  ],
+  [
+   "ro.build.id",
+   "SYN.240101.001"
+  ],
+  [
+   "ro.build.fingerprint",
+   "SyntheticCo/syn/syndevice:14/SYN.240101.001/1:user/release-keys"
+  ],
+  [
+   "ro.product.device",
+   "syndevice"
+  ],
+  [
+   "ro.build.version.release",
+   "14"
+  ],
+  [
+   "ro.build.version.sdk",
+   "34"
+  ],
+  [
+   "ro.bootloader",
+   "synboot-1.0"
+  ],
+  [
+   "ro.build.version.security_patch",
+   "2024-01-01"
+  ]
+ ],
+ "snpr": [
+  [
+   "0x%X",
+   "0x6553F100"
+  ]
+ ],
+ "results": {
+  "android_id": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "38-68",
+    "70-288",
+    "290-319"
+   ],
+   "n": 284
+  },
+  "firstInstallTime": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "123-319"
+   ],
+   "n": 201,
+   "snpr": [
+    [
+     "0x%X",
+     "0x6B49D200"
+    ]
+   ]
+  },
+  "ro.build.date": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "56-319"
+   ],
+   "n": 268
+  },
+  "ro.product.manufacturer": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "84-291",
+    "293-319"
+   ],
+   "n": 239
+  },
+  "ro.product.model": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "96-319"
+   ],
+   "n": 228
+  },
+  "ro.product.board": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "102-211",
+    "213-319"
+   ],
+   "n": 221
+  },
+  "ro.soc.model": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "112-275",
+    "277-319"
+   ],
+   "n": 211
+  },
+  "ro.build.id": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "131-240",
+    "242-319"
+   ],
+   "n": 192
+  },
+  "ro.build.fingerprint": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "146-319"
+   ],
+   "n": 178
+  },
+  "ro.product.device": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "210-218",
+    "220-319"
+   ],
+   "n": 113
+  },
+  "ro.build.version.release": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "220-246",
+    "248-319"
+   ],
+   "n": 103
+  },
+  "ro.build.version.sdk": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "228-319"
+   ],
+   "n": 96
+  },
+  "ro.bootloader": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "239-253",
+    "255-319"
+   ],
+   "n": 84
+  },
+  "ro.build.version.security_patch": {
+   "len": 320,
+   "changed": [
+    "28-31",
+    "254-319"
+   ],
+   "n": 70
+  }
+ }
+}

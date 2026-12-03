@@ -1,0 +1,628 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "ida_base": 0,
+ "stream": "strings",
+ "evidence_level": "synthetic (unicorn replay with artificial JNI/libc/syscall/property model); NOT Android device",
+ "decode_scheme": {
+  "summary": "On-the-fly per-byte string decryption inside the control-flow-flattened VM handlers.",
+  "mechanism": [
+   "Each encrypted string is a contiguous ciphertext blob in .rodata at a fixed address.",
+   "A dedicated run of VM handlers decodes it one byte per instruction: LDRB the ciphertext byte at a fixed .rodata address, apply an MBA transform that mixes a per-position key (baked into handler MOV/MOVK immediates) with shared .rodata substitution tables, then STRB the plaintext char into a scratch buffer.",
+   "Shared sbox/const tables occupy .rodata 0x12460-0x12900 (16-entry printable-ASCII substitution tables plus constants and checksum seeds).",
+   "The decoded buffer is then used directly as a JNI class/method/field name, an openat/fstatat path, a __system_property_get key, or a printf format."
+  ],
+  "algebra": "position-dependent substitution/XOR; keystream is per-character-position and NOT a global closed form. No fixed-XOR, byte-LCG, address-linear, or byte-chain reproduces it (verified on the android/app/ActivityThread pair). The same ciphertext byte (0x65) decodes to both \"a\" (pos0) and \"A\" (pos12). Keystream is embedded in handler code, not stored as data (keystream bytes not found anywhere in the file).",
+  "validation": "decoders executed unmodified in unicorn; outputs equal the strings consumed as JNI names, syscall path args, and property keys. The ActivityThread ciphertext at 0x123E0 (26 bytes) decodes to \"android/app/ActivityThread\" matching the prior synthetic JNI trace. Blob lengths match decoded-string totals (e.g. 0x123E0 blob = 123 B = 5 strings incl. nulls)."
+ },
+ "ciphertext_regions": {
+  "0x123e0": {
+   "range": "0x123E0-0x1245B",
+   "len": 123,
+   "case": "jni_onload",
+   "xref": "pointer at 0x301B90/0x301B98 (protected data pool)",
+   "strings": [
+    "android/app/ActivityThread",
+    "currentActivityThread",
+    "()Landroid/app/ActivityThread;",
+    "getApplication",
+    "()Landroid/app/Application;"
+   ]
+  },
+  "0x15c5a": {
+   "range": "0x15C5A-0x15F1E",
+   "len": "335+33",
+   "case": "root",
+   "xref": "none (address computed in VM handler from ctx+0x8)",
+   "strings": [
+    "ro.dalvik.vm.native.bridge",
+    "ro.debuggable",
+    "/sys/fs/selinux/context",
+    "u:r:magisk:s0",
+    "u:object_r:magisk_file:s0",
+    "u:object_r:magisk_log_file:s0",
+    "/sbin/.magisk",
+    "/sbin/.magisk/device/socket",
+    "/debug_ramdisk/.magisk",
+    "/debug_ramdisk/.magisk/device/socket",
+    "/data/adb/magisk",
+    "/data/adb/modules",
+    "/system/bin/su",
+    "/system/xbin/su",
+    "/vendor/bin/su",
+    "/proc/self/mountinfo",
+    "/system/build.prop"
+   ]
+  },
+  "0x15dff": {
+   "range": "0x15DFF-0x15E0F",
+   "len": 16,
+   "case": "memory",
+   "xref": "none (VM-computed)",
+   "strings": [
+    "/proc/self/maps"
+   ]
+  },
+  "0x15e22": {
+   "range": "0x15E22-0x15ED9 (+0x17D7C-0x17D8F)",
+   "len": "183+19",
+   "case": "sandbox",
+   "xref": "none (VM-computed)",
+   "strings": [
+    "android/content/Context",
+    "getFilesDir",
+    "()Ljava/io/File;",
+    "getApplicationInfo",
+    "()Landroid/content/pm/ApplicationInfo;",
+    "getAbsolutePath",
+    "()Ljava/lang/String;",
+    "dataDir",
+    "Ljava/lang/String;",
+    "sourceDir",
+    "nativeLibraryDir"
+   ]
+  },
+  "0x15f0d": {
+   "range": "0x15F0D-0x15F1E",
+   "len": 17,
+   "case": "integrity",
+   "xref": "ADR X9,0x15F0D in sub_45AD0 (0x45AFC) + LDR W8 at 0x45B48",
+   "strings": [
+    "/proc/self/smaps"
+   ]
+  },
+  "0x17ae0": {
+   "range": "0x17AE0-0x17D7C",
+   "len": "500+76+52",
+   "case": "hardware",
+   "xref": "none (VM-computed)",
+   "strings": [
+    "ro.build.date",
+    "ro.product.manufacturer",
+    "ro.product.model",
+    "ro.product.board",
+    "ro.soc.model",
+    "ro.build.id",
+    "ro.build.fingerprint",
+    "ro.product.device",
+    "ro.build.version.release",
+    "ro.bootloader",
+    "ro.build.version.security_patch",
+    "android/content/Context",
+    "getContentResolver",
+    "()Landroid/content/ContentResolver;",
+    "android/provider/Settings$Secure",
+    "getString",
+    "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;",
+    "android_id",
+    "getPackageManager",
+    "()Landroid/content/pm/PackageManager;",
+    "android/content/pm/PackageManager",
+    "getPackageInfo",
+    "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;",
+    "android",
+    "firstInstallTime",
+    "J",
+    "0x%X"
+   ]
+  }
+ },
+ "shared_tables": {
+  "range": "0x12460-0x12900",
+  "note": "16-entry substitution tables (printable ASCII runs 0x20-2f,0x30-3f,0x50-5f,0x60-6f,0x70-7f,0xc0-cf,0xd0-df,0xe0-ef,0xf0-ff), inline constants (3000,10000,powers of two,0x0123456789abcdef), and checksum lane seeds. Read by every decoder run."
+ },
+ "counts": {
+  "unique_strings": 61,
+  "ciphertext_blobs": 6
+ },
+ "inventory": [
+  {
+   "text": "()Landroid/app/ActivityThread;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "jni_onload"
+   ]
+  },
+  {
+   "text": "()Landroid/app/Application;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "jni_onload"
+   ]
+  },
+  {
+   "text": "()Landroid/content/ContentResolver;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "()Landroid/content/pm/ApplicationInfo;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "()Landroid/content/pm/PackageManager;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "()Ljava/io/File;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "()Ljava/lang/String;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "/data/adb/magisk",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/data/adb/modules",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/debug_ramdisk/.magisk",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/debug_ramdisk/.magisk/device/socket",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/proc/self/maps",
+   "category": "path_proc",
+   "detection_relevant": true,
+   "cases": [
+    "memory"
+   ]
+  },
+  {
+   "text": "/proc/self/mountinfo",
+   "category": "path_proc",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/proc/self/smaps",
+   "category": "path_proc",
+   "detection_relevant": true,
+   "cases": [
+    "integrity"
+   ]
+  },
+  {
+   "text": "/sbin/.magisk",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/sbin/.magisk/device/socket",
+   "category": "path_magisk",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/sys/fs/selinux/context",
+   "category": "selinux_context",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/system/bin/su",
+   "category": "path_root_tool",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/system/build.prop",
+   "category": "path_root_tool",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/system/xbin/su",
+   "category": "path_root_tool",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "/vendor/bin/su",
+   "category": "path_root_tool",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "0x%X",
+   "category": "format_string",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "J",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "Ljava/lang/String;",
+   "category": "jni_signature",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "android",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "android/app/ActivityThread",
+   "category": "jni_class_name",
+   "detection_relevant": false,
+   "cases": [
+    "jni_onload"
+   ]
+  },
+  {
+   "text": "android/content/Context",
+   "category": "jni_class_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware",
+    "sandbox"
+   ]
+  },
+  {
+   "text": "android/content/pm/PackageManager",
+   "category": "jni_class_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "android/provider/Settings$Secure",
+   "category": "jni_class_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "android_id",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "currentActivityThread",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "jni_onload"
+   ]
+  },
+  {
+   "text": "dataDir",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "firstInstallTime",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "getAbsolutePath",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "getApplication",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "jni_onload"
+   ]
+  },
+  {
+   "text": "getApplicationInfo",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "getContentResolver",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "getFilesDir",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "getPackageInfo",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "getPackageManager",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "getString",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "nativeLibraryDir",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "ro.bootloader",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.build.date",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.build.fingerprint",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.build.id",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.build.version.release",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.build.version.security_patch",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.dalvik.vm.native.bridge",
+   "category": "android_property_key",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "ro.debuggable",
+   "category": "android_property_key",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "ro.product.board",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.product.device",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.product.manufacturer",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.product.model",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "ro.soc.model",
+   "category": "android_property_key",
+   "detection_relevant": false,
+   "cases": [
+    "hardware"
+   ]
+  },
+  {
+   "text": "sourceDir",
+   "category": "jni_member_name",
+   "detection_relevant": false,
+   "cases": [
+    "sandbox"
+   ]
+  },
+  {
+   "text": "u:object_r:magisk_file:s0",
+   "category": "selinux_context",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "u:object_r:magisk_log_file:s0",
+   "category": "selinux_context",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  },
+  {
+   "text": "u:r:magisk:s0",
+   "category": "selinux_context",
+   "detection_relevant": true,
+   "cases": [
+    "root"
+   ]
+  }
+ ]
+}

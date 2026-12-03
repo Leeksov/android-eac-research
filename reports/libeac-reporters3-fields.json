@@ -1,0 +1,111 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "stream": "reporters3",
+ "scope": "plaintext field layout of each reporter record before encryption; data-field documentation only, no bypass guidance; nothing is Android-device evidence",
+ "evidence_levels": {
+  "static": "IDA/Hex-Rays over live DB c922717633bc and relocated ELF",
+  "synthetic": "unmodified libeac code run in the Unicorn Model2 harness (scripts/model2_probe.py) from scripts/model_snapshot_after_jni_onload.pkl with artificial JNI/property/syscall/file inputs; deterministic clock/PRNG"
+ },
+ "method": "run each reporter in isolation under the semantic-JNI Model2, capture the buffer handed to the Report ctor 0x50FD4 (= stage-1 ciphertext) and the ordered collected values; localize each environment-derived field by perturbing one source value at a time and diffing the pre-ctor buffer (the stage-1 keystream is input-independent and the clock/PRNG are fixed, so diffs are position-local; the stage-1 cipher is chained so a change propagates to the end, and the first-divergence offset marks the field start); for hardware/sandbox the flat plaintext body was also captured directly from the assembly buffer before encryption and TLV-decoded",
+ "record_pipeline": {
+  "builder": "reporter handler assembles a plaintext record = [header][TLV body], then stage-1 encrypts it in place, then Report ctor 0x50FD4(report,type,seq,data,len) copies it and 0x51120->0xCEC1C applies stage-2 (RC4+ keyed by the 32-byte trailer) and writes the trailer",
+  "report_struct_0x40": {"+0x00":"u32 type tag","+0x04":"u16 process-wide sequence counter","+0x08":"vector<u8> payload","+0x20":"32-byte trailer = 4 PRNG words (per-record nonce, stage-2 key)"},
+  "framing": "body is a sequence of [1-byte length][value] TLV fields, values stored verbatim; empty optional fields appear as a single 0x00; whole record NUL-padded to a 64-byte multiple",
+  "common_header_bytes_0_to_36": {
+   "evidence": "synthetic (within-reporter differentials) + prior reporters2",
+   "0-11": "fixed template (encrypted; plaintext not separated)",
+   "12-15": "body length / entry-count field (changes when the number of body entries or total body length changes; constant for hardware's fixed field set; varies for memory #maps-lines and sandbox)",
+   "16-27": "fixed template (encrypted)",
+   "28-31": "4-byte content digest/checksum over the body (changes on ANY body byte change in every reporter)",
+   "32-36": "fixed/length template; body TLV begins at ~byte 37"
+  }
+ },
+ "reporters": {
+  "hardware": {
+   "type": "0x3FE8E969", "confirmed": "synthetic (full flat body recovered + per-field differentials agree)",
+   "body_len_example": 320, "pad": "NUL to 64-byte multiple",
+   "body_fields_record_offsets": [
+    {"len_off":37,"val_off":38,"size":16,"field":"android_id","source":"JNI Settings.Secure.getString(cr,'android_id')","nature":"environment"},
+    {"off":54,"size":0,"field":"<empty optional slot>","nature":"empty-on-clean-device (may be populated on a real device; unresolved)"},
+    {"len_off":55,"val_off":56,"size":27,"field":"ro.build.date","source":"__system_property_get","nature":"environment"},
+    {"len_off":83,"val_off":84,"size":11,"field":"ro.product.manufacturer","source":"property","nature":"environment"},
+    {"len_off":95,"val_off":96,"size":5,"field":"ro.product.model","source":"property","nature":"environment"},
+    {"len_off":101,"val_off":102,"size":8,"field":"ro.product.board","source":"property","nature":"environment"},
+    {"off":110,"size":0,"field":"<empty optional slot>","nature":"empty-on-clean-device"},
+    {"len_off":111,"val_off":112,"size":6,"field":"ro.soc.model","source":"property","nature":"environment"},
+    {"off":118,"size":0,"field":"<empty optional slot>","nature":"empty-on-clean-device"},
+    {"len_off":119,"val_off":120,"size":10,"field":"firstInstallTime","source":"JNI PackageManager.getPackageInfo('android',0).firstInstallTime, rendered by libeac as snprintf('0x%X', ms/1000) i.e. install time in seconds, hex","nature":"environment"},
+    {"len_off":130,"val_off":131,"size":14,"field":"ro.build.id","source":"property","nature":"environment"},
+    {"len_off":145,"val_off":146,"size":63,"field":"ro.build.fingerprint","source":"property","nature":"environment"},
+    {"len_off":209,"val_off":210,"size":9,"field":"ro.product.device","source":"property","nature":"environment"},
+    {"len_off":219,"val_off":220,"size":11,"field":"'<release> (API <sdk>)'","source":"ro.build.version.release + ' (API ' + ro.build.version.sdk + ')' (both properties), composed by libeac","nature":"environment"},
+    {"len_off":231,"val_off":232,"size":5,"field":"'ARM64'","source":"libeac architecture constant (not from a JNI/property call in the model)","nature":"fixed-per-build"},
+    {"off":237,"size":0,"field":"<empty optional slot>","nature":"empty-on-clean-device"},
+    {"len_off":238,"val_off":239,"size":11,"field":"ro.bootloader","source":"property","nature":"environment"},
+    {"off":250,"size":0,"field":"<empty optional slot>","nature":"empty-on-clean-device"},
+    {"len_off":251,"val_off":252,"size":10,"field":"ro.build.version.security_patch","source":"property","nature":"environment"}
+   ],
+   "clean_body_hex_from_len_prefix": "1030313233343536373839616263646566001b4d6f6e204a616e20312030303a30303a30302055544320323032340b53796e746865746963436f0553594e2d310873796e626f617264000653594e534f43000a307836353533463130300e53594e2e3234303130312e3030313f53796e746865746963436f2f73796e2f73796e6465766963653a31342f53594e2e3234303130312e3030312f313a757365722f72656c656173652d6b6579730973796e6465766963650b31342028415049203334290541524d3634000b73796e626f6f742d312e30000a323032342d30312d3031"
+  },
+  "memory": {
+   "type": "0xA6BB9CB5", "confirmed": "synthetic (path field prior-confirmed in crypto stream; header/length/perms localized here)",
+   "body_len_example": 128,
+   "notes": "one /proc/self/maps line parsed per record entry; only executable mappings (r-xp/rwxp) produce an entry; mapping address range does NOT affect the record (region-only change = no diff); the module PATH does",
+   "fields": [
+    {"off":"12-15","field":"entry-count / body-length (header)","nature":"environment (grows with #maps lines)"},
+    {"off":"28-31","field":"content digest","nature":"derived"},
+    {"off":32,"field":"path-length related field (changes when path length changes)","nature":"environment"},
+    {"off":36,"field":"mapping permissions field (changes when r-xp->rwxp)","nature":"environment"},
+    {"off":38,"field":"path length byte","nature":"environment"},
+    {"off":39,"field":"0x20 separator","nature":"fixed"},
+    {"off":"40..","field":"module path (ASCII, verbatim)","source":"/proc/self/maps path column","nature":"environment"}
+   ]
+  },
+  "sandbox": {
+   "type": "0x6023FF3E", "confirmed": "synthetic (4 paths localized in order; values from JNI)",
+   "body_len_example": 256,
+   "body_fields_order": [
+    {"field":"files dir","source":"JNI Context.getFilesDir().getAbsolutePath()","value_example":"/data/user/0/com.epicgames.fortnite/files","nature":"environment","approx_val_off":49},
+    {"field":"data dir","source":"JNI ApplicationInfo.dataDir","value_example":"/data/user/0/com.epicgames.fortnite","nature":"environment"},
+    {"field":"source dir (APK)","source":"JNI ApplicationInfo.sourceDir","value_example":".../base.apk","nature":"environment"},
+    {"field":"native library dir","source":"JNI ApplicationInfo.nativeLibraryDir","value_example":".../lib/arm64","nature":"environment"}
+   ],
+   "framing": "same [len][value] TLV as hardware (the flat contiguous body was not captured cleanly; offsets beyond filesDir are approximate)"
+  },
+  "root": {
+   "type": "0x9591F867", "confirmed": "synthetic (record emitted only on a positive finding; detection-type encoded, raw strings NOT included)",
+   "body_len_example": 64,
+   "trigger": "a record is pushed ONLY when a root/tamper check matches: ro.dalvik.vm.native.bridge contains 'libzygisk'; OR fstatat success on a Magisk/su path (/data/adb/magisk, /sbin/.magisk, /system/bin/su, ...); clean device, ro.debuggable=1 alone, or a benign bridge (libhoudini) produce NO record",
+   "layout": {
+    "0-27": "fixed header template (identical across all positive detections)",
+    "28-31": "content digest",
+    "32-35": "fixed",
+    "36-63": "detection body: differs per detection type (zygisk-bridge, /data/adb/magisk, /system/bin/su, /sbin/.magisk all give DISTINCT bodies) -> encodes WHICH check matched (a code/flag), NOT the matched path/string ('libzygisk.so' vs 'libzygisk.sp' give byte-identical records)"
+   }
+  },
+  "integrity": {
+   "type": "0xB906C148", "confirmed": "synthetic reach (record produced) + static (entry structure from reporters2 analysis of 0x4313C/0x44130)",
+   "body_len_example": 384,
+   "gating": "the comparator (0x4313C) runs only after /proc/self/smaps parses successfully (needs real per-mapping fields incl. 'Swap:' lines); with the stream-1 minimal smaps the pass stops after module-metadata reads and pushes no record",
+   "collection": "dl_iterate_phdr module list -> dlopen(RTLD_NOLOAD) -> read module ELF (header, phdrs, PT_DYNAMIC, .gnu.hash/.dynstr) -> parse /proc/self/smaps -> compare on-disk PT_LOAD (R/RX, non-writable) and PT_GNU_RELRO bytes against live memory (process_vm_readv / /proc/self/mem)",
+   "body_entries_static": "per discrepancy: kind 0x28, live address, file offset, up to 32 file bytes and up to 32 live bytes (0x44130); RELRO/GOT slots resolved via dlsym and mismatches recorded; read failures recorded as codes (0x43CA8)"
+  }
+ },
+ "open_questions": [
+  "exact plaintext of the ~37-byte common header beyond the body-length field (12-15) and content digest (28-31): the leading/trailing template bytes are stage-1-encrypted and were not decrypted (no plaintext staging of the header was isolated)",
+  "the empty optional TLV slots in the hardware body: what they carry on a real (non-clean) device",
+  "root detection-code mapping (which byte pattern = which check) beyond 'distinct per detection'",
+  "integrity byte-exact body layout under realistic multi-module / real-discrepancy conditions (the synthetic process_vm_readv model is a self-read; reporters2 integrity-matrix has the fuller behaviour)",
+  "Android runtime confirmation of all of the above"
+ ],
+ "files": {
+  "scripts/reporters3_fields.py": "Model2 driver + JNI/property/path overrides + diff helper",
+  "scripts/reporters3_hw_diff.py": "hardware per-field differential (-> reporters3_hw_diff.json)",
+  "scripts/reporters3_hw_body.py": "hardware flat body capture + TLV decode (-> reporters3_hw_body.json)",
+  "scripts/reporters3_frame.py": "hardware framing length sweeps",
+  "scripts/reporters3_sbmem.py": "sandbox + memory differentials (-> reporters3_sbmem.json)",
+  "scripts/reporters3_stage.py": "plaintext staging-buffer locator",
+  "scripts/reporters3_integrity.py": "integrity reach via smaps Swap-lines + process_vm_readv model",
+  "scripts/reporters3_emit.py": "capture consolidation (-> reporters3_capture.json)"
+ }
+}

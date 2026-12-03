@@ -1,0 +1,27 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic machine replay (unicorn); artificial JNI/libc/syscall/property model; NOT Android device",
+ "decode_scheme": "per-position keystream substitution baked into VM handler immediates plus shared .rodata sbox/const tables (0x12460-0x12900); each decoder reads one ciphertext byte (LDRB) at a fixed .rodata addr, MBA-transforms it, stores the plaintext char (STRB). No global closed-form (fixed-XOR/LCG/linear/chain) fits; same ciphertext byte decodes differently per position.",
+ "strings": {
+  "/proc/self/smaps": [
+   "integrity"
+  ]
+ },
+ "per_case": {
+  "integrity": {
+   "seconds": 0.1,
+   "stop_pc": "0x7400000",
+   "error": "None",
+   "ciphertext_blobs": [
+    {
+     "base": "0x15f0d",
+     "end": "0x15f1e",
+     "len": 17
+    }
+   ],
+   "decoded_strings": [
+    "/proc/self/smaps"
+   ]
+  }
+ }
+}

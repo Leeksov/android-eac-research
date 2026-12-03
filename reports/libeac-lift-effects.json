@@ -1,0 +1,7881 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "method": "scripts/lift_handlers.py; machine=Unicorn real-byte replay, z3=proofsB_symexec symbolic store proof, exits=proof_<h>_pairs.json",
+ "functions": {
+  "JNI_OnLoad": {
+   "stub": "0x355b0",
+   "blocks": [
+    {
+     "handler": "0x1804b4",
+     "state": "0x68df3e0a9ebaba53",
+     "characterization": {
+      "slots": {
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xffffffffffffff40"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xd80a4"
+       }
+      },
+      "x0_targets": [
+       "0xc833c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x310": "proven_all_inputs",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xffffffffffffff40",
+       "target": "0xc833c",
+       "target_kind": "stack_adjust",
+       "count": 1,
+       "evidence": [
+        "z3_target_member"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 45,
+      "total": 45,
+      "per_slot": {
+       "0x80": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.8,
+     "skeleton_visits": 1,
+     "trace_index": 0
+    },
+    {
+     "handler": "0x126414",
+     "state": "0xfafd3a4a2e3955b1",
+     "characterization": {
+      "slots": {
+       "232": {
+        "reg": "x29",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3580"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0xbe000"
+       },
+       "712": {
+        "reg": "sp_caller",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3510"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xd4720"
+       }
+      },
+      "x0_targets": [
+       "0xce468"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe8",
+       "0x2c0",
+       "0x2c8",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe8": "not_attempted(frame)",
+      "0x2c0": "conditional_machine_fit",
+      "0x2c8": "not_attempted(frame)",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xd4720",
+        "target": "0xce468"
+       },
+       {
+        "next_state": "0xb61849bc116d10b3",
+        "target": "0xcae74"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom21",
+       "atom22",
+       "atom34"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xd4720",
+       "target": "0xce468",
+       "target_kind": "intrinsic_or_other",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 25,
+      "total": 25,
+      "per_slot": {
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.2,
+     "skeleton_visits": 1,
+     "trace_index": 1
+    },
+    {
+     "handler": "0xf00ac",
+     "state": "0x6a9d3e93246194c3",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x10006"
+       },
+       "128": {
+        "reg": "x19",
+        "kind": "const",
+        "value": "0x10006"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x28",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x38004000000000"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xa863cf1942a53bdf"
+       }
+      },
+      "x0_targets": [
+       "0xd7488"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x80",
+       "0x1c0",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x80": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xa863cf1942a53bdf",
+        "target": "0xd7488"
+       },
+       {
+        "next_state": "0xd616613fb83f8a6d",
+        "target": "0xd6c04"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom0",
+       "atom1",
+       "atom2"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xa863cf1942a53bdf",
+       "target": "0xd7488",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.0,
+     "skeleton_visits": 1,
+     "trace_index": 2
+    },
+    {
+     "handler": "0x2b60cc",
+     "state": "0x20663e596f285ad5",
+     "characterization": {
+      "slots": {
+       "128": {
+        "reg": "x19",
+        "kind": "const",
+        "value": "0x7bcff3fbaa96c677"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb2dc69db8b5f3579"
+       }
+      },
+      "x0_targets": [
+       "0xca210"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x80",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x80": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x9b005943bff3caa1",
+        "target": "0xcaac0"
+       },
+       {
+        "next_state": "0x9b005943bff3caa1",
+        "target": "0xd6c04"
+       },
+       {
+        "next_state": "0xb2dc69db8b5f3579",
+        "target": "0xca210"
+       },
+       {
+        "next_state": "0xb2dc69db8b5f3579",
+        "target": "0xcaac0"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x80",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_4",
+       "B_5",
+       "B_6",
+       "B_78",
+       "B_79",
+       "B_80"
+      ],
+      "selector_conditions": {
+       "B_4": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_5": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_6": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_78": "(let ((a!1 (bvmul #xfceca918a120d86d\n                  (concat #xfceca918\n                          (bvnot ((_ extract 31 31) mem_12))\n                          ((_ extract 30 30) mem_12)\n            ",
+       "B_79": "(let ((a!1 (bvmul #xfceca918a120d86d\n                  (concat #xfceca918\n                          (bvnot ((_ extract 31 31) mem_12))\n                          ((_ extract 30 30) mem_12)\n            ",
+       "B_80": "(let ((a!1 (bvmul #xfceca918a120d86d\n                  (concat #xfceca918\n                          (bvnot ((_ extract 31 31) mem_12))\n                          ((_ extract 30 30) mem_12)\n            "
+      },
+      "unknown_stores": 11
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x9b005943bff3caa1",
+       "target": "0xd6c04",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 1.8,
+     "skeleton_visits": 1,
+     "trace_index": 3
+    },
+    {
+     "handler": "0x2b60cc",
+     "state": "0x9b005943bff3caa1",
+     "characterization": {
+      "slots": {
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0xddcdab3598513dd5"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0xfd30a36fc2074ab",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x2d1d1c7b8bae719f",
+        "K": "0x0",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x305224984e1f3cbf"
+       }
+      },
+      "x0_targets": [
+       "0xcf508"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe0",
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe0": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x305224984e1f3cbf",
+       "target": "0xcf508",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 2.5,
+     "skeleton_visits": 1,
+     "trace_index": 4
+    },
+    {
+     "handler": "0x1b6c60",
+     "state": "0x305224984e1f3cbf",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x1b218f14006dd0d7",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x38004000000000"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x3d2aa89f68ecd08b"
+       }
+      },
+      "x0_targets": [
+       "0xd46f8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x3d2aa89f68ecd08b",
+       "target": "0xd46f8",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 25,
+      "total": 25,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 5.4,
+     "skeleton_visits": 1,
+     "trace_index": 5
+    },
+    {
+     "handler": "0x169e34",
+     "state": "0xf54a78fb34929c45",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x1b"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "const",
+        "value": "0xb9000"
+       },
+       "584": {
+        "reg": "x21",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xf259d0f860169232"
+       }
+      },
+      "x0_targets": [
+       "0xc9390"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x248",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x248": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xf259d0f860169232",
+       "target": "0xc9390",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "z3_target_member"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 35,
+      "total": 35,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x1e0": [
+        5,
+        5
+       ],
+       "0x248": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.4,
+     "skeleton_visits": 1,
+     "trace_index": 6
+    },
+    {
+     "handler": "0x1e9b70",
+     "state": "0x85d57122906ca0df",
+     "characterization": {
+      "slots": {
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x687c3378ddd40aab"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0xf48c2a156ff43cc7",
+        "K": "0x6e7abd5201786720",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x10871dd081b4c94f"
+       }
+      },
+      "x0_targets": [
+       "0xcae74"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x10871dd081b4c94f",
+        "target": "0xcae74"
+       },
+       {
+        "next_state": "0x7e92e218b8995f1d",
+        "target": "0xd6c04"
+       },
+       {
+        "next_state": "0xb61849bc116d10b3",
+        "target": "0xcae74"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x248",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_0",
+       "B_24",
+       "B_3",
+       "B_30",
+       "B_4",
+       "B_50",
+       "B_54",
+       "B_55",
+       "B_56"
+      ],
+      "selector_conditions": {
+       "B_0": "(let ((a!1 (bvmul #xef0dc7d8413b7e7d\n                  (concat (bvnot ((_ extract 63 61) ctx_248))\n                          ((_ extract 60 60) ctx_248)\n                          (bvnot ((_ extract 59",
+       "B_3": "(let ((a!1 (bvmul #xc2cd9abbd673b20f\n                  (concat (bvnot ((_ extract 63 62) ctx_248))\n                          ((_ extract 61 58) ctx_248)\n                          (bvnot ((_ extract 57",
+       "B_4": "(let ((a!1 (bvmul #xeaf5967cc24244ab\n                  (concat (bvnot ((_ extract 63 61) ctx_248))\n                          ((_ extract 60 60) ctx_248)\n                          (bvnot ((_ extract 59",
+       "B_24": "(bvule ((_ extract 30 0) mem_17)\n       (bvadd #b0000000000000000000000000000100 ((_ extract 30 0) mem_17)))",
+       "B_30": "(let ((a!1 (bvmul #xe4eee82df1154901\n                  (concat (bvnot ((_ extract 63 61) mem_17))\n                          ((_ extract 60 59) mem_17)\n                          (bvnot ((_ extract 58 5",
+       "B_50": "(let ((a!1 (bvmul #xe552137dcfa1a61b\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 59) mem_18)\n                          (bvnot ((_ extract 58 5",
+       "B_54": "(let ((a!1 (bvmul #xc9950a42f6c54b2d\n                  (concat (bvnot ((_ extract 63 62) mem_17))\n                          ((_ extract 61 60) mem_17)\n                          (bvnot ((_ extract 59 5",
+       "B_55": "(let ((a!1 (bvmul #xe552137dcfa1a61b\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 59) mem_18)\n                          (bvnot ((_ extract 58 5",
+       "B_56": "(let ((a!1 (bvmul #xe552137dcfa1a61b\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 59) mem_18)\n                          (bvnot ((_ extract 58 5"
+      },
+      "unknown_stores": 7
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x10871dd081b4c94f",
+       "target": "0xcae74",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 10,
+      "total": 10,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.4,
+     "skeleton_visits": 1,
+     "trace_index": 7
+    },
+    {
+     "handler": "0x126414",
+     "state": "0x10871dd081b4c94f",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x1f0602ff915465a1"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0x7ed1d3b904c94bf1",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x19df4df38b062931"
+       }
+      },
+      "x0_targets": [
+       "0xcf508"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x19df4df38b062931",
+       "target": "0xcf508",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 25,
+      "total": 25,
+      "per_slot": {
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.3,
+     "skeleton_visits": 1,
+     "trace_index": 8
+    },
+    {
+     "handler": "0x1b6c60",
+     "state": "0x19df4df38b062931",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0xa5e6be9f74b4871",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0xa5e6be9f74b4871",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x90e8b895ab3db6d3",
+        "K": "0x2ba29c101b924790",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x3d2aa89f68ecd08b"
+       }
+      },
+      "x0_targets": [
+       "0xcae74"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "unknown",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x3d2aa89f68ecd08b",
+       "target": "0xcae74",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 25,
+      "total": 25,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 11.7,
+     "skeleton_visits": 1,
+     "trace_index": 9
+    },
+    {
+     "handler": "0x126414",
+     "state": "0x3d2aa89f68ecd08b",
+     "characterization": {
+      "slots": {
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x4fbf48787ce4115b",
+        "K": "0x0",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb44c0080447495d3"
+       }
+      },
+      "x0_targets": [
+       "0xc9d20"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xb44c0080447495d3",
+       "target": "0xc9d20",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 20,
+      "total": 20,
+      "per_slot": {
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.4,
+     "skeleton_visits": 1,
+     "trace_index": 10
+    },
+    {
+     "handler": "0xfd288",
+     "state": "0xb44c0080447495d3",
+     "characterization": {
+      "slots": {
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "copy",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x8"
+        ],
+        "dep_offs": [
+         "0x2d0"
+        ],
+        "sample": "0xd4cc42b514f35685"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xf9352402b8cf3cfb"
+       }
+      },
+      "x0_targets": [
+       "0xcaa30"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe0",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe0": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "not_attempted(depends)",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xf9352402b8cf3cfb",
+       "target": "0xcaa30",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 20,
+      "total": 20,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.1,
+     "skeleton_visits": 1,
+     "trace_index": 11
+    },
+    {
+     "handler": "0x11ea94",
+     "state": "0xf9352402b8cf3cfb",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xffffffffffffffe0",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "600": {
+        "reg": "x3",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xae71b0c0eefe93f3"
+       }
+      },
+      "x0_targets": [
+       "0xcaac0"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x258",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "proven_all_inputs",
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x258": "proven_all_inputs",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xae71b0c0eefe93f3",
+       "target": "0xcaac0",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 40,
+      "total": 40,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 12
+    },
+    {
+     "handler": "0x2b60cc",
+     "state": "0x7e92e218b8995f1d",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x1f"
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb2dc69db8b5f3579"
+       }
+      },
+      "x0_targets": [
+       "0xd67c8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x120",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x120": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x9b005943bff3caa1",
+        "target": "0xd41fc"
+       },
+       {
+        "next_state": "0x9b005943bff3caa1",
+        "target": "0xd67c8"
+       },
+       {
+        "next_state": "0xb2dc69db8b5f3579",
+        "target": "0xd41fc"
+       },
+       {
+        "next_state": "0xb2dc69db8b5f3579",
+        "target": "0xd67c8"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x80",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_12",
+       "B_13",
+       "B_4",
+       "B_5",
+       "B_57",
+       "B_6"
+      ],
+      "selector_conditions": {
+       "B_4": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_5": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_6": "(let ((a!1 (bvmul #xf638327094c9805f\n                  (concat #xf6383270\n                          (bvnot ((_ extract 31 31) ctx_1d8))\n                          ((_ extract 30 29) ctx_1d8)\n          ",
+       "B_12": "(let ((a!1 (bvmul #xe4e767a4c11e2c67\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 59) ctx_1d8)\n                          (bvnot ((_ extract 58",
+       "B_13": "(let ((a!1 (bvmul #xfc24670e384f288d\n                  (concat (bvnot ((_ extract 63 58) ctx_1d8))\n                          ((_ extract 57 54) ctx_1d8)\n                          (bvnot ((_ extract 53",
+       "B_57": "(let ((a!1 (bvmul #xd3ac6dec4ea630ad\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 61) ctx_1d8)\n                          (bvnot ((_ extract 60"
+      },
+      "unknown_stores": 11
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xb2dc69db8b5f3579",
+       "target": "0xd67c8",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 1.7,
+     "skeleton_visits": 1,
+     "trace_index": 13
+    },
+    {
+     "handler": "0x11ea94",
+     "state": "0x6df4fa01d955bf91",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x16"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xffffffffffffffe0",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xffffffffffffffe0",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x4372d653af78654f"
+       }
+      },
+      "x0_targets": [
+       "0xd5284"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "proven_all_inputs",
+      "0x168": "proven_all_inputs",
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x4372d653af78654f",
+        "target": "0xd1004"
+       },
+       {
+        "next_state": "0x4372d653af78654f",
+        "target": "0xd5284"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom12",
+       "atom13",
+       "atom14",
+       "atom27",
+       "atom28",
+       "atom29"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x4372d653af78654f",
+       "target": "0xd5284",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 45,
+      "total": 45,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 14
+    },
+    {
+     "handler": "0x1b6c60",
+     "state": "0xfecc96119798d36b",
+     "characterization": {
+      "slots": {
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x20847008297e8450"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x2fa5750478826d7f"
+       }
+      },
+      "x0_targets": [
+       "0xc96fc"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x2fa5750478826d7f",
+        "target": "0xc96fc"
+       },
+       {
+        "next_state": "0xc022172714dca07b",
+        "target": "0xcf508"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_62",
+       "B_63",
+       "B_76"
+      ],
+      "selector_conditions": {
+       "B_62": "(let ((a!1 (bvmul #xe020a4e757815d4f\n                  (concat (bvnot ((_ extract 63 61) mem_13))\n                          ((_ extract 60 54) mem_13)\n                          (bvnot ((_ extract 53 5",
+       "B_63": "(let ((a!1 (bvmul #xe020a4e757815d4f\n                  (concat (bvnot ((_ extract 63 61) mem_13))\n                          ((_ extract 60 54) mem_13)\n                          (bvnot ((_ extract 53 5",
+       "B_76": "(let ((a!1 (bvmul #xce8f3f1328b081d5\n                  (concat (bvnot ((_ extract 63 62) mem_13))\n                          ((_ extract 61 60) mem_13)\n                          (bvnot ((_ extract 59 5"
+      },
+      "unknown_stores": 11
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x2fa5750478826d7f",
+       "target": "0xc96fc",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.5,
+     "skeleton_visits": 1,
+     "trace_index": 15
+    },
+    {
+     "handler": "0xf00ac",
+     "state": "0x2fa5750478826d7f",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "copy",
+        "src": "x23",
+        "src_off": "0x168",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0xe03abdc0b95ebdcd"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x3cda147860ff96fd",
+        "K": "0x68e3d6922fec4f70",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xa863cf1942a53bdf"
+       }
+      },
+      "x0_targets": [
+       "0xcd734"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xa863cf1942a53bdf",
+       "target": "0xcd734",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 25,
+      "total": 25,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.2,
+     "skeleton_visits": 1,
+     "trace_index": 16
+    },
+    {
+     "handler": "0x1804b4",
+     "state": "0xa863cf1942a53bdf",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x72cf401d591d6205",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0xe625f815b842fe3b",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0xe625f815b842fe3b",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xbf91d4556ac76c9f"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xd80a4"
+       }
+      },
+      "x0_targets": [
+       "0xcaa30"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xbf91d4556ac76c9f",
+       "target": "0xcaa30",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 35,
+      "total": 35,
+      "per_slot": {
+       "0x80": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 5.0,
+     "skeleton_visits": 1,
+     "trace_index": 17
+    },
+    {
+     "handler": "0x11ea94",
+     "state": "0xbf91d4556ac76c9f",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0xd9bc82a38cb41acd",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xae71b0c0eefe93f3"
+       }
+      },
+      "x0_targets": [
+       "0xc9d20"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xae71b0c0eefe93f3",
+       "target": "0xc9d20",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.3,
+     "skeleton_visits": 1,
+     "trace_index": 18
+    },
+    {
+     "handler": "0xfd288",
+     "state": "0xae71b0c0eefe93f3",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xffffffffffffffe0",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "600": {
+        "reg": "x3",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xf9352402b8cf3cfb"
+       }
+      },
+      "x0_targets": [
+       "0xd6554"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x258",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x258": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xf9352402b8cf3cfb",
+       "target": "0xd6554",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 35,
+      "total": 35,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 19
+    },
+    {
+     "handler": "0x1b6c60",
+     "state": "0xc022172714dca07b",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x1c"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x30",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x3d2aa89f68ecd08b"
+       }
+      },
+      "x0_targets": [
+       "0xd4fb0"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x168": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x2fa5750478826d7f",
+        "target": "0xd4fb0"
+       },
+       {
+        "next_state": "0x2fa5750478826d7f",
+        "target": "0xd514c"
+       },
+       {
+        "next_state": "0x3d2aa89f68ecd08b",
+        "target": "0xd4fb0"
+       },
+       {
+        "next_state": "0x3d2aa89f68ecd08b",
+        "target": "0xd514c"
+       },
+       {
+        "next_state": "0xe7e027f354a7c017",
+        "target": "0xd4fb0"
+       },
+       {
+        "next_state": "0xe7e027f354a7c017",
+        "target": "0xd514c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_2",
+       "B_3",
+       "B_65",
+       "B_66",
+       "B_76",
+       "B_77",
+       "B_78",
+       "B_79",
+       "B_80"
+      ],
+      "selector_conditions": {
+       "B_2": "(let ((a!1 (bvmul #xc3275d688b87e881\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 58) ctx_2b8)\n                          (bvnot ((_ extract 57",
+       "B_3": "(let ((a!1 (bvmul #xc1b074254aa9e753\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 57) ctx_2b8)\n                          (bvnot ((_ extract 56",
+       "B_65": "(let ((a!1 (bvmul #xd3747aa9b5a8eceb\n                  (concat (bvnot ((_ extract 63 62) mem_15))\n                          ((_ extract 61 61) mem_15)\n                          (bvnot ((_ extract 60 6",
+       "B_66": "(let ((a!1 (bvmul #xca2977c89bf2f197\n                  (concat (bvnot ((_ extract 63 62) mem_15))\n                          ((_ extract 61 60) mem_15)\n                          (bvnot ((_ extract 59 5",
+       "B_76": "(let ((a!1 (bvmul #xe51534ceaf2f2d97\n                  (concat (bvnot ((_ extract 63 61) mem_15))\n                          ((_ extract 60 59) mem_15)\n                          (bvnot ((_ extract 58 5",
+       "B_77": "(let ((a!1 (bvmul #xf82df14fe1a30fc5\n                  (concat (bvnot ((_ extract 63 59) ctx_2b8))\n                          ((_ extract 58 54) ctx_2b8)\n                          (bvnot ((_ extract 53",
+       "B_78": "(let ((a!1 (bvmul #xd5b3af7563a2e927\n                  (concat (bvnot ((_ extract 63 62) mem_10))\n                          ((_ extract 61 61) mem_10)\n                          (bvnot ((_ extract 60 6",
+       "B_79": "(let ((a!1 (bvmul #xf4a3fb1a47d2abb1\n                  (concat (bvnot ((_ extract 63 60) mem_10))\n                          ((_ extract 59 59) mem_10)\n                          (bvnot ((_ extract 58 5",
+       "B_80": "(let ((a!1 (bvmul #xca4ea0e34ec0f41b\n                  (concat (bvnot ((_ extract 63 62) mem_10))\n                          ((_ extract 61 60) mem_10)\n                          (bvnot ((_ extract 59 5"
+      },
+      "unknown_stores": 11
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x3d2aa89f68ecd08b",
+       "target": "0xd4fb0",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 10,
+      "total": 10,
+      "per_slot": {
+       "0x148": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.6,
+     "skeleton_visits": 1,
+     "trace_index": 20
+    },
+    {
+     "handler": "0xfd288",
+     "state": "0xfd12aadd24b941a7",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0xf"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xffffffffffffffe0",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xf9352402b8cf3cfb"
+       }
+      },
+      "x0_targets": [
+       "0xd41fc"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "proven_all_inputs",
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x434c94ab251826b1",
+        "target": "0xd41fc"
+       },
+       {
+        "next_state": "0x434c94ab251826b1",
+        "target": "0xd514c"
+       },
+       {
+        "next_state": "0xf9352402b8cf3cfb",
+        "target": "0xd41fc"
+       },
+       {
+        "next_state": "0xf9352402b8cf3cfb",
+        "target": "0xd514c"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "v135",
+       "v136",
+       "v151",
+       "v189",
+       "v190"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xf9352402b8cf3cfb",
+       "target": "0xd41fc",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "z3_pair_member"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 21
+    },
+    {
+     "handler": "0x1e9b70",
+     "state": "0xfdd6a2b3b20c31bf",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "copy",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x35e04"
+       }
+      },
+      "x0_targets": [
+       "0xce66c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x35e04",
+        "target": "0xcab4c"
+       },
+       {
+        "next_state": "0x35e04",
+        "target": "0xce66c"
+       },
+       {
+        "next_state": "0x35e04",
+        "target": "0xd514c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x248",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_10",
+       "B_28",
+       "B_29",
+       "B_31",
+       "B_6",
+       "B_7",
+       "B_8",
+       "B_9"
+      ],
+      "selector_conditions": {
+       "B_6": "(let ((a!1 (bvmul #xed7d480b8e866e91\n                  (concat (bvnot ((_ extract 63 61) ctx_120))\n                          ((_ extract 60 60) ctx_120)\n                          (bvnot ((_ extract 59",
+       "B_7": "(let ((a!1 (bvmul #xd0e884a8abd16151\n                  (concat (bvnot ((_ extract 63 62) ctx_120))\n                          ((_ extract 61 61) ctx_120)\n                          (bvnot ((_ extract 60",
+       "B_8": "(let ((a!1 (bvmul #xe097c9f8f5c9b193\n                  (concat (bvnot ((_ extract 63 61) ctx_168))\n                          ((_ extract 60 56) ctx_168)\n                          (bvnot ((_ extract 55",
+       "B_9": "(let ((a!1 (bvmul #xec933a6d2dbd717f\n                  (concat (bvnot ((_ extract 63 61) ctx_168))\n                          ((_ extract 60 60) ctx_168)\n                          (bvnot ((_ extract 59",
+       "B_10": "(let ((a!1 (bvmul #xd8a59c6c760e00d3\n                  (concat (bvnot ((_ extract 63 62) ctx_168))\n                          ((_ extract 61 61) ctx_168)\n                          (bvnot ((_ extract 60",
+       "B_28": "(let ((a!1 (bvmul #xe8cad9fb12cc2481\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 60) mem_18)\n                          (bvnot ((_ extract 59 5",
+       "B_29": "(let ((a!1 (bvmul #xefd70cd4f032c2b1\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 60) mem_18)\n                          (bvnot ((_ extract 59 5",
+       "B_31": "(let ((a!1 (bvmul #xefd70cd4f032c2b1\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 60) mem_18)\n                          (bvnot ((_ extract 59 5"
+      },
+      "unknown_stores": 7
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x35e04",
+       "target": "0xce66c",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 15,
+      "total": 15,
+      "per_slot": {
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.3,
+     "skeleton_visits": 1,
+     "trace_index": 22
+    },
+    {
+     "handler": "0x169e34",
+     "state": "0x7e055a19dc1df1f5",
+     "characterization": {
+      "slots": {
+       "288": {
+        "reg": "x22",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x31550"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb61849bc116d10b3"
+       }
+      },
+      "x0_targets": [
+       "0xcf1dc"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x120",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x120": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xb61849bc116d10b3",
+       "target": "0xcf1dc",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "z3_target_member"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 15,
+      "total": 15,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x1e0": [
+        5,
+        5
+       ],
+       "0x248": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.4,
+     "skeleton_visits": 1,
+     "trace_index": 23
+    },
+    {
+     "handler": "0x257608",
+     "state": "0xacbbd549a2af14a5",
+     "characterization": {
+      "slots": {
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x12000001b8"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x4d3010a38c436fa2"
+       }
+      },
+      "x0_targets": [
+       "0xcd25c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x434c94ab251826b1",
+        "target": "0xc781c"
+       },
+       {
+        "next_state": "0x434c94ab251826b1",
+        "target": "0xcd734"
+       },
+       {
+        "next_state": "0x434c94ab251826b1",
+        "target": "0xd364c"
+       },
+       {
+        "next_state": "0x4d3010a38c436fa2",
+        "target": "0xc7344"
+       },
+       {
+        "next_state": "0x4d3010a38c436fa2",
+        "target": "0xcd25c"
+       },
+       {
+        "next_state": "0x4d3010a38c436fa2",
+        "target": "0xd3174"
+       },
+       {
+        "next_state": "0xe7e027f354a7c017",
+        "target": "0xc7344"
+       },
+       {
+        "next_state": "0xe7e027f354a7c017",
+        "target": "0xcd25c"
+       },
+       {
+        "next_state": "0xe7e027f354a7c017",
+        "target": "0xd3174"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x1d8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_10",
+       "B_11",
+       "B_13",
+       "B_14",
+       "B_15",
+       "B_16",
+       "B_17",
+       "B_18",
+       "B_19",
+       "B_20"
+      ],
+      "selector_conditions": {
+       "B_10": "(let ((a!1 (bvmul #xf7a3b1ce96fab95d\n                  (concat (bvnot ((_ extract 63 60) mem_3))\n                          ((_ extract 59 59) mem_3)\n                          (bvnot ((_ extract 58 55)",
+       "B_11": "(let ((a!1 (bvmul #xf7a3b1ce96fab95d\n                  (concat (bvnot ((_ extract 63 60) mem_3))\n                          ((_ extract 59 59) mem_3)\n                          (bvnot ((_ extract 58 55)",
+       "B_13": "(let ((a!1 (bvmul #xe2c546a80daa828f\n                  (concat (bvnot ((_ extract 63 61) ctx_2b8))\n                          ((_ extract 60 58) ctx_2b8)\n                          (bvnot ((_ extract 57",
+       "B_14": "(let ((a!1 (bvmul #xe484c4307bfda859\n                  (concat (bvnot ((_ extract 63 61) ctx_2b8))\n                          ((_ extract 60 59) ctx_2b8)\n                          (bvnot ((_ extract 58",
+       "B_15": "(let ((a!1 (bvmul #xe484c4307bfda859\n                  (concat (bvnot ((_ extract 63 61) ctx_2b8))\n                          ((_ extract 60 59) ctx_2b8)\n                          (bvnot ((_ extract 58",
+       "B_16": "(let ((a!1 (bvmul #xcf2d35a00232e155\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_17": "(let ((a!1 (bvmul #xcb84fd64ae2e3d6b\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_18": "(let ((a!1 (bvmul #xf675b990e20c31eb\n                  (concat (bvnot ((_ extract 63 60) ctx_1d8))\n                          ((_ extract 59 59) ctx_1d8)\n                          (bvnot ((_ extract 58",
+       "B_19": "(let ((a!1 (bvmul #xf675b990e20c31eb\n                  (concat (bvnot ((_ extract 63 60) ctx_1d8))\n                          ((_ extract 59 59) ctx_1d8)\n                          (bvnot ((_ extract 58",
+       "B_20": "(let ((a!1 (bvmul #xf7a3b1ce96fab95d\n                  (concat (bvnot ((_ extract 63 60) mem_3))\n                          ((_ extract 59 59) mem_3)\n                          (bvnot ((_ extract 58 55)"
+      },
+      "unknown_stores": 0
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x4d3010a38c436fa2",
+       "target": "0xcd25c",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 0.5,
+     "skeleton_visits": 1,
+     "trace_index": 24
+    },
+    {
+     "handler": "0x2b60cc",
+     "state": "0xd616613fb83f8a6d",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "copy",
+        "src": "x23",
+        "src_off": "0x168",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x0"
+        ],
+        "dep_offs": [
+         "0x1d8"
+        ],
+        "sample": "0x6a"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x35ea0"
+       }
+      },
+      "x0_targets": [
+       "0xca30c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "not_attempted(depends)",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x35ea0",
+        "target": "0xca30c"
+       },
+       {
+        "next_state": "0x35ea0",
+        "target": "0xd0638"
+       },
+       {
+        "next_state": "0xb61849bc116d10b3",
+        "target": "0xcae74"
+       },
+       {
+        "next_state": "0xb61849bc116d10b3",
+        "target": "0xd0638"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x80",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_60",
+       "B_61",
+       "B_74",
+       "B_75",
+       "B_76",
+       "B_77",
+       "B_78",
+       "B_79"
+      ],
+      "selector_conditions": {
+       "B_60": "(let ((a!1 (bvmul #xf7bb37c04ff254fd\n                  (concat (bvnot ((_ extract 63 60) ctx_1d8))\n                          ((_ extract 59 59) ctx_1d8)\n                          (bvnot ((_ extract 58",
+       "B_61": "(let ((a!1 (bvmul #xcd490f5d3c178799\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_74": "(let ((a!1 (bvmul #xd3c204427dda5fbd\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 61) ctx_1d8)\n                          (bvnot ((_ extract 60",
+       "B_75": "(let ((a!1 (bvmul #xe0fafcccbd88c81d\n                  (concat #xe0fafcccbd88c8\n                          ((_ extract 7 5) ctx_1d8)\n                          (bvnot ((_ extract 4 2) ctx_1d8))\n        ",
+       "B_76": "(let ((a!1 (bvmul #xf4f8c4386ae0bbe7\n                  (concat #xf4f8c4386ae0bb\n                          (bvnot ((_ extract 7 5) ctx_1d8))\n                          ((_ extract 4 3) ctx_1d8)\n        ",
+       "B_77": "(let ((a!1 (bvmul #xe54015f87f064269\n                  (concat (bvnot ((_ extract 63 61) ctx_120))\n                          ((_ extract 60 59) ctx_120)\n                          (bvnot ((_ extract 58",
+       "B_78": "(let ((a!1 (bvmul #xdc0ac2381e805cd5\n                  (concat (bvnot ((_ extract 63 62) ctx_120))\n                          ((_ extract 61 61) ctx_120)\n                          (bvnot ((_ extract 60",
+       "B_79": "(let ((a!1 (bvmul #xdab53e332adf3e53\n                  (concat (bvnot ((_ extract 63 62) ctx_120))\n                          ((_ extract 61 61) ctx_120)\n                          (bvnot ((_ extract 60"
+      },
+      "unknown_stores": 11
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x35ea0",
+       "target": "0xca30c",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 2.1,
+     "skeleton_visits": 1,
+     "trace_index": 25
+    },
+    {
+     "handler": "0x1e9b70",
+     "state": "0x4372d653af78654f",
+     "characterization": {
+      "slots": {
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "584": {
+        "reg": "x21",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x31550"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x5e26b663c8e518db"
+       }
+      },
+      "x0_targets": [
+       "0xd7e30"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1c0",
+       "0x1d8",
+       "0x248",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x248": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x5e26b663c8e518db",
+        "target": "0xcaa30"
+       },
+       {
+        "next_state": "0x5e26b663c8e518db",
+        "target": "0xd7e30"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x1c0",
+       "0x1d8",
+       "0x248",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_44",
+       "B_56",
+       "B_57"
+      ],
+      "selector_conditions": {
+       "B_44": "(bvule ((_ extract 55 28) mem_18)\n       (ite B_43\n            ((_ extract 55 28) mem_18)\n            (bvadd #x0000001 ((_ extract 55 28) mem_18))))",
+       "B_56": "(let ((a!1 (bvmul #xe552137dcfa1a61b\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 59) mem_18)\n                          (bvnot ((_ extract 58 5",
+       "B_57": "(let ((a!1 (bvmul #xe552137dcfa1a61b\n                  (concat (bvnot ((_ extract 63 61) mem_18))\n                          ((_ extract 60 59) mem_18)\n                          (bvnot ((_ extract 58 5"
+      },
+      "unknown_stores": 7
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x5e26b663c8e518db",
+       "target": "0xd7e30",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 15,
+      "total": 15,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.2,
+     "skeleton_visits": 1,
+     "trace_index": 26
+    },
+    {
+     "handler": "0x11ea94",
+     "state": "0x5e26b663c8e518db",
+     "characterization": {
+      "slots": {
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x12000001b8"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x4372d653af78654f"
+       }
+      },
+      "x0_targets": [
+       "0xd0638"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x4372d653af78654f",
+        "target": "0xd0638"
+       },
+       {
+        "next_state": "0x4372d653af78654f",
+        "target": "0xd50cc"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom27",
+       "atom28",
+       "atom29"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x4372d653af78654f",
+       "target": "0xd0638",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 40,
+      "total": 40,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 27
+    },
+    {
+     "handler": "0x10c3a8",
+     "state": "0xe766cbf777300d6f",
+     "characterization": {
+      "slots": {
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x0"
+        ],
+        "dep_offs": [
+         "0x1d8"
+        ],
+        "sample": "0x6a"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x4000"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x2aa69dd463af08aa"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcc2ac"
+       }
+      },
+      "x0_targets": [
+       "0xd88e8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": false,
+     "symbolic_error": "Unsupported: pycparser: :596:60: before: :",
+     "z3_slot_status": {},
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x2aa69dd463af08aa",
+        "target": "0xd88e8"
+       },
+       {
+        "next_state": "0x359a9e2433a8825e",
+        "target": "0xd88e8"
+       },
+       {
+        "next_state": "0x5f8bc5edde6f041b",
+        "target": "0xd88e8"
+       },
+       {
+        "next_state": "0x66673ae1b41d6439",
+        "target": "0xd4360"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom11",
+       "atom12",
+       "atom13",
+       "atom14",
+       "atom15",
+       "atom16",
+       "atom17",
+       "atom18",
+       "atom19",
+       "atom20",
+       "atom21",
+       "atom22",
+       "atom25",
+       "atom26",
+       "atom27"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x359a9e2433a8825e",
+       "target": "0xd88e8",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "skipped": "executor_concrete_failed"
+     },
+     "seconds": 0.4,
+     "skeleton_visits": 1,
+     "trace_index": 28
+    },
+    {
+     "handler": "0x1804b4",
+     "state": "0x7e40f9176c9a60ab",
+     "characterization": {
+      "slots": {
+       "288": {
+        "reg": "x22",
+        "kind": "copy",
+        "src": "x0",
+        "src_off": "0x1d8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "copy",
+        "src": "x21",
+        "src_off": "0x248",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x31550"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xed69bf0dede0d518"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xd80a4"
+       }
+      },
+      "x0_targets": [
+       "0xcab4c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x120",
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x120": "conditional_machine_fit",
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xed69bf0dede0d518",
+       "target": "0xcab4c",
+       "target_kind": "call_x8",
+       "count": 1,
+       "evidence": [
+        "z3_target_member"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 40,
+      "total": 40,
+      "per_slot": {
+       "0x80": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.8,
+     "skeleton_visits": 1,
+     "trace_index": 29
+    },
+    {
+     "handler": "0xf00ac",
+     "state": "0xe848eade7eb2425b",
+     "characterization": {
+      "slots": {
+       "472": {
+        "reg": "x0",
+        "kind": "const",
+        "value": "0x1d88"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0xc4950"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xaeff4"
+       }
+      },
+      "x0_targets": [
+       "0xce500"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1d8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x1d8": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xaeff4",
+        "target": "0xce500"
+       },
+       {
+        "next_state": "0xb2dc69db8b5f3579",
+        "target": "0xca210"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom24",
+       "atom25",
+       "atom26",
+       "atom5",
+       "atom6",
+       "atom7"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xaeff4",
+       "target": "0xce500",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 40,
+      "total": 40,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.0,
+     "skeleton_visits": 1,
+     "trace_index": 30
+    },
+    {
+     "handler": "0x257608",
+     "state": "0x1e61b55b7378e099",
+     "characterization": {
+      "slots": {
+       "696": {
+        "reg": "x20",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x552f233a8c25166a"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x35f4c"
+       }
+      },
+      "x0_targets": [
+       "0xd10e0"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x2b8",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x2b8": "not_attempted(frame)",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x35f4c",
+        "target": "0xcb1c8"
+       },
+       {
+        "next_state": "0x35f4c",
+        "target": "0xd10e0"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x1d8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ],
+      "boolean_selectors": [
+       "B_16",
+       "B_17",
+       "B_18"
+      ],
+      "selector_conditions": {
+       "B_16": "(let ((a!1 (bvmul #xcf2d35a00232e155\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_17": "(let ((a!1 (bvmul #xcb84fd64ae2e3d6b\n                  (concat (bvnot ((_ extract 63 62) ctx_1d8))\n                          ((_ extract 61 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_18": "(let ((a!1 (bvmul #xf675b990e20c31eb\n                  (concat (bvnot ((_ extract 63 60) ctx_1d8))\n                          ((_ extract 59 59) ctx_1d8)\n                          (bvnot ((_ extract 58"
+      },
+      "unknown_stores": 0
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x35f4c",
+       "target": "0xd10e0",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 0.5,
+     "skeleton_visits": 1,
+     "trace_index": 31
+    },
+    {
+     "handler": "0x10c3a8",
+     "state": "0x36d8a2cc6ac5f983",
+     "characterization": {
+      "slots": {
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x20",
+        "src_off": "0x2b8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x36134"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcc2ac"
+       }
+      },
+      "x0_targets": [
+       "0xcee88"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1d8",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": false,
+     "symbolic_error": "Unsupported: pycparser: :596:60: before: :",
+     "z3_slot_status": {},
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x36134",
+        "target": "0xc833c"
+       },
+       {
+        "next_state": "0x36134",
+        "target": "0xcee88"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom29",
+       "atom30",
+       "atom31"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x36134",
+       "target": "0xcee88",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "skipped": "executor_concrete_failed"
+     },
+     "seconds": 0.2,
+     "skeleton_visits": 1,
+     "trace_index": 104
+    }
+   ]
+  },
+  "sub_36134": {
+   "stub": "0x36134",
+   "blocks": [
+    {
+     "handler": "0x266344",
+     "state": "0xdaadbaf30776fc87",
+     "characterization": {
+      "slots": {
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xffffffffffffff50"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xce008"
+       }
+      },
+      "x0_targets": [
+       "0xc833c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x310": "proven_all_inputs",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xffffffffffffff50",
+        "target": "0xc833c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x160",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x200",
+       "0x248",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318",
+       "0x40",
+       "0x78",
+       "0x80",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [],
+      "selector_conditions": {},
+      "unknown_stores": 2
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xffffffffffffff50",
+       "target": "0xc833c",
+       "target_kind": "stack_adjust",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 105,
+      "total": 105,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x40": [
+        5,
+        5
+       ],
+       "0x78": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x160": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x1e0": [
+        5,
+        5
+       ],
+       "0x1e8": [
+        5,
+        5
+       ],
+       "0x200": [
+        5,
+        5
+       ],
+       "0x248": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 32.2,
+     "skeleton_visits": 1,
+     "trace_index": 105
+    },
+    {
+     "handler": "0x3d760",
+     "state": "0x6139daf5f987d977",
+     "characterization": {
+      "slots": {
+       "232": {
+        "reg": "x29",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3570"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x12000"
+       },
+       "712": {
+        "reg": "sp_caller",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3520"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x12000"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xd25a4"
+       }
+      },
+      "x0_targets": [
+       "0xc9a64"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe8",
+       "0x2c0",
+       "0x2c8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe8": "not_attempted(frame)",
+      "0x2c0": "conditional_machine_fit",
+      "0x2c8": "not_attempted(frame)",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xd25a4",
+        "target": "0xc9a64"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x1d8",
+       "0x2c0",
+       "0x2c8",
+       "0x2d0",
+       "0x310",
+       "0xe8"
+      ],
+      "boolean_selectors": [
+       "B_24",
+       "B_25",
+       "B_26"
+      ],
+      "selector_conditions": {
+       "B_24": "(let ((a!1 (bvmul #xc084ec0f7c37c9c1\n                  (concat (bvnot ((_ extract 63 62) ctx_1e0))\n                          ((_ extract 61 56) ctx_1e0)\n                          (bvnot ((_ extract 55",
+       "B_25": "(let ((a!1 (bvmul #xd2a5a5f6be5489d3\n                  (concat (bvnot ((_ extract 63 62) ctx_1e0))\n                          ((_ extract 61 61) ctx_1e0)\n                          (bvnot ((_ extract 60",
+       "B_26": "(let ((a!1 (bvmul #xd2a5a5f6be5489d3\n                  (concat (bvnot ((_ extract 63 62) ctx_1e0))\n                          ((_ extract 61 61) ctx_1e0)\n                          (bvnot ((_ extract 60"
+      },
+      "unknown_stores": 6
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xd25a4",
+       "target": "0xc9a64",
+       "target_kind": "intrinsic_or_other",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.7,
+     "skeleton_visits": 1,
+     "trace_index": 106
+    },
+    {
+     "handler": "0x27db90",
+     "state": "0x6f54b19b71fb1acd",
+     "characterization": {
+      "slots": {
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xc9542b5ed1cd4447"
+       },
+       "128": {
+        "reg": "x19",
+        "kind": "const",
+        "value": "0x6be067ffede22c5f"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0xdf374e9255092611"
+       },
+       "272": {
+        "reg": "ctx_110",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "280": {
+        "reg": "ctx_118",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x42892b699a57bc1"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "const",
+        "value": "0xccea46277a0b37fa"
+       },
+       "496": {
+        "reg": "x28",
+        "kind": "const",
+        "value": "0xbcb3117b2c415da1"
+       },
+       "568": {
+        "reg": "ctx_238",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "576": {
+        "reg": "ctx_240",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "584": {
+        "reg": "x21",
+        "kind": "const",
+        "value": "0xa04a269122424079"
+       },
+       "592": {
+        "reg": "x26",
+        "kind": "const",
+        "value": "0xe92fcb9f091daa65"
+       },
+       "688": {
+        "reg": "x27",
+        "kind": "const",
+        "value": "0xc7a70e11b1d5a9f7"
+       },
+       "696": {
+        "reg": "x20",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xa425799aa905d750"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0xce2994e4e565075"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x2ef747ba15d71044"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x1a3348f1092263f1"
+       }
+      },
+      "x0_targets": [
+       "0xd4d50"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x78",
+       "0x80",
+       "0xe0",
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x168",
+       "0x1e0",
+       "0x1e8",
+       "0x1f0",
+       "0x238",
+       "0x240",
+       "0x248",
+       "0x250",
+       "0x2b0",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x78": "not_attempted(frame)",
+      "0x80": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x110": "conditional_machine_fit",
+      "0x118": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x168": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x1f0": "conditional_machine_fit",
+      "0x238": "conditional_machine_fit",
+      "0x240": "conditional_machine_fit",
+      "0x248": "conditional_machine_fit",
+      "0x250": "conditional_machine_fit",
+      "0x2b0": "conditional_machine_fit",
+      "0x2b8": "not_attempted(frame)",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x1a3348f1092263f1",
+        "target": "0xd4d50"
+       },
+       {
+        "next_state": "0xd668914823a0d9dd",
+        "target": "0xcca24"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x160",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x1f0",
+       "0x200",
+       "0x238",
+       "0x240",
+       "0x248",
+       "0x250",
+       "0x2a8",
+       "0x2b0",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x40",
+       "0x78",
+       "0x80",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_7",
+       "B_8"
+      ],
+      "selector_conditions": {
+       "B_7": "(let ((a!1 (bvadd (bvmul #x000000036cf55287\n                         (concat #b00000000000000000000000000000000000000000000000\n                                 ((_ extract 16 0) mem_7)))\n             ",
+       "B_8": "(let ((a!1 (bvadd (bvmul #x000000036cf55287\n                         (concat #b00000000000000000000000000000000000000000000000\n                                 ((_ extract 16 0) mem_7)))\n             "
+      },
+      "unknown_stores": 5
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x1a3348f1092263f1",
+       "target": "0xd4d50",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 2.7,
+     "skeleton_visits": 1,
+     "trace_index": 107
+    },
+    {
+     "handler": "0x266344",
+     "state": "0x1a3348f1092263f1",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "64": {
+        "reg": "x12",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x9c7897f5d15698a7"
+       },
+       "168": {
+        "reg": "x14",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "affine",
+        "C": "0x4f7f25be3dfae07b",
+        "K": "0x0",
+        "src": "x11",
+        "src_off": "0xe0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x7b3c8494fa3766af",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "affine",
+        "C": "0xbc6cb2a1869b872f",
+        "K": "0x0",
+        "src": "x23",
+        "src_off": "0x168",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x20",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "affine",
+        "C": "0xb2381f813d7faa13",
+        "K": "0x0",
+        "src": "x25",
+        "src_off": "0x1e0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "affine",
+        "C": "0x4595edba985d9955",
+        "K": "0x0",
+        "src": "x24",
+        "src_off": "0x1e8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "512": {
+        "reg": "x15",
+        "kind": "const",
+        "value": "0x9b83c5576cf55287"
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0x8ca7a7270f78d685",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0xe2a0b91068a5432b",
+        "K": "0x0",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x36bd8"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xce008"
+       }
+      },
+      "x0_targets": [
+       "0xc8dd8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x40",
+       "0x78",
+       "0xa8",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x200",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x40": "unknown",
+      "0x78": "not_attempted(frame)",
+      "0xa8": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x120": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x168": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x200": "conditional_machine_fit",
+      "0x2a8": "unknown",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x803648207fd9eced",
+       "target": "0xd0b68",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0x36bd8",
+       "target": "0xc8dd8",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 75,
+      "total": 75,
+      "per_slot": {
+       "0x78": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x160": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x1e0": [
+        5,
+        5
+       ],
+       "0x1e8": [
+        5,
+        5
+       ],
+       "0x200": [
+        5,
+        5
+       ],
+       "0x248": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 69.4,
+     "skeleton_visits": 2,
+     "trace_index": 108
+    },
+    {
+     "handler": "0x1dea88",
+     "state": "0x803648207fd9eced",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x757eb5265cd333e0",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "depends",
+        "deps": [
+         "x11",
+         "x27"
+        ],
+        "dep_offs": [
+         "0xe0",
+         "0x2b0"
+        ],
+        "sample": "0x3b049e361a70e711"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "depends",
+        "deps": [
+         "x10",
+         "x27"
+        ],
+        "dep_offs": [
+         "0x148",
+         "0x2b0"
+        ],
+        "sample": "0x550e60c7c46d79e7"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x178cc7ddb12fc7a0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x27",
+         "x9"
+        ],
+        "dep_offs": [
+         "0x2b0",
+         "0x2c0"
+        ],
+        "sample": "0x5a861216d41b65a5"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x27",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x2b0",
+         "0x2d0"
+        ],
+        "sample": "0x72cea295a853ef40"
+       }
+      },
+      "x0_targets": [
+       "0xd0b68"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0xe0",
+       "0x148",
+       "0x1c0",
+       "0x2c0",
+       "0x2d0"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0xe0": "not_attempted(depends)",
+      "0x148": "not_attempted(depends)",
+      "0x1c0": "conditional_machine_fit",
+      "0x2c0": "not_attempted(depends)",
+      "0x2d0": "not_attempted(depends)"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x803648207fd9eced",
+       "target": "0xd0b68",
+       "target_kind": "pad_to_handler",
+       "count": 16724,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0xa18a6d67a5718abd",
+       "target": "0xd4d50",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 30,
+      "total": 30,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x40": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 7.1,
+     "skeleton_visits": 16725,
+     "trace_index": 109
+    },
+    {
+     "handler": "0x266344",
+     "state": "0xa18a6d67a5718abd",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0xaa964bf28c84fd5",
+        "K": "0x0",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "64": {
+        "reg": "x12",
+        "kind": "affine",
+        "C": "0x4d6f8c190a783d87",
+        "K": "0x0",
+        "src": "x12",
+        "src_off": "0x40",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x1a23590cea8d6ee5"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "depends",
+        "deps": [
+         "x11",
+         "x28"
+        ],
+        "dep_offs": [
+         "0xe0",
+         "0x1f0"
+        ],
+        "sample": "0xedaecad2692a5bf2"
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "affine",
+        "C": "0xb02f7df50031a29d",
+        "K": "0x0",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "depends",
+        "deps": [
+         "x10",
+         "x21"
+        ],
+        "dep_offs": [
+         "0x148",
+         "0x248"
+        ],
+        "sample": "0xa577b45f35ed55fc"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "depends",
+        "deps": [
+         "x22",
+         "x23"
+        ],
+        "dep_offs": [
+         "0x120",
+         "0x168"
+        ],
+        "sample": "0xb906b6cdfe0904c4"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x373fce23d0880055",
+        "K": "0x0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "affine",
+        "C": "0xb9ec1d215a74b01b",
+        "K": "0xb9ec1d215a74b01b",
+        "src": "x25",
+        "src_off": "0x1e0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "affine",
+        "C": "0x66752313bd059bfd",
+        "K": "0x0",
+        "src": "x24",
+        "src_off": "0x1e8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x26",
+         "x9"
+        ],
+        "dep_offs": [
+         "0x250",
+         "0x2c0"
+        ],
+        "sample": "0xd670b80d1e85a65e"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x19",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x80",
+         "0x2d0"
+        ],
+        "sample": "0x140bcda8ad802304"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x1a3348f1092263f1"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xce008"
+       }
+      },
+      "x0_targets": [
+       "0xd4d50"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x40",
+       "0x78",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1e0",
+       "0x1e8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x40": "conditional_machine_fit",
+      "0x78": "not_attempted(frame)",
+      "0xe0": "not_attempted(depends)",
+      "0x120": "conditional_machine_fit",
+      "0x148": "not_attempted(depends)",
+      "0x168": "not_attempted(depends)",
+      "0x1c0": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x2c0": "not_attempted(depends)",
+      "0x2d0": "not_attempted(depends)",
+      "0x310": "conditional_machine_fit",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x1a3348f1092263f1",
+       "target": "0xd4d50",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0xd668914823a0d9dd",
+       "target": "0xcca24",
+       "target_kind": "pad_to_bridge",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 105,
+      "total": 105,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0x40": [
+        5,
+        5
+       ],
+       "0x78": [
+        5,
+        5
+       ],
+       "0x80": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x120": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x160": [
+        5,
+        5
+       ],
+       "0x168": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x1e0": [
+        5,
+        5
+       ],
+       "0x1e8": [
+        5,
+        5
+       ],
+       "0x200": [
+        5,
+        5
+       ],
+       "0x248": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 51.7,
+     "skeleton_visits": 2,
+     "trace_index": 16834
+    },
+    {
+     "handler": "0x124120",
+     "state": "0x2967ab6171b1f3ed",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x47e2ed212d24717d",
+        "K": "0x0",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "64": {
+        "reg": "x12",
+        "kind": "affine",
+        "C": "0x34d2afb03af0f837",
+        "K": "0x0",
+        "src": "x12",
+        "src_off": "0x40",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "affine",
+        "C": "0x3c6319a45b1f3b5",
+        "K": "0x0",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0xeb7b3bf91834fcfd",
+        "K": "0x0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xa18a6d67a5718abd"
+       }
+      },
+      "x0_targets": [
+       "0xd4d50"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x40",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x1c0",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": false,
+     "symbolic_error": "no_dump",
+     "z3_slot_status": {},
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x803648207fd9eced",
+        "target": "0xd0b68"
+       },
+       {
+        "next_state": "0xa18a6d67a5718abd",
+        "target": "0xd4d50"
+       }
+      ],
+      "ctx_slots_written": null,
+      "boolean_selectors": [
+       "atom10",
+       "atom3",
+       "atom4"
+      ],
+      "selector_conditions": null,
+      "unknown_stores": null
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xa18a6d67a5718abd",
+       "target": "0xd4d50",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "skipped": "no_dump"
+     },
+     "seconds": 0.0,
+     "skeleton_visits": 1,
+     "trace_index": 16836
+    },
+    {
+     "handler": "0x27db90",
+     "state": "0xbaf855c505c8e947",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x3cbbfa1eb5da4141",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0xa6ae586b9358edf3",
+        "K": "0x0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x19",
+        "src_off": "0x80",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x1"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x1d84",
+        "src": "x19",
+        "src_off": "0x80",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x36548"
+       }
+      },
+      "x0_targets": [
+       "0xcd500"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x36548",
+       "target": "0xcd500",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 2.9,
+     "skeleton_visits": 1,
+     "trace_index": 16838
+    }
+   ]
+  },
+  "sub_36548": {
+   "stub": "0x36548",
+   "blocks": [
+    {
+     "handler": "0x2f9554",
+     "state": "0xb31e50be4d57d617",
+     "characterization": {
+      "slots": {
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xfffffffffffffd50"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcd7e0"
+       }
+      },
+      "x0_targets": [
+       "0xc833c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x310": "proven_all_inputs",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xfffffffffffffd50",
+        "target": "0xc833c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318",
+       "0x40",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_50",
+       "B_51",
+       "B_52"
+      ],
+      "selector_conditions": {
+       "B_50": "(let ((a!1 (bvmul #xd55d6f6cf5c81f87\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60",
+       "B_51": "(let ((a!1 (bvmul #xc391bdeacda2840b\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 58) ctx_2b8)\n                          (bvnot ((_ extract 57",
+       "B_52": "(let ((a!1 (bvmul #xd3378a6eacaf0eb1\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60"
+      },
+      "unknown_stores": 1
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xfffffffffffffd50",
+       "target": "0xc833c",
+       "target_kind": "stack_adjust",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 65,
+      "total": 65,
+      "per_slot": {
+       "0x40": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x110": [
+        5,
+        5
+       ],
+       "0x118": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.8,
+     "skeleton_visits": 1,
+     "trace_index": 16839
+    },
+    {
+     "handler": "0x1cd708",
+     "state": "0x97f525e3de1dce4b",
+     "characterization": {
+      "slots": {
+       "232": {
+        "reg": "x29",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3570"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x12000"
+       },
+       "712": {
+        "reg": "sp_caller",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3320"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x12000"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xc874c"
+       }
+      },
+      "x0_targets": [
+       "0xd434c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe8",
+       "0x2c0",
+       "0x2c8",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe8": "not_attempted(frame)",
+      "0x2c0": "proven_all_inputs",
+      "0x2c8": "not_attempted(frame)",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xc874c",
+        "target": "0xd434c"
+       },
+       {
+        "next_state": "0xd5fce1731f738d2b",
+        "target": "0xd1df8"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x258",
+       "0x2c0",
+       "0x2c8",
+       "0x2d0",
+       "0x310",
+       "0xa8",
+       "0xe0",
+       "0xe8"
+      ],
+      "boolean_selectors": [
+       "B_19",
+       "B_20",
+       "B_21",
+       "B_33",
+       "B_34",
+       "B_35"
+      ],
+      "selector_conditions": {
+       "B_19": "(let ((a!1 (bvmul #xe97d41ae991c2865\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_20": "(let ((a!1 (bvmul #xe97d41ae991c2865\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_21": "(let ((a!1 (bvmul #xe97d41ae991c2865\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 60) ctx_1d8)\n                          (bvnot ((_ extract 59",
+       "B_33": "(let ((a!1 (concat #b00000000000000000000000000000\n                   ((_ extract 31 29)\n                     (bvmul #xbb13efa7 ((_ extract 31 0) ctx_2d0)))))\n      (a!3 (bvnot ((_ extract 31 28)\n    ",
+       "B_34": "(let ((a!1 (bvmul #xe1c331c5f018d915\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 57) ctx_1d8)\n                          (bvnot ((_ extract 56",
+       "B_35": "(let ((a!1 (bvmul #xe6585dad8c65ab7d\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 59) ctx_1d8)\n                          (bvnot ((_ extract 58"
+      },
+      "unknown_stores": 7
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xc874c",
+       "target": "0xd434c",
+       "target_kind": "intrinsic_or_other",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 60,
+      "total": 60,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.9,
+     "skeleton_visits": 1,
+     "trace_index": 16840
+    },
+    {
+     "handler": "0x27771c",
+     "state": "0x92ae169001522577",
+     "characterization": {
+      "slots": {
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x79f9017f92fb0dab"
+       },
+       "128": {
+        "reg": "x19",
+        "kind": "const",
+        "value": "0xb670de75b11d669"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x1e53d740ec259f23"
+       },
+       "272": {
+        "reg": "ctx_110",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "280": {
+        "reg": "ctx_118",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0xa8cf1488a515160f"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "const",
+        "value": "0xf8b9bb0d56c3208e"
+       },
+       "496": {
+        "reg": "x28",
+        "kind": "const",
+        "value": "0xf3b5ad1a158b369"
+       },
+       "568": {
+        "reg": "ctx_238",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "576": {
+        "reg": "ctx_240",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "584": {
+        "reg": "x21",
+        "kind": "const",
+        "value": "0x5ef864524f2c4a9"
+       },
+       "592": {
+        "reg": "x26",
+        "kind": "const",
+        "value": "0x9bfa743a22bc35cf"
+       },
+       "688": {
+        "reg": "x27",
+        "kind": "const",
+        "value": "0x42e525c58fef6c69"
+       },
+       "696": {
+        "reg": "x20",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xa425799aa905d750"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x99fe48587569ccde"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x62353933aaf72466"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xd547b15e4a5356c1"
+       }
+      },
+      "x0_targets": [
+       "0xd505c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x78",
+       "0x80",
+       "0xe0",
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x168",
+       "0x1e0",
+       "0x1e8",
+       "0x1f0",
+       "0x238",
+       "0x240",
+       "0x248",
+       "0x250",
+       "0x2b0",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x78": "not_attempted(frame)",
+      "0x80": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x110": "conditional_machine_fit",
+      "0x118": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x168": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x1f0": "conditional_machine_fit",
+      "0x238": "conditional_machine_fit",
+      "0x240": "conditional_machine_fit",
+      "0x248": "conditional_machine_fit",
+      "0x250": "conditional_machine_fit",
+      "0x2b0": "conditional_machine_fit",
+      "0x2b8": "not_attempted(frame)",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x5a201ee0b4deb02b",
+        "target": "0xd18b4"
+       },
+       {
+        "next_state": "0x5a201ee0b4deb02b",
+        "target": "0xd2234"
+       },
+       {
+        "next_state": "0xd547b15e4a5356c1",
+        "target": "0xd2234"
+       },
+       {
+        "next_state": "0xd547b15e4a5356c1",
+        "target": "0xd505c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x110",
+       "0x118",
+       "0x120",
+       "0x148",
+       "0x160",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x1f0",
+       "0x200",
+       "0x238",
+       "0x240",
+       "0x248",
+       "0x250",
+       "0x2a8",
+       "0x2b0",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x40",
+       "0x78",
+       "0x80",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_180",
+       "B_181",
+       "B_304",
+       "B_305",
+       "B_306"
+      ],
+      "selector_conditions": {
+       "B_180": "(let ((a!1 (bvmul #xfbb25c99f30b6f2d\n                  (concat (bvnot ((_ extract 63 59) ctx_1e0))\n                          ((_ extract 58 58) ctx_1e0)\n                          (bvnot ((_ extract 57",
+       "B_181": "(let ((a!1 (bvmul #xc6d8c11d03098d95\n                  (concat (bvnot ((_ extract 63 62) ctx_1e0))\n                          ((_ extract 61 59) ctx_1e0)\n                          (bvnot ((_ extract 58",
+       "B_304": "(let ((a!1 ((_ extract 43 20)\n             (bvmul #x000000000006f099\n                    (concat #x00000000000 ((_ extract 19 0) mem_7)))))\n      (a!2 ((_ extract 43 20)\n             (bvmul #x00000000",
+       "B_305": "(let ((a!1 ((_ extract 43 20)\n             (bvmul #x000000000006f099\n                    (concat #x00000000000 ((_ extract 19 0) mem_7)))))\n      (a!2 ((_ extract 43 20)\n             (bvmul #x00000000",
+       "B_306": "(let ((a!1 ((_ extract 43 20)\n             (bvmul #x000000000006f099\n                    (concat #x00000000000 ((_ extract 19 0) mem_7)))))\n      (a!2 ((_ extract 43 20)\n             (bvmul #x00000000"
+      },
+      "unknown_stores": 4
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xd547b15e4a5356c1",
+       "target": "0xd505c",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 15.7,
+     "skeleton_visits": 1,
+     "trace_index": 16841
+    },
+    {
+     "handler": "0x27771c",
+     "state": "0xd547b15e4a5356c1",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "64": {
+        "reg": "x12",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x420c5c0c58162bf3"
+       },
+       "168": {
+        "reg": "x14",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "affine",
+        "C": "0xab7012b928b43a71",
+        "K": "0x0",
+        "src": "x11",
+        "src_off": "0xe0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x721be309bff9a31",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "affine",
+        "C": "0x8e16e7eb78545eb",
+        "K": "0x0",
+        "src": "x23",
+        "src_off": "0x168",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x40",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "affine",
+        "C": "0x61050838af590089",
+        "K": "0x0",
+        "src": "x25",
+        "src_off": "0x1e0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "affine",
+        "C": "0xcb2563b1fb791977",
+        "K": "0x0",
+        "src": "x24",
+        "src_off": "0x1e8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "512": {
+        "reg": "x15",
+        "kind": "const",
+        "value": "0x79298c6f09973729"
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0x7ffe501fd510fe23",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x291ea00bd47e8ac3",
+        "K": "0x0",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x36c9c"
+       }
+      },
+      "x0_targets": [
+       "0xd0cb4"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x40",
+       "0x78",
+       "0xa8",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x200",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0x40": "conditional_machine_fit",
+      "0x78": "not_attempted(frame)",
+      "0xa8": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x120": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x168": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x200": "conditional_machine_fit",
+      "0x2a8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xb416da34ba7e4dad",
+       "target": "0xd5d78",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0x36c9c",
+       "target": "0xd0cb4",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 16.5,
+     "skeleton_visits": 2,
+     "trace_index": 16842
+    },
+    {
+     "handler": "0x295090",
+     "state": "0xb416da34ba7e4dad",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x3df8878f41a535e0",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "depends",
+        "deps": [
+         "x19",
+         "x11"
+        ],
+        "dep_offs": [
+         "0x80",
+         "0xe0"
+        ],
+        "sample": "0x49ffaf388fd797f4"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "depends",
+        "deps": [
+         "x19",
+         "x10"
+        ],
+        "dep_offs": [
+         "0x80",
+         "0x148"
+        ],
+        "sample": "0xa9d84f7fceb770d6"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xcb677b442df5e8a0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x19",
+         "x9"
+        ],
+        "dep_offs": [
+         "0x80",
+         "0x2c0"
+        ],
+        "sample": "0x2b11813262bd60fc"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x19",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x80",
+         "0x2d0"
+        ],
+        "sample": "0x2c307c0a83456d56"
+       }
+      },
+      "x0_targets": [
+       "0xd5d78"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0xe0",
+       "0x148",
+       "0x1c0",
+       "0x2c0",
+       "0x2d0"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0xe0": "not_attempted(depends)",
+      "0x148": "not_attempted(depends)",
+      "0x1c0": "conditional_machine_fit",
+      "0x2c0": "not_attempted(depends)",
+      "0x2d0": "not_attempted(depends)"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xb416da34ba7e4dad",
+       "target": "0xd5d78",
+       "target_kind": "pad_to_handler",
+       "count": 16724,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0xd41083efda4e26fb",
+       "target": "0xd18b4",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "skipped": "executor_concrete_failed"
+     },
+     "seconds": 2.9,
+     "skeleton_visits": 16725,
+     "trace_index": 16843
+    },
+    {
+     "handler": "0x1f9094",
+     "state": "0xd41083efda4e26fb",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x4aabd6f354a7a559",
+        "K": "0x0",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0x628f7623b007af6e"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "depends",
+        "deps": [
+         "x11",
+         "x21"
+        ],
+        "dep_offs": [
+         "0xe0",
+         "0x248"
+        ],
+        "sample": "0x1cd061db4d2a7a2b"
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "affine",
+        "C": "0xba7dba15d109843d",
+        "K": "0x0",
+        "src": "x22",
+        "src_off": "0x120",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "depends",
+        "deps": [
+         "x10",
+         "x26"
+        ],
+        "dep_offs": [
+         "0x148",
+         "0x250"
+        ],
+        "sample": "0x678ae6b9cc6b55f3"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "depends",
+        "deps": [
+         "x22",
+         "x23"
+        ],
+        "dep_offs": [
+         "0x120",
+         "0x168"
+        ],
+        "sample": "0xd292fbc84fcbc8f4"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0xd1948a8212894ff5",
+        "K": "0x0",
+        "src": "x1",
+        "src_off": "0x1c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "affine",
+        "C": "0x6dc214f783f075b9",
+        "K": "0x6dc214f783f075b9",
+        "src": "x25",
+        "src_off": "0x1e0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "affine",
+        "C": "0x7c5cdd86ab619047",
+        "K": "0x0",
+        "src": "x24",
+        "src_off": "0x1e8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x27",
+         "x9"
+        ],
+        "dep_offs": [
+         "0x2b0",
+         "0x2c0"
+        ],
+        "sample": "0x833a5b93a08256e1"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x28",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x1f0",
+         "0x2d0"
+        ],
+        "sample": "0x1b433a4cec5e839c"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xd547b15e4a5356c1"
+       }
+      },
+      "x0_targets": [
+       "0xd505c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x78",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1e0",
+       "0x1e8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "no_symbolic_store",
+      "0x78": "no_symbolic_store",
+      "0xe0": "not_attempted(depends)",
+      "0x120": "no_symbolic_store",
+      "0x148": "no_symbolic_store",
+      "0x168": "no_symbolic_store",
+      "0x1c0": "no_symbolic_store",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x2c0": "no_symbolic_store",
+      "0x2d0": "no_symbolic_store",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xd547b15e4a5356c1",
+       "target": "0xd505c",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0x5a201ee0b4deb02b",
+       "target": "0xd18b4",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 34.7,
+     "skeleton_visits": 2,
+     "trace_index": 33568
+    },
+    {
+     "handler": "0x1f9094",
+     "state": "0x5a201ee0b4deb02b",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "depends",
+        "deps": [
+         "x29"
+        ],
+        "dep_offs": [
+         "0xe8"
+        ],
+        "sample": "0xc3f"
+       },
+       "64": {
+        "reg": "x12",
+        "kind": "affine",
+        "C": "0xcbec8f65ae08c44d",
+        "K": "0x0",
+        "src": "x12",
+        "src_off": "0x40",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "120": {
+        "reg": "x17",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xb980fc0dc466704b"
+       },
+       "168": {
+        "reg": "x14",
+        "kind": "affine",
+        "C": "0xac99da8cfe8a30eb",
+        "K": "0x0",
+        "src": "x14",
+        "src_off": "0xa8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x79298c6f09973729"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x92f4a18"
+       },
+       "352": {
+        "reg": "x16",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xe3f95df6f6b9f992"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "affine",
+        "C": "0xee4f5765ad4ba21b",
+        "K": "0x0",
+        "src": "x23",
+        "src_off": "0x168",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "depends",
+        "deps": [
+         "x9",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x2c0",
+         "0x2d0"
+        ],
+        "sample": "0xfdff33d366c2e3be"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x29",
+        "src_off": "0xe8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "480": {
+        "reg": "x25",
+        "kind": "affine",
+        "C": "0xc6fb0a120e8f0fb5",
+        "K": "0x0",
+        "src": "x25",
+        "src_off": "0x1e0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "488": {
+        "reg": "x24",
+        "kind": "affine",
+        "C": "0x95d95f1bcddefdc7",
+        "K": "0x0",
+        "src": "x24",
+        "src_off": "0x1e8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "512": {
+        "reg": "x15",
+        "kind": "affine",
+        "C": "0x3d9c187e211e2bcd",
+        "K": "0x0",
+        "src": "x15",
+        "src_off": "0x200",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "592": {
+        "reg": "x26",
+        "kind": "affine",
+        "C": "0x75f9b7cafadd9c9b",
+        "K": "0x0",
+        "src": "x26",
+        "src_off": "0x250",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "affine",
+        "C": "0x2a37bc358646693f",
+        "K": "0x0",
+        "src": "x13",
+        "src_off": "0x2a8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x1000"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x29"
+        ],
+        "dep_offs": [
+         "0xe8"
+        ],
+        "sample": "0x3c1"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb4a60"
+       }
+      },
+      "x0_targets": [
+       "0xcb2cc"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0x40",
+       "0x78",
+       "0xa8",
+       "0xe0",
+       "0x148",
+       "0x160",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x200",
+       "0x250",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "no_symbolic_store",
+      "0x40": "no_symbolic_store",
+      "0x78": "no_symbolic_store",
+      "0xa8": "no_symbolic_store",
+      "0xe0": "conditional_machine_fit",
+      "0x148": "no_symbolic_store",
+      "0x160": "no_symbolic_store",
+      "0x168": "no_symbolic_store",
+      "0x1c0": "no_symbolic_store",
+      "0x1d8": "conditional_machine_fit",
+      "0x1e0": "conditional_machine_fit",
+      "0x1e8": "conditional_machine_fit",
+      "0x200": "no_symbolic_store",
+      "0x250": "no_symbolic_store",
+      "0x2a8": "no_symbolic_store",
+      "0x2c0": "no_symbolic_store",
+      "0x2d0": "no_symbolic_store",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0xff12ac31d448a247",
+       "target": "0xd866c",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 35.0,
+     "skeleton_visits": 1,
+     "trace_index": 33571
+    },
+    {
+     "handler": "0x2f9554",
+     "state": "0xff12ac31d448a247",
+     "characterization": {
+      "slots": {
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0xb737e37b9336ee6d",
+        "K": "0x0",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x18",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0x3cac5ffc11bfd185",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x71"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "affine",
+        "C": "0x0",
+        "K": "0x218c58cd0ea0ed89",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcd7e0"
+       }
+      },
+      "x0_targets": [
+       "0xcfb98"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x148": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x218c58cd0ea0ed89",
+       "target": "0xcfb98",
+       "target_kind": "syscall_x8",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 65,
+      "total": 65,
+      "per_slot": {
+       "0x40": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x110": [
+        5,
+        5
+       ],
+       "0x118": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.1,
+     "skeleton_visits": 1,
+     "trace_index": 33572
+    },
+    {
+     "handler": "0x1f9094",
+     "state": "0x8df16e322b1a3b93",
+     "characterization": {
+      "slots": {
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x4895fb622544e883"
+       }
+      },
+      "x0_targets": [
+       "0xd4818"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xc8550",
+        "target": "0xc9178"
+       },
+       {
+        "next_state": "0x4895fb622544e883",
+        "target": "0xd4818"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x160",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x1e0",
+       "0x1e8",
+       "0x200",
+       "0x250",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x40",
+       "0x78",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_456",
+       "B_594",
+       "B_595",
+       "B_596",
+       "B_612"
+      ],
+      "selector_conditions": {
+       "B_456": "(let ((a!1 (ite B_364\n                (ite B_345 #b0000000000 (concat #b00 (ite B_344 #x01 #x00)))\n                #b0000000001))\n      (a!2 (ite (or (not B_313) (and (not B_311) B_308))\n             ",
+       "B_594": "(let ((a!1 (bvmul #xfd94bed16d022361\n                  (concat #xfd94bed1\n                          ((_ extract 31 31) ctx_1d8)\n                          (bvnot ((_ extract 30 29) ctx_1d8))\n          ",
+       "B_595": "(let ((a!1 (bvmul #xd15bd700dc624c0d\n                  (concat #xd15bd700\n                          (bvnot ((_ extract 31 30) ctx_1d8))\n                          ((_ extract 29 29) ctx_1d8)\n          ",
+       "B_596": "(let ((a!1 (bvmul #xcbab02962f33b701\n                  (concat #xcbab0296\n                          ((_ extract 31 30) ctx_1d8)\n                          (bvnot ((_ extract 29 29) ctx_1d8))\n          ",
+       "B_612": "(let ((a!1 (bvnot ((_ extract 31 31)\n                    (bvmul #xad4ba21b ((_ extract 31 0) ctx_168))))))\n(let ((a!2 (concat a!1\n                   a!1\n                   a!1\n                   a!1\n "
+      },
+      "unknown_stores": 5
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xc8550",
+       "target": "0xc9178",
+       "target_kind": "intrinsic_or_other",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 26.4,
+     "skeleton_visits": 1,
+     "trace_index": 33573
+    },
+    {
+     "handler": "0x295090",
+     "state": "0x5481cf614b8b57f3",
+     "characterization": {
+      "slots": {
+       "64": {
+        "reg": "x12",
+        "kind": "depends",
+        "deps": [
+         "sp_caller"
+        ],
+        "dep_offs": [
+         "0x2c8"
+        ],
+        "sample": "0x34d11d2425bf4d82"
+       },
+       "128": {
+        "reg": "x19",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x28",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x2f5a62b"
+       },
+       "288": {
+        "reg": "x22",
+        "kind": "depends",
+        "deps": [
+         "sp_caller"
+        ],
+        "dep_offs": [
+         "0x2c8"
+        ],
+        "sample": "0x88f7b82a"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x10"
+       },
+       "360": {
+        "reg": "x23",
+        "kind": "depends",
+        "deps": [
+         "sp_caller"
+        ],
+        "dep_offs": [
+         "0x2c8"
+        ],
+        "sample": "0x94ce50d6"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "584": {
+        "reg": "x21",
+        "kind": "depends",
+        "deps": [
+         "sp_caller"
+        ],
+        "dep_offs": [
+         "0x2c8"
+        ],
+        "sample": "0x9ab99d2c"
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "696": {
+        "reg": "x20",
+        "kind": "frame",
+        "note": "control-flow-flattening save-frame / sp bookkeeping",
+        "sample": "0xd344749096fd3610"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xb4a70"
+       }
+      },
+      "x0_targets": [
+       "0xd8824"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x40",
+       "0x80",
+       "0xe0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1d8",
+       "0x248",
+       "0x2a8",
+       "0x2b8",
+       "0x2c0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x40": "not_attempted(depends)",
+      "0x80": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x120": "not_attempted(depends)",
+      "0x148": "conditional_machine_fit",
+      "0x168": "not_attempted(depends)",
+      "0x1d8": "conditional_machine_fit",
+      "0x248": "not_attempted(depends)",
+      "0x2a8": "conditional_machine_fit",
+      "0x2b8": "not_attempted(frame)",
+      "0x2c0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0xb4a70",
+        "target": "0xd1dd0"
+       },
+       {
+        "next_state": "0xb4a70",
+        "target": "0xd8824"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x0",
+       "0x120",
+       "0x148",
+       "0x168",
+       "0x1c0",
+       "0x1d8",
+       "0x248",
+       "0x2a8",
+       "0x2b8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x40",
+       "0x80",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_3",
+       "B_6"
+      ],
+      "selector_conditions": {
+       "B_3": "(let ((a!1 (bvmul #xfa0f0897f3ec3223\n                  (concat (bvnot ((_ extract 63 59) ctx_f0))\n                          ((_ extract 58 58) ctx_f0)\n                          (bvnot ((_ extract 57 5",
+       "B_6": "(let ((a!1 (bvmul #xd2a32dc6d48ca8cb\n                  (concat (bvnot ((_ extract 63 62) ctx_f0))\n                          ((_ extract 61 61) ctx_f0)\n                          (bvnot ((_ extract 60 6"
+      },
+      "unknown_stores": 5
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0xb4a70",
+       "target": "0xd8824",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "skipped": "executor_concrete_failed"
+     },
+     "seconds": 2.8,
+     "skeleton_visits": 1,
+     "trace_index": 33574
+    },
+    {
+     "handler": "0x20d8a8",
+     "state": "0x79bb6db8e7c03e2d",
+     "characterization": {
+      "slots": {
+       "64": {
+        "reg": "x12",
+        "kind": "depends",
+        "deps": [
+         "x0"
+        ],
+        "dep_offs": [
+         "0x1d8"
+        ],
+        "sample": "0x8066c94dd30b3433"
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x20819cae9589b75c"
+       },
+       "272": {
+        "reg": "ctx_110",
+        "kind": "const",
+        "value": "0x94856b60eeda799e"
+       },
+       "280": {
+        "reg": "ctx_118",
+        "kind": "const",
+        "value": "0xf7d14ecc0029ee5d"
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "const",
+        "value": "0x5b3b59f4a56566d4"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x22",
+         "x23",
+         "x0",
+         "x21"
+        ],
+        "dep_offs": [
+         "0x120",
+         "0x168",
+         "0x1d8",
+         "0x248"
+        ],
+        "sample": "0xa2de953eb47350d"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0xc23982ff856db329"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xc01d0a2b87548585"
+       },
+       "800": {
+        "reg": "cont2",
+        "kind": "const",
+        "value": "0x750212d55c98ab29"
+       }
+      },
+      "x0_targets": [
+       "0xd866c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x40",
+       "0xe0",
+       "0x110",
+       "0x118",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318",
+       "0x320"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x40": "not_attempted(depends)",
+      "0xe0": "conditional_machine_fit",
+      "0x110": "conditional_machine_fit",
+      "0x118": "conditional_machine_fit",
+      "0x2a8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "not_attempted(depends)",
+      "0x310": "conditional_machine_fit",
+      "0x318": "no_symbolic_store",
+      "0x320": "no_symbolic_store"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x33e131407a733b49",
+        "target": "0xd1cf0"
+       },
+       {
+        "next_state": "0xc23982ff856db329",
+        "target": "0xd866c"
+       },
+       {
+        "next_state": "0xee07a8e65cad2c65",
+        "target": "0xd4818"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x160",
+       "0x1d8",
+       "0x200",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318",
+       "0x320",
+       "0x40",
+       "0x78",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_142",
+       "B_143",
+       "B_144",
+       "B_150",
+       "B_153",
+       "B_154",
+       "B_155",
+       "B_176",
+       "B_177",
+       "B_178",
+       "B_38",
+       "B_39",
+       "ctx_148"
+      ],
+      "selector_conditions": {
+       "B_38": "(let ((a!1 (bvmul #xe8fb9da231a24467\n                  (concat (bvnot ((_ extract 63 61) mem_6))\n                          ((_ extract 60 60) mem_6)\n                          (bvnot ((_ extract 59 59)",
+       "B_39": "(let ((a!1 (bvmul #xcb7a2774aca65d7b\n                  (concat (bvnot ((_ extract 63 62) mem_6))\n                          ((_ extract 61 60) mem_6)\n                          (bvnot ((_ extract 59 59)",
+       "B_142": "(let ((a!1 (bvmul #xe7bf061ab50b183f\n                  (concat (bvnot ((_ extract 63 61) ctx_168))\n                          ((_ extract 60 59) ctx_168)\n                          (bvnot ((_ extract 58",
+       "B_143": "(let ((a!1 (bvmul #xdffb9ada5affe26f\n                  (concat (bvnot ((_ extract 63 62) ctx_168))\n                          ((_ extract 61 61) ctx_168)\n                          (bvnot ((_ extract 60",
+       "B_144": "(let ((a!1 (bvmul #xd0db60b5d6b333dd\n                  (concat (bvnot ((_ extract 63 62) ctx_168))\n                          ((_ extract 61 61) ctx_168)\n                          (bvnot ((_ extract 60",
+       "B_150": "(let ((a!1 (bvmul #xcb7a2774aca65d7b\n                  (concat (bvnot ((_ extract 63 62) mem_6))\n                          ((_ extract 61 60) mem_6)\n                          (bvnot ((_ extract 59 59)",
+       "B_153": "(let ((a!1 (bvmul #xdc900a0d09db49ff\n                  (concat (bvnot ((_ extract 63 62) ctx_1e8))\n                          ((_ extract 61 61) ctx_1e8)\n                          (bvnot ((_ extract 60",
+       "B_154": "(let ((a!1 (bvmul #xe8779e08211858c9\n                  (concat (bvnot ((_ extract 63 61) ctx_1e8))\n                          ((_ extract 60 60) ctx_1e8)\n                          (bvnot ((_ extract 59",
+       "B_155": "(let ((a!1 (bvmul #xe8779e08211858c9\n                  (concat (bvnot ((_ extract 63 61) ctx_1e8))\n                          ((_ extract 60 60) ctx_1e8)\n                          (bvnot ((_ extract 59",
+       "B_176": "(let ((a!1 (bvadd #x00000001\n                  (concat #b000000000000000000000000000000\n                          ((_ extract 63 62) (bvmul #xaee758646661f7f7 ctx_148))))))\n  (ite B_152\n       (= ((_ ",
+       "B_177": "(= ((_ extract 63 63) (bvmul #xaee758646661f7f7 ctx_148)) #b0)",
+       "B_178": "(let ((a!1 (bvadd #x00000001\n                  (concat #b000000000000000000000000000000\n                          ((_ extract 63 62) (bvmul #xaee758646661f7f7 ctx_148))))))\n  (ite B_152\n       (= ((_ "
+      },
+      "unknown_stores": 6
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x33e131407a733b49",
+       "target": "0xd1cf0",
+       "target_kind": "pad_to_bridge",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 3.7,
+     "skeleton_visits": 1,
+     "trace_index": 33575
+    },
+    {
+     "handler": "0x2f9554",
+     "state": "0xc23982ff856db329",
+     "characterization": {
+      "slots": {
+       "64": {
+        "reg": "x12",
+        "kind": "affine",
+        "C": "0x0",
+        "K": "0x8d382e0b",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "168": {
+        "reg": "x14",
+        "kind": "copy",
+        "src": "x14",
+        "src_off": "0xa8",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "depends",
+        "deps": [
+         "x11",
+         "sp_caller"
+        ],
+        "dep_offs": [
+         "0xe0",
+         "0x2c8"
+        ],
+        "sample": "0x646d129fc0f9569c"
+       },
+       "272": {
+        "reg": "ctx_110",
+        "kind": "affine",
+        "C": "0x4aef3571a4fb2c01",
+        "K": "0x0",
+        "src": "ctx_110",
+        "src_off": "0x110",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "280": {
+        "reg": "ctx_118",
+        "kind": "depends",
+        "deps": [
+         "ctx_110",
+         "ctx_118"
+        ],
+        "dep_offs": [
+         "0x110",
+         "0x118"
+        ],
+        "sample": "0x5bc37a9a58101b51"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "depends",
+        "deps": [
+         "x11"
+        ],
+        "dep_offs": [
+         "0xe0"
+        ],
+        "sample": "0x45596cd09d81755c"
+       },
+       "680": {
+        "reg": "x13",
+        "kind": "affine",
+        "C": "0x0",
+        "K": "0x957163f7",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "affine",
+        "C": "0x24feb8d495409159",
+        "K": "0x0",
+        "src": "x9",
+        "src_off": "0x2c0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "affine",
+        "C": "0x803bee9ccacbe50d",
+        "K": "0x0",
+        "src": "x8",
+        "src_off": "0x2d0",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "784": {
+        "reg": "state",
+        "kind": "affine",
+        "C": "0x0",
+        "K": "0x218c58cd0ea0ed89",
+        "src": "x2",
+        "src_off": "0x0",
+        "holdout_ok": false,
+        "holdout_n": 6
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcd7e0"
+       }
+      },
+      "x0_targets": [
+       "0xd03e0",
+       "0xd1df8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x40",
+       "0xa8",
+       "0xe0",
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x40": "conditional_machine_fit",
+      "0xa8": "proven_all_inputs",
+      "0xe0": "not_attempted(depends)",
+      "0x110": "conditional_machine_fit",
+      "0x118": "not_attempted(depends)",
+      "0x148": "not_attempted(depends)",
+      "0x2a8": "conditional_machine_fit",
+      "0x2c0": "conditional_machine_fit",
+      "0x2d0": "conditional_machine_fit",
+      "0x310": "conditional_machine_fit",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x218c58cd0ea0ed89",
+       "target": "0xd1df8",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 65,
+      "total": 65,
+      "per_slot": {
+       "0x40": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x110": [
+        5,
+        5
+       ],
+       "0x118": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 2.0,
+     "skeleton_visits": 1,
+     "trace_index": 33576
+    },
+    {
+     "handler": "0x20d8a8",
+     "state": "0x218c58cd0ea0ed89",
+     "characterization": {
+      "slots": {
+       "224": {
+        "reg": "x11",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xab54b18afe316a2b",
+        "src": "x11",
+        "src_off": "0xe0",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0xa53e8273fd5ff9c7",
+        "src": "x10",
+        "src_off": "0x148",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x12",
+         "x13",
+         "x8"
+        ],
+        "dep_offs": [
+         "0x40",
+         "0x2a8",
+         "0x2d0"
+        ],
+        "sample": "0xf28334b5d6618a11"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xc01d0a2b87548585"
+       },
+       "800": {
+        "reg": "cont2",
+        "kind": "const",
+        "value": "0x750212d55c98ab29"
+       }
+      },
+      "x0_targets": [
+       "0xd1df8"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0xe0",
+       "0x148",
+       "0x2d0",
+       "0x318",
+       "0x320"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0xe0": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x2d0": "not_attempted(depends)",
+      "0x318": "no_symbolic_store",
+      "0x320": "no_symbolic_store"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x218c58cd0ea0ed89",
+       "target": "0xd1df8",
+       "target_kind": "pad_to_handler",
+       "count": 11,
+       "evidence": [
+        "synthetic_only"
+       ]
+      },
+      {
+       "next_state": "0xbe8600ba1a6aa0b9",
+       "target": "0xd03e0",
+       "target_kind": "pad_to_handler",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 0,
+      "total": 0,
+      "per_slot": {}
+     },
+     "seconds": 3.2,
+     "skeleton_visits": 12,
+     "trace_index": 33577
+    },
+    {
+     "handler": "0x1cd708",
+     "state": "0xbe8600ba1a6aa0b9",
+     "characterization": {
+      "slots": {
+       "0": {
+        "reg": "x2",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x40",
+        "src": "sp_caller",
+        "src_off": "0x2c8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "168": {
+        "reg": "x14",
+        "kind": "affine",
+        "C": "0x62c76dc90cfda01",
+        "K": "0x0",
+        "src": "x14",
+        "src_off": "0xa8",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "224": {
+        "reg": "x11",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "328": {
+        "reg": "x10",
+        "kind": "const",
+        "value": "0x0"
+       },
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x4201bddc"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "copy",
+        "src": "x26",
+        "src_off": "0x250",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "600": {
+        "reg": "x3",
+        "kind": "const",
+        "value": "0x40"
+       },
+       "704": {
+        "reg": "x9",
+        "kind": "depends",
+        "deps": [
+         "x9"
+        ],
+        "dep_offs": [
+         "0x2c0"
+        ],
+        "sample": "0xe5214606"
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "depends",
+        "deps": [
+         "x8"
+        ],
+        "dep_offs": [
+         "0x2d0"
+        ],
+        "sample": "0xc8f75dac"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x499f0"
+       }
+      },
+      "x0_targets": [
+       "0xd1dd0"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x0",
+       "0xa8",
+       "0xe0",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x258",
+       "0x2c0",
+       "0x2d0",
+       "0x310"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x0": "conditional_machine_fit",
+      "0xa8": "conditional_machine_fit",
+      "0xe0": "conditional_machine_fit",
+      "0x148": "conditional_machine_fit",
+      "0x1c0": "conditional_machine_fit",
+      "0x1d8": "conditional_machine_fit",
+      "0x258": "conditional_machine_fit",
+      "0x2c0": "not_attempted(depends)",
+      "0x2d0": "not_attempted(depends)",
+      "0x310": "conditional_machine_fit"
+     },
+     "proven_exits": null,
+     "skeleton_exits": [
+      {
+       "next_state": "0x499f0",
+       "target": "0xd1dd0",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 40,
+      "total": 40,
+      "per_slot": {
+       "0x0": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe8": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x258": [
+        5,
+        5
+       ],
+       "0x2c8": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 1.4,
+     "skeleton_visits": 1,
+     "trace_index": 33589
+    },
+    {
+     "handler": "0x2f9554",
+     "state": "0x243f511b4858020b",
+     "characterization": {
+      "slots": {
+       "448": {
+        "reg": "x1",
+        "kind": "const",
+        "value": "0x4201bddc"
+       },
+       "472": {
+        "reg": "x0",
+        "kind": "affine",
+        "C": "0x1",
+        "K": "0x1a78",
+        "src": "x26",
+        "src_off": "0x250",
+        "holdout_ok": true,
+        "holdout_n": 6
+       },
+       "720": {
+        "reg": "x8",
+        "kind": "const",
+        "value": "0x1a78"
+       },
+       "784": {
+        "reg": "state",
+        "kind": "const",
+        "value": "0x52810"
+       },
+       "792": {
+        "reg": "cont1",
+        "kind": "const",
+        "value": "0xcd7e0"
+       }
+      },
+      "x0_targets": [
+       "0xd408c"
+      ],
+      "n_runs": 14,
+      "fails": [],
+      "changed": [
+       "0x1c0",
+       "0x1d8",
+       "0x2d0",
+       "0x310",
+       "0x318"
+      ]
+     },
+     "symbolic_ok": true,
+     "symbolic_error": null,
+     "z3_slot_status": {
+      "0x1c0": "proven_all_inputs",
+      "0x1d8": "proven_all_inputs",
+      "0x2d0": "proven_all_inputs",
+      "0x310": "proven_all_inputs",
+      "0x318": "proven_all_inputs"
+     },
+     "proven_exits": {
+      "transitions": [
+       {
+        "next_state": "0x52810",
+        "target": "0xd3cf4"
+       },
+       {
+        "next_state": "0x52810",
+        "target": "0xd408c"
+       }
+      ],
+      "ctx_slots_written": [
+       "0x110",
+       "0x118",
+       "0x148",
+       "0x1c0",
+       "0x1d8",
+       "0x2a8",
+       "0x2c0",
+       "0x2d0",
+       "0x310",
+       "0x318",
+       "0x40",
+       "0xa8",
+       "0xe0"
+      ],
+      "boolean_selectors": [
+       "B_50",
+       "B_51",
+       "B_52"
+      ],
+      "selector_conditions": {
+       "B_50": "(let ((a!1 (bvmul #xd55d6f6cf5c81f87\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60",
+       "B_51": "(let ((a!1 (bvmul #xc391bdeacda2840b\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 58) ctx_2b8)\n                          (bvnot ((_ extract 57",
+       "B_52": "(let ((a!1 (bvmul #xd3378a6eacaf0eb1\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60"
+      },
+      "unknown_stores": 1
+     },
+     "skeleton_exits": [
+      {
+       "next_state": "0x52810",
+       "target": "0xd408c",
+       "target_kind": "call_state_target",
+       "count": 1,
+       "evidence": [
+        "synthetic_only"
+       ]
+      }
+     ],
+     "validation": {
+      "match": 65,
+      "total": 65,
+      "per_slot": {
+       "0x40": [
+        5,
+        5
+       ],
+       "0xa8": [
+        5,
+        5
+       ],
+       "0xe0": [
+        5,
+        5
+       ],
+       "0x110": [
+        5,
+        5
+       ],
+       "0x118": [
+        5,
+        5
+       ],
+       "0x148": [
+        5,
+        5
+       ],
+       "0x1c0": [
+        5,
+        5
+       ],
+       "0x1d8": [
+        5,
+        5
+       ],
+       "0x2a8": [
+        5,
+        5
+       ],
+       "0x2c0": [
+        5,
+        5
+       ],
+       "0x2d0": [
+        5,
+        5
+       ],
+       "0x310": [
+        5,
+        5
+       ],
+       "0x318": [
+        5,
+        5
+       ]
+      }
+     },
+     "seconds": 0.8,
+     "skeleton_visits": 1,
+     "trace_index": 33630
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1114 @@
+{
+ "observations": {
+  "0x45bd4": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x70ffdd0",
+     "0x80000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x70ffdd0",
+     "0x80000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/proc/self/smaps"
+   ]
+  },
+  "0x45d20": {
+   "number": 63,
+   "args_samples": [
+    [
+     "0x3",
+     "0x70ffdd0",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x70ffdd0",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x70ffdd0",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0x46254": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x70ffdd0",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x70ffdd0",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0x6e414": {
+   "number": 113,
+   "args_samples": [
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0x6e464": {
+   "number": 113,
+   "args_samples": [
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0x6e494": {
+   "number": 113,
+   "args_samples": [
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ],
+    [
+     "0x0",
+     "0x7101b38",
+     "0x1",
+     "0x7101cd0",
+     "0x40",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xc8614": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/sbin/.magisk"
+   ]
+  },
+  "0xc8704": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/proc/self/mountinfo"
+   ]
+  },
+  "0xc8a0c": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:object_r:magisk_log_file:s0"
+   ]
+  },
+  "0xc8d64": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:object_r:magisk_file:s0"
+   ]
+  },
+  "0xc9718": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/debug_ramdisk/.magisk"
+   ]
+  },
+  "0xca7b8": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7508000",
+     "0xffff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7508000",
+     "0xffff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xcac68": {
+   "number": 63,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7500000",
+     "0x7fff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x75000c3",
+     "0x7f3c",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7500000",
+     "0x7fff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xcaef8": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/system/build.prop"
+   ]
+  },
+  "0xcb900": {
+   "number": 64,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x1d",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:object_r:magisk_log_file:s0"
+   ]
+  },
+  "0xcb9cc": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/data/adb/magisk"
+   ]
+  },
+  "0xcbf88": {
+   "number": 64,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:r:magisk:s0"
+   ]
+  },
+  "0xce444": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/debug_ramdisk/.magisk/device/socket"
+   ]
+  },
+  "0xd05c8": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  "0xd0870": {
+   "number": 63,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7508000",
+     "0xffff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7508000",
+     "0xffff",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xd1650": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7102f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  "0xd1840": {
+   "number": 64,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7101f00",
+     "0x19",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:object_r:magisk_file:s0"
+   ]
+  },
+  "0xd2454": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/system/bin/su"
+   ]
+  },
+  "0xd3050": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/system/xbin/su"
+   ]
+  },
+  "0xd37ac": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7102f00",
+     "0xd",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "u:r:magisk:s0"
+   ]
+  },
+  "0xd45f8": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7100f80",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7100f80",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7100f80",
+     "0x0",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/proc/self/maps"
+   ]
+  },
+  "0xd4f30": {
+   "number": 63,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xd5704": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x7100f80",
+     "0x2000",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  },
+  "0xd6a50": {
+   "number": 56,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101f00",
+     "0x1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/sys/fs/selinux/context"
+   ]
+  },
+  "0xd6d18": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/vendor/bin/su"
+   ]
+  },
+  "0xd73d4": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/data/adb/modules"
+   ]
+  },
+  "0xd7a70": {
+   "number": 79,
+   "args_samples": [
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0xffffffffffffff9c",
+     "0x7101ed0",
+     "0x7102f00",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": [
+    "/sbin/.magisk/device/socket"
+   ]
+  },
+  "0xd8538": {
+   "number": 57,
+   "args_samples": [
+    [
+     "0x3",
+     "0x75000c3",
+     "0x7f3c",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x75000c3",
+     "0x7f3c",
+     "0x0",
+     "0x0",
+     "0x0"
+    ],
+    [
+     "0x3",
+     "0x750000e",
+     "0x7ff1",
+     "0x0",
+     "0x0",
+     "0x0"
+    ]
+   ],
+   "arg1_text_samples": []
+  }
+ },
+ "gateway_sites_total": 43,
+ "gateway_sites_resolved_here": [
+  "0xc8614",
+  "0xc8704",
+  "0xc8a0c",
+  "0xc8d64",
+  "0xc9718",
+  "0xca7b8",
+  "0xcac68",
+  "0xcaef8",
+  "0xcb900",
+  "0xcb9cc",
+  "0xcbf88",
+  "0xce444",
+  "0xd05c8",
+  "0xd0870",
+  "0xd1650",
+  "0xd1840",
+  "0xd2454",
+  "0xd3050",
+  "0xd37ac",
+  "0xd45f8",
+  "0xd4f30",
+  "0xd5704",
+  "0xd6a50",
+  "0xd6d18",
+  "0xd73d4",
+  "0xd7a70",
+  "0xd8538"
+ ],
+ "per_case": {
+  "root_all_present_success": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": [
+    "0xc8614",
+    "0xc8704",
+    "0xc8a0c",
+    "0xc8d64",
+    "0xc9718",
+    "0xca7b8",
+    "0xcac68",
+    "0xcaef8",
+    "0xcb900",
+    "0xcb9cc",
+    "0xcbf88",
+    "0xce444",
+    "0xd05c8",
+    "0xd0870",
+    "0xd1650",
+    "0xd1840",
+    "0xd2454",
+    "0xd3050",
+    "0xd37ac",
+    "0xd6a50",
+    "0xd6d18",
+    "0xd73d4",
+    "0xd7a70",
+    "0xd8538"
+   ]
+  },
+  "root_selinux_write_ok_readback_magisk": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "root_selinux_write_fail": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "root_nothing_found": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "root_su_exists_only": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "root_mountinfo_magisk": {
+   "entry": "0xd39dc",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "memory_exec_mappings": {
+   "entry": "0x3bda8",
+   "stop_info": {},
+   "new_gateway_sites": [
+    "0xd45f8",
+    "0xd4f30",
+    "0xd5704"
+   ]
+  },
+  "memory_empty": {
+   "entry": "0x3bda8",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "sandbox_cb": {
+   "entry": "0x3d334",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "hardware_cb": {
+   "entry": "0x37e5c",
+   "stop_info": {},
+   "new_gateway_sites": []
+  },
+  "integrity_default": {
+   "entry": "0x3fb00",
+   "stop_info": {},
+   "new_gateway_sites": []
+  }
+ }
+}

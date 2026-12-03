@@ -1,0 +1,78 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic machine replay (unicorn); artificial JNI/libc/syscall/property model; NOT Android device",
+ "decode_scheme": "per-position keystream substitution baked into VM handler immediates plus shared .rodata sbox/const tables (0x12460-0x12900); each decoder reads one ciphertext byte (LDRB) at a fixed .rodata addr, MBA-transforms it, stores the plaintext char (STRB). No global closed-form (fixed-XOR/LCG/linear/chain) fits; same ciphertext byte decodes differently per position.",
+ "strings": {
+  "()Landroid/app/ActivityThread;": [
+   "jni_onload"
+  ],
+  "()Landroid/app/Application;": [
+   "jni_onload"
+  ],
+  "android/app/ActivityThread": [
+   "jni_onload"
+  ],
+  "currentActivityThread": [
+   "jni_onload"
+  ],
+  "getApplication": [
+   "jni_onload"
+  ]
+ },
+ "per_case": {
+  "jni_onload": {
+   "seconds": 107.9,
+   "stop_pc": "0x0",
+   "error": "Unhandled CPU exception (UC_ERR_EXCEPTION)",
+   "ciphertext_blobs": [
+    {
+     "base": "0x123e0",
+     "end": "0x1245b",
+     "len": 123
+    },
+    {
+     "base": "0x12940",
+     "end": "0x12948",
+     "len": 8
+    },
+    {
+     "base": "0x12978",
+     "end": "0x12998",
+     "len": 32
+    },
+    {
+     "base": "0x129d8",
+     "end": "0x129f8",
+     "len": 32
+    },
+    {
+     "base": "0x12e3c",
+     "end": "0x1303c",
+     "len": 512
+    },
+    {
+     "base": "0x17427",
+     "end": "0x174b7",
+     "len": 144
+    },
+    {
+     "base": "0x1758b",
+     "end": "0x175ab",
+     "len": 32
+    },
+    {
+     "base": "0x188b0",
+     "end": "0x18b30",
+     "len": 640
+    }
+   ],
+   "decoded_strings": [
+    "android/app/ActivityThread",
+    "currentActivityThread",
+    "()Landroid/app/ActivityThread;",
+    "getApplication",
+    "()Landroid/app/Application;"
+   ]
+  }
+ }
+}

@@ -36,7 +36,7 @@ All 1,137 literal state values are random 64-bit constants; none is a code addre
 
 796 direct calls · 178 indirect calls (virtual `X8`) · 43 SVC · 60 returns · 51 tail jumps · 1,080 save sites. Native calls use a per-site gateway: restore registers → `BLR X16` → save again → branch to a fixed return thunk; the result returns as virtual `X0` in `ctx+0x1D8`.
 
-444 / 451 handlers map to exactly one of the 63 original functions. A lifter prototype reconstructs the control-flow skeleton for `JNI_OnLoad`; block bodies are a work in progress.
+444 / 451 handlers map to exactly one of the 63 original functions. A lifter prototype (`scripts/lift_handlers.py`, [`libeac-lift-effects.json`](../reports/libeac-lift-effects.json)) reconstructs the control-flow skeleton and per-block context-slot effects; turning block bodies into readable pseudo-C is an open item (see [ROADMAP](../ROADMAP.md)).
 
 ## Reports
 

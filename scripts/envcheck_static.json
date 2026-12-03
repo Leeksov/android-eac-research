@@ -1,0 +1,267 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "exec_segments": [
+  [
+   "0x35550",
+   "0xb8000"
+  ],
+  [
+   "0xc8000",
+   "0x304000"
+  ]
+ ],
+ "hardware_sysreg_reads": {
+  "cntvct_el0": [
+   "0xc917c"
+  ],
+  "cntpct_el0": [],
+  "tpidr_el0": 363,
+  "other": {
+   "x9, id_aa64pfr1_el1": 1,
+   "x11, id_aa64pfr0_el1": 1,
+   "x10, id_aa64zfr0_el1": 1,
+   "x10, id_aa64isar0_el1": 1,
+   "x9, id_aa64isar1_el1": 1,
+   "x0, nzcv": 1,
+   "x28, s0_0_c12_c7_4": 1,
+   "x10, nzcv": 1,
+   "x11, nzcv": 1,
+   "x12, nzcv": 1,
+   "x8, nzcv": 1,
+   "x9, nzcv": 1
+  }
+ },
+ "svc_syscall_numbers": {
+  "fcntl/25": [
+   "0x6992c",
+   "0x69954",
+   "0x699ac"
+  ],
+  "ioctl/29": [
+   "0x6942c"
+  ],
+  "openat/56": [
+   "0x44c38",
+   "0x44f98",
+   "0x45a40",
+   "0x45bd4"
+  ],
+  "close/57": [
+   "0x45370",
+   "0x45514",
+   "0x458d0",
+   "0x458f0",
+   "0x45a88",
+   "0x45aa8",
+   "0x46254",
+   "0x6a01c",
+   "0x6a314"
+  ],
+  "read/63": [
+   "0x45d20"
+  ],
+  "pread64/67": [
+   "0x44b40",
+   "0x45014",
+   "0x45154",
+   "0x45238",
+   "0x453dc",
+   "0x459d8"
+  ],
+  "fstat/80": [
+   "0x44fb4",
+   "0x4592c",
+   "0x45a5c"
+  ],
+  "clock_gettime/113": [
+   "0x6b324",
+   "0x6e414",
+   "0x6e464",
+   "0x6e494"
+  ],
+  "getpid/172": [
+   "0x44c84"
+  ],
+  "process_vm_readv/270": [
+   "0x44bc0"
+  ]
+ },
+ "svc_virtual_X8_gateways": [
+  "0xc8614",
+  "0xc8704",
+  "0xc8a0c",
+  "0xc8ba0",
+  "0xc8d64",
+  "0xc9718",
+  "0xca7b8",
+  "0xcac68",
+  "0xcaef8",
+  "0xcb900",
+  "0xcb9cc",
+  "0xcbc5c",
+  "0xcbf88",
+  "0xcc030",
+  "0xccd9c",
+  "0xce444",
+  "0xce6b8",
+  "0xcf0cc",
+  "0xcf9a4",
+  "0xcfba8",
+  "0xd05c8",
+  "0xd0870",
+  "0xd1650",
+  "0xd16b0",
+  "0xd1840",
+  "0xd1f08",
+  "0xd2244",
+  "0xd2454",
+  "0xd2b94",
+  "0xd2fe0",
+  "0xd3050",
+  "0xd37ac",
+  "0xd45f8",
+  "0xd4f30",
+  "0xd5704",
+  "0xd61bc",
+  "0xd6a50",
+  "0xd6ad8",
+  "0xd6d18",
+  "0xd73d4",
+  "0xd7a70",
+  "0xd7dc8",
+  "0xd8538"
+ ],
+ "syscall_wrapper_calls": [
+  {
+   "site": "0x96550",
+   "nr": 178,
+   "name": "gettid"
+  },
+  {
+   "site": "0x96590",
+   "nr": 178,
+   "name": "gettid"
+  },
+  {
+   "site": "0xb1c44",
+   "nr": 270,
+   "name": "process_vm_readv"
+  }
+ ],
+ "plt_real_callers": {
+  "syscall": [
+   [
+    "0x96550",
+    "BL"
+   ],
+   [
+    "0x96590",
+    "BL"
+   ],
+   [
+    "0xb1c44",
+    "BL"
+   ]
+  ],
+  "getpid": [
+   [
+    "0xb1c20",
+    "BL"
+   ]
+  ],
+  "gettimeofday": [
+   [
+    "0x91568",
+    "BL"
+   ],
+   [
+    "0x9157c",
+    "BL"
+   ]
+  ],
+  "clock_gettime": [
+   [
+    "0x47dcc",
+    "BL"
+   ],
+   [
+    "0x4c2e4",
+    "BL"
+   ],
+   [
+    "0x4c840",
+    "BL"
+   ],
+   [
+    "0x4c998",
+    "BL"
+   ],
+   [
+    "0x4cb9c",
+    "BL"
+   ],
+   [
+    "0x4e6e4",
+    "BL"
+   ],
+   [
+    "0x5bf2c",
+    "BL"
+   ],
+   [
+    "0x5bf7c",
+    "BL"
+   ],
+   [
+    "0x5bfac",
+    "BL"
+   ],
+   [
+    "0x5e004",
+    "BL"
+   ],
+   [
+    "0x6be2c",
+    "BL"
+   ],
+   [
+    "0x6c250",
+    "BL"
+   ],
+   [
+    "0x6c320",
+    "BL"
+   ],
+   [
+    "0x6e9e4",
+    "BL"
+   ],
+   [
+    "0x94618",
+    "BL"
+   ]
+  ],
+  "dlopen": [],
+  "dl_iterate_phdr": [
+   [
+    "0xb1acc",
+    "BL"
+   ]
+  ],
+  "__system_property_get": [
+   [
+    "0xb04c4",
+    "BL"
+   ],
+   [
+    "0xb0988",
+    "BL"
+   ]
+  ]
+ },
+ "notes": {
+  "cntvct": "exactly one hardware cycle-counter read in the whole image, at the single gateway 0xC917C (ldr x30,[sp,#0x310]; mrs x0,cntvct_el0; str x0,[sp,#0x2d0]; mov x20,sp; br x30). Result -> virtual X8 (ctx+0x2D0). No static B/BL/ADR reaches it; it is dispatched by a computed BR from a VM handler, so its consumer is not resolvable offline.",
+  "no_ptrace_prctl_seccomp": "No ptrace(117), prctl(167), seccomp, rt_sigaction/rt_sigprocmask, kill/tgkill in any readable-native SVC or in the syscall() wrapper. The 43 virtual-X8 SVCs are the VM reporter gateways; synthetic replays only ever carried 56/57/63/64/79/80/113 and 94(exit_group).",
+  "libunwind": "sub_B1A70 / sub_B4288 (and off_C29C0/off_C29C8, getpid, one process_vm_readv) are statically-linked libunwind internals (fprintf \"libunwind: unsupported .eh_frame_hdr version\"; recognises the mov x8,#0x8b; svc #0 rt_sigreturn trampoline). NOT an EAC probe."
+ }
+}

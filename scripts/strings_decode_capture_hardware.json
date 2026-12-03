@@ -1,0 +1,151 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic machine replay (unicorn); artificial JNI/libc/syscall/property model; NOT Android device",
+ "decode_scheme": "per-position keystream substitution baked into VM handler immediates plus shared .rodata sbox/const tables (0x12460-0x12900); each decoder reads one ciphertext byte (LDRB) at a fixed .rodata addr, MBA-transforms it, stores the plaintext char (STRB). No global closed-form (fixed-XOR/LCG/linear/chain) fits; same ciphertext byte decodes differently per position.",
+ "strings": {
+  "()Landroid/content/ContentResolver;": [
+   "hardware"
+  ],
+  "()Landroid/content/pm/PackageManager;": [
+   "hardware"
+  ],
+  "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;": [
+   "hardware"
+  ],
+  "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;": [
+   "hardware"
+  ],
+  "0x%X": [
+   "hardware"
+  ],
+  "J": [
+   "hardware"
+  ],
+  "android": [
+   "hardware"
+  ],
+  "android/content/Context": [
+   "hardware"
+  ],
+  "android/content/pm/PackageManager": [
+   "hardware"
+  ],
+  "android/provider/Settings$Secure": [
+   "hardware"
+  ],
+  "android_id": [
+   "hardware"
+  ],
+  "firstInstallTime": [
+   "hardware"
+  ],
+  "getContentResolver": [
+   "hardware"
+  ],
+  "getPackageInfo": [
+   "hardware"
+  ],
+  "getPackageManager": [
+   "hardware"
+  ],
+  "getString": [
+   "hardware"
+  ],
+  "ro.bootloader": [
+   "hardware"
+  ],
+  "ro.build.date": [
+   "hardware"
+  ],
+  "ro.build.fingerprint": [
+   "hardware"
+  ],
+  "ro.build.id": [
+   "hardware"
+  ],
+  "ro.build.version.release": [
+   "hardware"
+  ],
+  "ro.build.version.security_patch": [
+   "hardware"
+  ],
+  "ro.product.board": [
+   "hardware"
+  ],
+  "ro.product.device": [
+   "hardware"
+  ],
+  "ro.product.manufacturer": [
+   "hardware"
+  ],
+  "ro.product.model": [
+   "hardware"
+  ],
+  "ro.soc.model": [
+   "hardware"
+  ]
+ },
+ "per_case": {
+  "hardware": {
+   "seconds": 1.5,
+   "stop_pc": "0x0",
+   "error": "Unhandled CPU exception (UC_ERR_EXCEPTION)",
+   "ciphertext_blobs": [
+    {
+     "base": "0x403",
+     "end": "0x40b",
+     "len": 8
+    },
+    {
+     "base": "0x13d4",
+     "end": "0x13d8",
+     "len": 4
+    },
+    {
+     "base": "0x17ae0",
+     "end": "0x17cd4",
+     "len": 500
+    },
+    {
+     "base": "0x17ce0",
+     "end": "0x17d2c",
+     "len": 76
+    },
+    {
+     "base": "0x17d48",
+     "end": "0x17d7c",
+     "len": 52
+    }
+   ],
+   "decoded_strings": [
+    "ro.build.date",
+    "ro.product.manufacturer",
+    "ro.product.model",
+    "ro.product.board",
+    "ro.soc.model",
+    "ro.build.id",
+    "ro.build.fingerprint",
+    "ro.product.device",
+    "ro.build.version.release",
+    "ro.bootloader",
+    "ro.build.version.security_patch",
+    "android/content/Context",
+    "getContentResolver",
+    "()Landroid/content/ContentResolver;",
+    "android/provider/Settings$Secure",
+    "getString",
+    "(Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;",
+    "android_id",
+    "getPackageManager",
+    "()Landroid/content/pm/PackageManager;",
+    "android/content/pm/PackageManager",
+    "getPackageInfo",
+    "(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;",
+    "android",
+    "firstInstallTime",
+    "J",
+    "0x%X"
+   ]
+  }
+ }
+}

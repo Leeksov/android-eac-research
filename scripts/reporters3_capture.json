@@ -1,0 +1,109 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic (Unicorn Model2, artificial JNI/property/syscall/file inputs); not Android evidence",
+ "reporters": {
+  "hardware": {
+   "type": "0x3fe8e969",
+   "seq": 2,
+   "len": 320,
+   "pre_ctor_hex": "e8a5a9a9742f67dcf9576b73642013d4de8fd13c437b66ecb3ad53eadd91eb1bf29fa91201bf703f177646693a63b3f9e5ac27e4ee75c6796fd259fe96cf942fbaf264c18ce70443692114fc899f887e36829c4883d47dfe53f81d70601e481dd4ddd3ccc47d618b883bf927fac21b9bd6022487f80c180b52b3dfe50aca07253bb01a5966a9cf0321984583b771f5644a6e19727b036d02f670989fd2911762ab63d85e2ba2f0c8175c62fd679e3600d2434a48408665979e4c757bf7ed142283279308bfd544239de894b0cd8539f45716e9985164eb16c8250c3b6b21fa5b2141f7da302d6710677244e3632b7b1fca8afe9993d0b30c249dafcd6aec1699b94ba66902d0c3179ac760c0b6585c5f53813670013d96f6740d689f541a28e4c1f692b46eb63ecac72ab23f4934bf755e61e21fe7a41e78d02c43bb271e9b90",
+   "header_hex_0_37": "e8a5a9a9742f67dcf9576b73642013d4de8fd13c437b66ecb3ad53eadd91eb1bf29fa91201bf",
+   "collected_props": [
+    [
+     "ro.build.date",
+     "Mon Jan 1 00:00:00 UTC 2024"
+    ],
+    [
+     "ro.product.manufacturer",
+     "SyntheticCo"
+    ],
+    [
+     "ro.product.model",
+     "SYN-1"
+    ],
+    [
+     "ro.product.board",
+     "synboard"
+    ],
+    [
+     "ro.soc.model",
+     "SYNSOC"
+    ],
+    [
+     "ro.build.id",
+     "SYN.240101.001"
+    ],
+    [
+     "ro.build.fingerprint",
+     "SyntheticCo/syn/syndevice:14/SYN.240101.001/1:user/release-keys"
+    ],
+    [
+     "ro.product.device",
+     "syndevice"
+    ],
+    [
+     "ro.build.version.release",
+     "14"
+    ],
+    [
+     "ro.build.version.sdk",
+     "34"
+    ],
+    [
+     "ro.bootloader",
+     "synboot-1.0"
+    ],
+    [
+     "ro.build.version.security_patch",
+     "2024-01-01"
+    ]
+   ],
+   "firstInstall_render": [
+    [
+     "0x%X",
+     "0x6553F100"
+    ]
+   ]
+  },
+  "sandbox": {
+   "type": "0x6023ff3e",
+   "seq": 2,
+   "len": 256,
+   "pre_ctor_hex": "a5c74d42c15ccedda437c10f9b00ddee1b4f694346cab0788e7fb418b714a40340e4419540defb1adce844f746085b47c54ba58c6787b4670b85acf0392b22cf4eecf641f8fb0517c693226351c64ad0131c0e8f6d4cece8ec524246b800d5c0491a69b71d7a8e64e1f53c68343696adfcbc7ad354d02adce08717f83ea3b243ebb7435473020e5ead13da166a5f7cc19a4eedfcec6628d7d9338ee9c9ec4365656feb5abaa0d67de09c867da6ae2d8ff846134d2e646a02e55e07adb0f6e201f3a043c556d0222b82970823200b68ff613f6f5d2ef372eafb399c6ebb4eafbd3aaf5b2d6e05b97f820fedeb20258458f77ae2109633d9afcdbece9c3b645fb7",
+   "header_hex_0_37": "a5c74d42c15ccedda437c10f9b00ddee1b4f694346cab0788e7fb418b714a40340e4419540de",
+   "collected": [
+    [
+     "jni_str",
+     "/data/user/0/com.epicgames.fortnite/files"
+    ],
+    [
+     "jni_str",
+     "/data/user/0/com.epicgames.fortnite"
+    ],
+    [
+     "jni_str",
+     "/data/app/~~synthetic==/com.epicgames.fortnite-synthetic==/base.apk"
+    ],
+    [
+     "jni_str",
+     "/data/app/~~synthetic==/com.epicgames.fortnite-synthetic==/lib/arm64"
+    ]
+   ]
+  },
+  "memory": {
+   "type": "0xa6bb9cb5",
+   "seq": 2,
+   "len": 128,
+   "pre_ctor_hex": "f10f4646075806355618e7f40b18ebe2e416a3e944b2e69c73b45446008780247eaded91c9d3bcbc6d1cc355bb5a745bf843080a1a1f957bb174b6c8829dd0fa142ace6a8441bc1bef86f919be5430d086565ed90fdc91ece5c8127f2cb560a8d49b2c8fc5380f392ee3882b9d1f8217cbbdf8ab10b50795083321cc6dfd3fe4",
+   "header_hex_0_37": "f10f4646075806355618e7f40b18ebe2e416a3e944b2e69c73b45446008780247eaded91c9d3"
+  },
+  "root": {
+   "type": "0x9591f867",
+   "seq": 2,
+   "len": 64,
+   "pre_ctor_hex": "a684cef1c0e15374def6b83d9007db4a56c6fc102ab1cf65e858c8a068ecd09589bf1f72bac6d358ed278f102edd3e863b9b88e2d61bd7c8f6eba6b8b134458a",
+   "header_hex_0_37": "a684cef1c0e15374def6b83d9007db4a56c6fc102ab1cf65e858c8a068ecd09589bf1f72bac6"
+  }
+ },
+ "header_note": "headers are stage-1 ciphertext and per-reporter keystream differs, so cross-reporter byte equality is not expected; within a reporter bytes 28-31 are a content digest and 12-15 a body length/count"
+}

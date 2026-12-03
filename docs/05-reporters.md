@@ -32,7 +32,7 @@ The integrity comparator `0x4313C` is reached only from `sub_3d754`; it needs a 
 
 ## Record format
 
-A record is a type tag, a `u16` sequence counter at +4, an encrypted body, and a 32-byte random nonce trailer (sent in clear). See [07 · Cryptography](07-crypto.md) for the two encryption stages.
+A record is a type tag, a `u16` sequence counter at +4, an encrypted body, and a 32-byte random nonce trailer (sent in clear). The body is a `[1-byte length][value]` TLV list, NUL-padded to a 64-byte multiple; the ~37-byte header carries a body length/count at bytes 12-15 and a content digest at 28-31. The full pre-encryption field layout per reporter (e.g. the hardware record's 14-field device fingerprint) is in [`libeac-reporters3-fields.md`](../reports/libeac-reporters3-fields.md). See [07 · Cryptography](07-crypto.md) for the two encryption stages.
 
 ## Reports
 

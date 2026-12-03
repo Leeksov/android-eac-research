@@ -1,0 +1,219 @@
+{
+  "stream": "envcheck",
+  "sample": {
+    "name": "libeac.so",
+    "target": "Fortnite Android 43.11 ARM64",
+    "sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+    "ida_base": "0x0"
+  },
+  "scope_note": "Inventory of environment / anti-analysis probes (what is inspected to characterise the runtime). Not an evasion guide. Nothing here is Android-device evidence; 'synthetic' rows ran in Unicorn with artificial JNI/syscall/property/clock responses, 'static' rows are decoded/relocated image only.",
+  "evidence_levels": {
+    "static": "capstone over relocated image, IDA xrefs/decompile, RTTI",
+    "synthetic": "unmodified code in Unicorn from a real entry with artificial external responses",
+    "absent": "searched (strings, native SVC inventory, syscall() wrapper, imports) and not found; a VM gateway could still carry it dynamically but it was never observed"
+  },
+  "categories": {
+    "debugger_tracer": [
+      {
+        "id": "dbg.ro_debuggable",
+        "what": "Reads Android property ro.debuggable via __system_property_get",
+        "location": "root reporter callback 0x3AD80 -> protected 0xD39DC (strstr/compare at 0xD3FF4 region)",
+        "reads": "ro.debuggable",
+        "result_usage": "ro.debuggable=1 alone adds an extra openat(\"/system/build.prop\") probe but produces NO root record by itself (synthetic differential). Debugger-adjacent signal, folded into the root reporter, not a standalone ptrace check.",
+        "evidence": "synthetic",
+        "artifact": "libeac-root-property-differential.json"
+      },
+      {
+        "id": "dbg.ptrace",
+        "what": "ptrace(PTRACE_TRACEME/ATTACH) self-attach or anti-attach",
+        "location": "none found",
+        "reads": "-",
+        "result_usage": "No ptrace(117) in any readable-native SVC, in the syscall() wrapper, or in imports. The 43 virtual-X8 VM gateways never carried 117 in any replay.",
+        "evidence": "absent"
+      },
+      {
+        "id": "dbg.tracerpid",
+        "what": "/proc/self/status TracerPid parse",
+        "location": "none found",
+        "reads": "-",
+        "result_usage": "No /proc/self/status or TracerPid string (plaintext) and none decoded in any synthetic reporter run. openat targets observed are selinux/maps/smaps/mountinfo/build.prop/module-files only.",
+        "evidence": "absent"
+      },
+      {
+        "id": "dbg.signal_sigtrap",
+        "what": "SIGTRAP / signal-handler timing or breakpoint tricks",
+        "location": "none found",
+        "reads": "-",
+        "result_usage": "No rt_sigaction(134)/rt_sigprocmask(135)/kill(129)/tgkill(131) in readable native code or the syscall() wrapper. (libunwind recognises the rt_sigreturn trampoline for stack-walking; that is not a probe.)",
+        "evidence": "absent"
+      }
+    ],
+    "emulator_qemu": [
+      {
+        "id": "emu.native_bridge",
+        "what": "Detects a native-code bridge (ARM-translation layer used by x86 Android emulators / zygisk)",
+        "location": "root reporter 0x3AD80 -> 0xD39DC; strstr at 0xD3FF4",
+        "reads": "ro.dalvik.vm.native.bridge (via __system_property_get)",
+        "result_usage": "If nonempty -> strstr(value,\"libzygisk\"). libzygisk match -> takes a longer protected path AND pushes a root record (type 0x9591F867). libhoudini.so (Intel-on-ARM translation, common emulator bridge) is read and strstr'd but does NOT match libzygisk, so no record on libhoudini alone.",
+        "evidence": "synthetic",
+        "artifact": "libeac-root-property-differential.json, libeac-reporters-detection-differential.json"
+      },
+      {
+        "id": "emu.hw_fingerprint",
+        "what": "Build/hardware property fingerprint (can expose emulators but collected as device identity)",
+        "location": "hardware-id reporter 0x37E5C -> 0xD1ADC",
+        "reads": "ro.build.date, ro.product.manufacturer/model/board/device, ro.soc.model, ro.hardware, ro.build.id, ro.build.fingerprint, ro.build.version.release, ro.bootloader, ro.build.version.security_patch",
+        "result_usage": "Packaged into the hardware-id record (type 0x3FE8E969, 192 B) with android_id and PackageInfo.firstInstallTime. No local goldfish/ranchu/qemu-artifact comparison was found; emulator discrimination, if any, is server-side.",
+        "evidence": "synthetic",
+        "artifact": "libeac-hardware-id-reporter.md, libeac-reporters-pipeline.md"
+      },
+      {
+        "id": "emu.qemu_artifacts",
+        "what": "Dedicated QEMU/goldfish/ranchu artifact probe (/proc/cpuinfo, qemu props, pipe devices)",
+        "location": "none found",
+        "reads": "-",
+        "result_usage": "No /proc/cpuinfo, goldfish, ranchu, qemu strings (plaintext) and none decoded in any run.",
+        "evidence": "absent"
+      }
+    ],
+    "hooking_instrumentation": [
+      {
+        "id": "hook.maps_scan",
+        "what": "Enumerates loaded memory mappings and keys records on executable regions",
+        "location": "memory reporter 0x3BDA8 -> protected 0xCFFB8; openat 0x? via VM gateway",
+        "reads": "/proc/self/maps (sscanf \"%*s %7s %*s %*s %*s %n\", memchr newline, memcmp of parsed path/line)",
+        "result_usage": "Any executable (r-xp / rwxp) mapping line produces a memory record (type 0xA6BB9CB5, 64*n B); payload length grows for non-/system paths and is path-sensitive (renaming one char changes the record) -> injected/foreign executable maps are reported. rw-p lines excluded; empty maps -> no record.",
+        "evidence": "synthetic",
+        "artifact": "libeac-memory-reporter-maps-synthetic-traces.json, libeac-reporters-detection-differential.json"
+      },
+      {
+        "id": "hook.module_inventory",
+        "what": "Enumerates loaded modules (loader link-map) and their program headers",
+        "location": "integrity reporter 0x3FB00 -> dl_iterate_phdr callback 0x40034; linker-name filter sub_3FC18 (XOR-decoded linker64/linker, strcmp)",
+        "reads": "dl_phdr_info base/name/phdr/phnum (phnum bounded 0x80); then per-module dlopen(path, RTLD_NOW|RTLD_NOLOAD)",
+        "result_usage": "Builds a module inventory vector; filters out linker64/linker; feeds the on-disk ELF read and the smaps/compare stages. No record observed in any synthetic case.",
+        "evidence": "synthetic",
+        "artifact": "libeac-reporters-integrity-modules.json, libeac-reporters-pipeline.md"
+      },
+      {
+        "id": "hook.smaps_scan",
+        "what": "Parses per-mapping smaps attributes",
+        "location": "integrity reporter smaps opener sub_45AD0; parse %lx-%lx %7s %lx %x:%x %lu + Anonymous: %llu",
+        "reads": "/proc/self/smaps (header fields + the Anonymous: value per mapping)",
+        "result_usage": "Collected alongside module inventory. Flipping one .text byte / adding Anonymous:4kB on text did NOT change the tested path and pushed no record; use of the attribute is unresolved offline.",
+        "evidence": "synthetic",
+        "artifact": "libeac-reporters-integrity-modules.json"
+      },
+      {
+        "id": "hook.image_vs_live_compare",
+        "what": "Compares on-disk ELF bytes to live mapped bytes (inline-patch / code-hook / GOT-PLT tamper detector)",
+        "location": "eac_compare_elf_image_to_live_memory 0x4313C (693 insns, NO xrefs -> armed, reached only via protected/function-pointer); file reader eac_read_elf_segment_bytes 0x415B8; live reader eac_read_self_memory 0x44AD4; discrepancy sink sub_44130",
+        "reads": "on-disk file via pread64; live memory via eac_read_self_memory = pread64(67) on a cached /proc/self/mem fd (guard byte 0xC2A18, fd dword 0xC2A14) OR process_vm_readv(270) (guard byte 0xC2A28, pid dword 0xC2A20), 4 KiB at a time",
+        "result_usage": "memcmp(file, live); mismatches appended by sub_44130. This is the comparator that would catch inline patches / trampolines in loaded code. NOT reached in any synthetic run (clean/perturbed smaps, flipped .text byte): it is gated behind protected-code conditions. Distinct from the load-time self-checksum below.",
+        "evidence": "static",
+        "artifact": "libeac-reporters-pipeline.md (section 5), libeac-reporters2-findings.md"
+      },
+      {
+        "id": "hook.self_text_checksum",
+        "what": "Load-time self-integrity checksum of own code (catches patched own .text/.plt)",
+        "location": "JNI_OnLoad protected fns: loop 0x1DEA88 in sub_36134, loop 0x295090 in sub_36548; native twins 0x36BD8/0x36C9C over the protected segment",
+        "reads": "own mapped RX bytes [0x35550,0xB7FF0) (.text,.plt,padding) and the protected handler segment [0xC8000,0x304000); 4-lane multiplicative mix, reference .rodata 0x12978 / 0x129D8",
+        "result_usage": "On mismatch (changed byte or truncated pass) the dispatch routes to exit_group(0xEAC) via SVC-94 gateway 0xD16A0. Enforced locally at load. Covers .plt (within the RX range) but not the RW .got/.got.plt.",
+        "evidence": "synthetic",
+        "artifact": "libeac-jni-text-checksum.md, libeac-checksum-algorithm.md"
+      }
+    ],
+    "timing": [
+      {
+        "id": "time.cntvct",
+        "what": "Hardware cycle-counter read (CNTVCT_EL0, the ARM rdtsc analogue)",
+        "location": "single gateway 0xC917C: ldr x30,[sp,#0x310]; mrs x0,cntvct_el0; str x0,[sp,#0x2d0]; mov x20,sp; br x30",
+        "reads": "CNTVCT_EL0 -> virtual X8 (ctx+0x2D0)",
+        "result_usage": "Exactly ONE CNTVCT read exists in the whole image; it is virtualized and its result stored into virtual X8 for a VM handler. No static B/BL/ADR reaches the gateway (computed BR dispatch), so the consuming handler and whether it forms a two-sample delta are not resolvable offline. It was not exercised in any documented synthetic run.",
+        "evidence": "static"
+      },
+      {
+        "id": "time.clock_sources",
+        "what": "Wall/monotonic clock reads",
+        "location": "clock_gettime SVC-113 at 0x6B324 (scheduler node_ctor 0x6BD60) and 0x6E414/0x6E464/0x6E494 (PRNG 0x6E340); gettimeofday real callers 0x91568/0x9157C (a time-in-ns helper ending 0x915BC)",
+        "reads": "CLOCK_MONOTONIC (scheduler due-time), CLOCK_REALTIME x3 (PRNG 0xF1EA5EED seed)",
+        "result_usage": "Used for task scheduling (due = now + delay) and PRNG/record-nonce seeding, NOT observed as an anomaly/delta anti-debug check. Documented as entropy/scheduling sources.",
+        "evidence": "synthetic",
+        "artifact": "libeac-objmap-report.md, libeac-reporters-pipeline.md"
+      }
+    ],
+    "proc_and_property_probes": [
+      {
+        "id": "proc.selinux_context_write",
+        "what": "SELinux context write-probe (detects permissive/Magisk context)",
+        "location": "root reporter 0x3AD80 -> 0xD39DC; openat 0xD6A50",
+        "reads": "openat(\"/sys/fs/selinux/context\", O_WRONLY) x3, then write() of u:r:magisk:s0 / u:object_r:magisk_file:s0 / u:object_r:magisk_log_file:s0",
+        "result_usage": "A successful write of a Magisk SELinux context pushes a root record (type 0x9591F867). openat=-13 skips the writes.",
+        "evidence": "synthetic",
+        "artifact": "libeac-root-reporter-extended-synthetic-traces.json"
+      },
+      {
+        "id": "proc.magisk_su_paths",
+        "what": "Root-tool filesystem presence check",
+        "location": "root reporter 0x3AD80 -> 0xD39DC (newfstatat-79 via VM gateway)",
+        "reads": "fstatat on /sbin/.magisk, /sbin/.magisk/device/socket, /debug_ramdisk/.magisk, /debug_ramdisk/.magisk/device/socket, /data/adb/magisk, /data/adb/modules, /system/bin/su, /system/xbin/su, /vendor/bin/su; openat /proc/self/mountinfo (read+close)",
+        "result_usage": "fstatat success on any Magisk/su path pushes a root record. fstatat=-2 -> no record.",
+        "evidence": "synthetic",
+        "artifact": "libeac-root-reporter-behavior.md"
+      },
+      {
+        "id": "proc.build_prop",
+        "what": "Secondary system-property file read (gated by ro.debuggable)",
+        "location": "root reporter 0x3AD80 -> 0xD39DC",
+        "reads": "openat(\"/system/build.prop\") when ro.debuggable=1",
+        "result_usage": "Extra collection path; no record from ro.debuggable alone.",
+        "evidence": "synthetic",
+        "artifact": "libeac-root-property-differential.json"
+      },
+      {
+        "id": "proc.sandbox_jni_paths",
+        "what": "App-sandbox path inventory via JNI (detects relocated/foreign install dirs)",
+        "location": "sandbox reporter 0x3D334 -> 0xCF880 (JNI)",
+        "reads": "Context.getFilesDir, ApplicationInfo.dataDir/sourceDir/nativeLibraryDir (+APK path)",
+        "result_usage": "Packaged into the sandbox record (type 0x6023FF3E, 256 B).",
+        "evidence": "synthetic",
+        "artifact": "libeac-reporter-callback-inventory.md"
+      }
+    ],
+    "seccomp_syscall_filter": [
+      {
+        "id": "seccomp.awareness",
+        "what": "seccomp / syscall-filter awareness (PR_GET_SECCOMP, Seccomp status field, SECCOMP syscall)",
+        "location": "none found",
+        "reads": "-",
+        "result_usage": "No prctl(167), no seccomp(277), no 'Seccomp' string, no /proc/self/status read. EAC issues raw SVCs directly (not only via libc), which bypasses some libc-level hooks, but no evidence of it probing for or adapting to an installed seccomp filter.",
+        "evidence": "absent"
+      }
+    ]
+  },
+  "syscall_inventory": {
+    "native_svc_sites": {
+      "openat/56": 4, "close/57": 9, "read/63": 1, "pread64/67": 6, "fstat/80": 3,
+      "clock_gettime/113": 4, "getpid/172": 1, "process_vm_readv/270": 1,
+      "fcntl/25": 3, "ioctl/29": 1
+    },
+    "syscall_libc_wrapper": [
+      {"site": "0x96550", "nr": 178, "name": "gettid"},
+      {"site": "0x96590", "nr": 178, "name": "gettid"},
+      {"site": "0xB1C44", "nr": 270, "name": "process_vm_readv", "note": "inside statically-linked libunwind (sub_B1A70), not an EAC probe"}
+    ],
+    "virtual_x8_vm_gateways": 43,
+    "virtual_x8_note": "The 43 SVC gateways at core 0xC800C carry the syscall number in virtual X8 (ctx+0x2D0), set by a VM handler. These are the channel for the reporter syscalls; synthetic replays only ever observed 56/57/63/64/79/80/113 and 94 (exit_group self-destruct via gateway 0xD16A0).",
+    "not_present": ["ptrace/117", "prctl/167", "seccomp/277", "rt_sigaction/134", "rt_sigprocmask/135", "kill/129", "tgkill/131", "clone/220", "fork"]
+  },
+  "live_memory_readers": {
+    "eac_read_self_memory_0x44AD4": {
+      "methods": ["pread64(67) on cached /proc/self/mem fd", "process_vm_readv(270)"],
+      "guards": {"mem_fd": "0xC2A14", "use_mem_flag": "0xC2A18", "pvr_pid": "0xC2A20", "use_pvr_flag": "0xC2A28"},
+      "callers": ["eac_compare_elf_image_to_live_memory 0x4313C", "eac_read_self_memory_cached 0x44580"]
+    }
+  },
+  "false_positives_excluded": {
+    "sub_B1A70/sub_B4288": "statically-linked libunwind find_proc_info + eh_frame_hdr parser (owns off_C29C0/off_C29C8 DWARF frame registry, getpid, one process_vm_readv, and the mov x8,#0x8b;svc#0 rt_sigreturn-trampoline recognizer). Accounts for the lone getpid() and one of the two process_vm_readv sites. Not an environment probe."
+  }
+}

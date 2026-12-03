@@ -1,0 +1,111 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic machine replay (unicorn); artificial JNI/libc/syscall/property model; NOT Android device",
+ "decode_scheme": "per-position keystream substitution baked into VM handler immediates plus shared .rodata sbox/const tables (0x12460-0x12900); each decoder reads one ciphertext byte (LDRB) at a fixed .rodata addr, MBA-transforms it, stores the plaintext char (STRB). No global closed-form (fixed-XOR/LCG/linear/chain) fits; same ciphertext byte decodes differently per position.",
+ "strings": {
+  "/data/adb/magisk": [
+   "root"
+  ],
+  "/data/adb/modules": [
+   "root"
+  ],
+  "/debug_ramdisk/.magisk": [
+   "root"
+  ],
+  "/debug_ramdisk/.magisk/device/socket": [
+   "root"
+  ],
+  "/proc/self/mountinfo": [
+   "root"
+  ],
+  "/sbin/.magisk": [
+   "root"
+  ],
+  "/sbin/.magisk/device/socket": [
+   "root"
+  ],
+  "/sys/fs/selinux/context": [
+   "root"
+  ],
+  "/system/bin/su": [
+   "root"
+  ],
+  "/system/build.prop": [
+   "root"
+  ],
+  "/system/xbin/su": [
+   "root"
+  ],
+  "/vendor/bin/su": [
+   "root"
+  ],
+  "ro.dalvik.vm.native.bridge": [
+   "root"
+  ],
+  "ro.debuggable": [
+   "root"
+  ],
+  "u:object_r:magisk_file:s0": [
+   "root"
+  ],
+  "u:object_r:magisk_log_file:s0": [
+   "root"
+  ],
+  "u:r:magisk:s0": [
+   "root"
+  ]
+ },
+ "per_case": {
+  "root": {
+   "seconds": 0.3,
+   "stop_pc": "0x7400000",
+   "error": "None",
+   "ciphertext_blobs": [
+    {
+     "base": "0x403",
+     "end": "0x40b",
+     "len": 8
+    },
+    {
+     "base": "0x13d4",
+     "end": "0x13d8",
+     "len": 4
+    },
+    {
+     "base": "0x12910",
+     "end": "0x12918",
+     "len": 8
+    },
+    {
+     "base": "0x15c5a",
+     "end": "0x15da9",
+     "len": 335
+    },
+    {
+     "base": "0x15dbd",
+     "end": "0x15dde",
+     "len": 33
+    }
+   ],
+   "decoded_strings": [
+    "ro.dalvik.vm.native.bridge",
+    "ro.debuggable",
+    "/sys/fs/selinux/context",
+    "u:r:magisk:s0",
+    "u:object_r:magisk_file:s0",
+    "u:object_r:magisk_log_file:s0",
+    "/sbin/.magisk",
+    "/sbin/.magisk/device/socket",
+    "/debug_ramdisk/.magisk",
+    "/debug_ramdisk/.magisk/device/socket",
+    "/data/adb/magisk",
+    "/data/adb/modules",
+    "/system/bin/su",
+    "/system/xbin/su",
+    "/vendor/bin/su",
+    "/proc/self/mountinfo",
+    "/system/build.prop"
+   ]
+  }
+ }
+}
