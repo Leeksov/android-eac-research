@@ -46,6 +46,7 @@ The detail is split by topic under [`docs/`](docs/):
 | 08 | [Objects & scheduler](docs/08-objects-and-scheduler.md) | RTTI object graph, task scheduler |
 | 09 | [Evidence & reproduction](docs/09-evidence-and-reproduction.md) | proof levels, how to re-run |
 | 10 | [Environment, strings & syscalls](docs/10-environment-strings-syscalls.md) | anti-analysis probes, decrypted strings, syscall surface |
+| 11 | [Java / APK integration](docs/11-java-integration.md) | how the game loads, configures and triggers EAC |
 
 **Quick reference:** [detection & telemetry inventory](reports/libeac-detection-inventory.md) · [`libeac-types.h`](reports/libeac-types.h) (recovered structs) · [wire format](reports/libeac-wire-format.md).
 

@@ -1,0 +1,128 @@
+{
+  "target": "Fortnite Android 43.11",
+  "package": "com.epicgames.fortnite",
+  "engine_branch": "++Fortnite+Release-43.11-CL-60687381-Shipping-Android",
+  "scope": "Java/Dalvik + APK resource layer; documentation only",
+  "sources": {
+    "jadx": "scripts/jadx (Java sources + resources, R8 minified)",
+    "apktool": "scripts/apktool (manifest + resources; classes.dex raw, no smali)"
+  },
+  "eac_bootstrap": {
+    "class": "com.epicgames.eac.EacInitProvider",
+    "file": "scripts/jadx/sources/com/epicgames/eac/EacInitProvider.java",
+    "type": "android.content.ContentProvider (final; CRUD methods are stubs)",
+    "loads_libeac": {
+      "call": "System.loadLibrary(\"eac\")",
+      "method": "onCreate()",
+      "line": 28,
+      "only_occurrence_in_java": true
+    },
+    "manifest_declaration": {
+      "file": "scripts/apktool/AndroidManifest.xml",
+      "line": 230,
+      "authorities": "com.epicgames.fortnite.eac.init",
+      "exported": false,
+      "initOrder": 2147483647,
+      "process": "main (no android:process attribute)"
+    },
+    "load_timing": "ContentProvider.onCreate runs during process bind, before Application.onCreate -> libeac loads earliest; libeac JNI_OnLoad .text self-checksum executes here",
+    "load_timing_evidence": "framework contract applied to [present] manifest declaration"
+  },
+  "eos_config_values": {
+    "present_in_apk": false,
+    "buildconfig": {
+      "file": "scripts/jadx/sources/com/epicgames/mobile/eossdk/BuildConfig.java",
+      "values": {"FLAVOR": "StaticSTDC", "BUILD_TYPE": "release", "DEBUG": false, "LIBRARY_PACKAGE_NAME": "com.epicgames.mobile.eossdk"},
+      "note": "no EOS platform credentials"
+    },
+    "client_id": {
+      "runtime_supplied": true,
+      "setter": "EOSSDK.verifyPlatformsOptions(String) -> EOSAuthHandlerActivity.ClientId",
+      "files": ["scripts/jadx/sources/com/epicgames/mobile/eossdk/EOSSDK.java:544", "scripts/jadx/sources/com/epicgames/mobile/eossdk/EOSAuthHandlerActivity.java:12"],
+      "usage": "only matches the OAuth redirect scheme (EOSAuthHandlerActivity.java:38-40)"
+    },
+    "productid_sandboxid_deploymentid_clientsecret_encryptionkey": {
+      "found": false,
+      "searched": ["jadx/sources", "apktool/assets", "apktool/res"],
+      "false_positive_hits": "IAP SDKs only (com.gaa.sdk.iap, Samsung/Google billing ProductDetail)",
+      "actual_origin_inferred": "cooked Unreal engine config (DefaultEngine.ini [OnlineSubsystemEOS]/[EOSSDK]) inside pak/OBB; native EOS_Platform_Create reads it",
+      "gap": "OBB is placeholder in this tree (assets/main.obb.png); values not extractable here"
+    },
+    "productuserid": "runtime EOS login result (BeginSession LocalUserId/PUID), native side"
+  },
+  "anticheat_session_driver": {
+    "on_java_side": false,
+    "searched_apis": ["BeginSession","EndSession","RegisterEvent","AddNotifyMessageToServer","AddNotifyClientActionRequired","ReceiveMessageFromServer","ProtectMessage","AntiCheat","EOS_Platform_Tick"],
+    "java_matches": 0,
+    "jni_bridge_classes_present": {
+      "EOSSDK": {
+        "file": "scripts/jadx/sources/com/epicgames/mobile/eossdk/EOSSDK.java",
+        "native_methods": ["auth(String) @324"],
+        "purpose": "Chrome Custom Tab login overlay, EncryptedSharedPreferences keychain, lifecycle; NOT anti-cheat"
+      }
+    },
+    "tick_thread": "native Unreal online-services thread (not a Java thread)",
+    "conclusion": "entire AntiCheat client lifecycle + EOS_Platform_Tick are native (libUnreal/libEOSSDK/libeac); Java only loads libeac",
+    "evidence": "[present:absent] in Java + corroborated by reports/libeac-eos2-findings.md"
+  },
+  "message_to_server_path": {
+    "java_callback_receiving_bytes": false,
+    "java_networking_for_eac": false,
+    "conclusion": "OnMessageToServerCallback delivered to native game callback, serialized to game protocol, sent over native connection (per libeac-reporters-pipeline.md section 4)",
+    "tls_pinning": {
+      "file": "scripts/apktool/res/xml/network_security_config.xml",
+      "domain": "ol.epicgames.com (includeSubdomains)",
+      "pins_sha256": [
+        "++MBgDH5WGvL9Bcn5Be30cRcL0f5O+NyoXuWtQdX1aI=",
+        "f0KW/FtqTjs108NpYj42SrGvOB2PpxIVM8nWxjPqJGE=",
+        "NqvDJlas/GRcYbcWE8S/IceH9cq77kg0jVhZeAPXq8k=",
+        "9+ze1cZgR9KO1kZrVDxA4HQ6voHRCSVNz4RdTCx4U8U=",
+        "KwccWaCgrnaw6tsrrSO61FgLacNgG2MMLq8GE6+oP5I=",
+        "qBRjZmOmkSNJL0p70zek7odSIzqs/muR4Jk9xYyCP+E="
+      ]
+    }
+  },
+  "integrity_signature_config": {
+    "own_apk_signature_check_in_java": false,
+    "own_apk_integrity_enforcement": "native (libeac load-time .text checksum) + server-side",
+    "store_cert_check": {
+      "helper": "GameActivity.R1(pkg, digests)",
+      "file": "scripts/jadx/sources/com/epicgames/unreal/GameActivity.java",
+      "lines": {"R1": "4017-4043", "callers": "3478-3479", "H1": "3473-3480", "R2_S2": "414-415"},
+      "api": "PackageManager.hasSigningCertificate (API28+) else GET_SIGNATURES digest",
+      "checked_packages": ["com.android.vending", "com.google.android.gms"],
+      "expected_google_cert_digests": {
+        "R2_play_store": ["F0FD6C5B410F25CB25C3B53346C8972FAE30F8EE7411DF910480AD6B2D60DB83", "7CE83C1B71F3D572FED04C8D40C5CB10FF75E6D87D9DF6FBD53F0468C2905053"],
+        "S2_play_services": ["F0FD6C5B410F25CB25C3B53346C8972FAE30F8EE7411DF910480AD6B2D60DB83", "5F2391277B1DBD489000467E4C2FA6AF802430080457DCE2F618992E9DFB5402"]
+      }
+    },
+    "market_source": {
+      "method": "AndroidThunkJava_Fortnite_GetMarketSourceFromInstaller()",
+      "file_line": "scripts/jadx/sources/com/epicgames/unreal/GameActivity.java:5517-5544",
+      "codes": {"0": "com.epicgames.portal", "1": "Samsung Galaxy", "2": "Google Play (cert validated)", "3": "Oppo/Heytap/Nearme", "4": "ONE Store", "5": "Xiaomi", "6": "Play pkg but cert NOT validated (downgrade)", "7": "com.epicgames.ega"},
+      "also": "AndroidThunkJava_Fortnite_GetMarketSource() @5503-5515 downgrades 2->6 if Play not in installed-stores bitmask",
+      "exposed_to": "native via JNI; crash reporter key Android.InstalledStores @4153; GooglePlayGamesSignInAllowed gated on market==2 && H1()=='both' @7116"
+    },
+    "installed_stores_bitmask": {
+      "method": "AndroidThunkJava_Fortnite_GetInstalledStores()",
+      "file_line": "scripts/jadx/sources/com/epicgames/unreal/GameActivity.java:5492-5502",
+      "bits": {"1": "epicgames.portal", "2": "Samsung Galaxy (ver>=430106000)", "4": "com.android.vending", "8": "Oppo/Heytap", "16": "ONEstore", "32": "Xiaomi", "64": "epicgames.ega"}
+    },
+    "play_integrity_safetynet": {
+      "first_party_use": false,
+      "note": "only bundled com.google.android.gms safetynet/FIDO stubs present; no Epic IntegrityManager/SafetyNet attest() caller"
+    }
+  },
+  "library_load_inventory": [
+    {"lib": "eac", "loader": "EacInitProvider.onCreate", "file_line": "EacInitProvider.java:28", "order": "earliest (ContentProvider)"},
+    {"lib": "EOSSDK", "loader": "GameApplication.x()", "file_line": "GameApplication.java:455"},
+    {"lib": "EOSSDK", "loader": "GameActivity.M0()", "file_line": "GameActivity.java:7514"},
+    {"lib": "Unreal", "loader": "GameActivity.M0() (or System.load expanded payload)", "file_line": "GameActivity.java:7505-7513"}
+  ],
+  "open_gaps": [
+    "EOS platform credentials not in APK (cooked .ini in pak/OBB placeholder here)",
+    "AntiCheat session/Tick/MessageToServer-send are native; Unreal classes + tick thread outside Java",
+    "EAC reporter JNI calls go native->JVM with no Java shim class",
+    "non-Epic classes R8-minified; Epic EAC/EOS classes keep readable names"
+  ]
+}
