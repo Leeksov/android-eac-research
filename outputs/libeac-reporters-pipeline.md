@@ -1,5 +1,7 @@
 # Reporter pipeline: scheduling → collection → record → queue → EOS handoff
 
+> **Исправление (2026-12-03):** задачи не периодические в смысле воркера: `0x6BF10` повторяет задачу только если колбэк вернул true, а все репортёры возвращают 0. Поле `u16` по смещению +4 — сквозной счётчик. 32-байтовый трейлер — случайный nonce, а не константа. См. [reporters2](libeac-reporters2-findings.md) и [model2](libeac-model2-run.md).
+
 Fortnite Android 43.11 ARM64 `libeac.so`, SHA-256 `a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191`; `libEOSSDK.so` SHA-256 `fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0`. IDA base zero. This note describes what the client collects and how it is packaged and handed over. It contains no bypass guidance.
 
 Evidence labels:

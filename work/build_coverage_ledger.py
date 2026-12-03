@@ -6,13 +6,14 @@ side effects and runtime outcomes explicitly open.
 
 from __future__ import annotations
 
+_REPO = str(__import__('pathlib').Path(__file__).resolve().parents[1])
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
 
-WORK = Path(str(Path(__file__).resolve().parents[1]) + "/work")
-OUTPUTS = Path(str(Path(__file__).resolve().parents[1]) + "/outputs")
+WORK = Path(_REPO + "/work")
+OUTPUTS = Path(_REPO + "/outputs")
 INVENTORY = json.loads((OUTPUTS / "libeac-handler-inventory.json").read_text())
 SAMPLED = json.loads((OUTPUTS / "libeac-sampled-handler-exits.json").read_text())
 EXPANDED = json.loads((OUTPUTS / "libeac-expanded-samples-2-5.json").read_text())
@@ -86,6 +87,14 @@ for _start, _row in _batch_a.items():
     if _row["verdict"] == "mixed":
         PARTIAL_PAIRED_INPUTS[_start] = _row["paired_inputs"]
 for _row in json.loads((OUTPUTS / "libeac-proofsB-triage.json").read_text())["emitted"]:
+    _start = _row["handler"]
+    assert _start not in PROVEN, _start
+    PROVEN[_start] = Path(_row["report"]).name
+    if _row["kind"] != "pairs":
+        TARGET_ONLY.add(_start)
+    if _row["kind"] == "mixed":
+        PARTIAL_PAIRED_INPUTS[_start] = _row["paired_inputs"]
+for _row in json.loads((OUTPUTS / "libeac-idaproofs-summary.json").read_text())["emitted"]:
     _start = _row["handler"]
     assert _start not in PROVEN, _start
     PROVEN[_start] = Path(_row["report"]).name

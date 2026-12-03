@@ -1,0 +1,21 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x102010",
+  "source": "work/ida_decompile_redo/0x102010_0x102010.c",
+  "output": "work/proof_102010_mixed.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_102010_mixed.json",
+  "ida_repair": "entry of sub_10234C moved to 0x102010 (handler prefix 0x102010-0x10234c was code outside any function)",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x356c345300aff7d3"
+    },
+    {
+      "state": "0x93b4e260d436ed09"
+    }
+  ]
+}

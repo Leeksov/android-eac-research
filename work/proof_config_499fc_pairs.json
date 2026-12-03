@@ -1,0 +1,21 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x499fc",
+  "source": "work/ida_decompile_redo/0x499fc_0x499fc.c",
+  "output": "work/proof_499fc_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_499fc_pairs.json",
+  "ida_repair": "function entry moved from 0x499f4 to 0x499fc (dead bytes after thunk `B` at 0x499f0)",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xd778915f18962aa5"
+    },
+    {
+      "state": "0x93a60f71b2525e9b"
+    }
+  ]
+}

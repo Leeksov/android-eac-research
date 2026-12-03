@@ -1,0 +1,2240 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic: post-JNI_OnLoad model snapshot, GetInterface + table+0x10 with EOS-derived option layouts, artificial values",
+ "runs": {
+  "mode_1": {
+   "mode": 1,
+   "get_interface": {
+    "reason": "returned",
+    "x0": "0x0",
+    "transitions": 33786
+   },
+   "table": [
+    "0x6",
+    "0x4b3b8",
+    "0x4b57c",
+    "0x4b684",
+    "0x4b6dc",
+    "0x4b760",
+    "0x4b768",
+    "0x4b7d4",
+    "0x4b810",
+    "0x4b980",
+    "0x4baf0",
+    "0x4baf8",
+    "0x4bb00",
+    "0x4bb08",
+    "0x4bb10",
+    "0x4bb18",
+    "0x4bb1c",
+    "0x4bb20",
+    "0x4bb24",
+    "0x4bb28",
+    "0x4bb2c",
+    "0x4bb30",
+    "0x4bb34",
+    "0x4bb38",
+    "0x0",
+    "0x4bb3c",
+    "0x4bb40",
+    "0x4bb48",
+    "0x4bb50",
+    "0x4bb70"
+   ],
+   "begin_session": {
+    "reason": "returned",
+    "x0": "0x0",
+    "transitions": 33856
+   },
+   "transitions": [
+    29,
+    70
+   ],
+   "events": [
+    {
+     "kind": "global_write",
+     "addr": "0xc2a80",
+     "size": 8,
+     "value": "0x7c0f010",
+     "pc": "0x1107a8",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a88",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x1109f0",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ab0",
+     "size": 4,
+     "value": "0x1",
+     "pc": "0x110a8c",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a90",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x110ac8",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a98",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x110e88",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2aa0",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x111030",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2aa8",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x111040",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ab8",
+     "size": 8,
+     "value": "0x7c0e000",
+     "pc": "0x111218",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ac0",
+     "size": 1,
+     "value": "0x0",
+     "pc": "0x62b9c",
+     "at": {
+      "handler": "0x37b14",
+      "function": "sub_5ea28",
+      "transition": 33853
+     }
+    }
+   ],
+   "callbacks": [],
+   "globals_after": {
+    "0xc2a78": "0x4d200000101",
+    "0xc2a80": "0x7c0f010",
+    "0xc2a88": "0x0",
+    "0xc2a90": "0x0",
+    "0xc2a98": "0x0",
+    "0xc2aa0": "0x0",
+    "0xc2aa8": "0x0",
+    "0xc2ab0": "0x1",
+    "0xc2ab8": "0x7c0e000",
+    "0xc2ac0": "0x0"
+   },
+   "jni": [
+    {
+     "index": "vm6",
+     "name": "JavaVM.GetEnv",
+     "args": [
+      "0x7200000",
+      "0x7102f68",
+      "0x10006"
+     ],
+     "ret": "0x0",
+     "caller": "0xd7498",
+     "transition": 3
+    },
+    {
+     "index": 6,
+     "name": "FindClass",
+     "args": [
+      "0x7202000",
+      "0x7102f70",
+      "0x10006",
+      "0x38000000dc00",
+      "0xdc00"
+     ],
+     "strings": {
+      "x1": "android/app/ActivityThread"
+     },
+     "caller": "0xd4708",
+     "transition": 6,
+     "ret": "0x7204000",
+     "model": "configured"
+    },
+    {
+     "index": 113,
+     "name": "GetStaticMethodID",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7102f90",
+      "0x7102f70",
+      "0xdc00"
+     ],
+     "strings": {
+      "x2": "currentActivityThread",
+      "x3": "()Landroid/app/ActivityThread;"
+     },
+     "caller": "0xcaad0",
+     "transition": 13,
+     "ret": "0x7204100",
+     "model": "configured"
+    },
+    {
+     "index": 33,
+     "name": "GetMethodID",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7102f90",
+      "0x7102f70",
+      "0xdc00"
+     ],
+     "strings": {
+      "x2": "getApplication",
+      "x3": "()Landroid/app/Application;"
+     },
+     "caller": "0xd6564",
+     "transition": 20,
+     "ret": "0x7204200",
+     "model": "configured"
+    },
+    {
+     "index": 115,
+     "name": "CallStaticObjectMethodV",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0x35e78",
+     "transition": 23,
+     "ret": "0x7204300",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcf1ec",
+     "transition": 24,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 228,
+     "name": "ExceptionCheck",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcd26c",
+     "transition": 25,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 35,
+     "name": "CallObjectMethodV",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0x35f14",
+     "transition": 26,
+     "ret": "0x7204400",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd7e40",
+     "transition": 27,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 228,
+     "name": "ExceptionCheck",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd0648",
+     "transition": 28,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 21,
+     "name": "NewGlobalRef",
+     "args": [
+      "0x7202000",
+      "0x7204400",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd88f8",
+     "transition": 29,
+     "ret": "0x7204500",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204400",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcab5c",
+     "transition": 30,
+     "ret": "0x0",
+     "model": "configured"
+    }
+   ],
+   "syscalls": [
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e414",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e464",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e494",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102bf8",
+      "0x0",
+      "0x60ff548eabf21eff",
+      "0x91d5cd4c675ae42a",
+      "0xe8d4f22adacc1ab5"
+     ],
+     "pc": "0xcfba8",
+     "transition": 33573,
+     "ret": "0x0"
+    }
+   ],
+   "libc_tail": [
+    {
+     "name": "__memset_chk",
+     "caller": "0xd5430",
+     "args": [
+      "0x7501310",
+      "0x0",
+      "0xf8",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7501310"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xd1c10",
+     "args": [
+      "0x7500a78",
+      "0x0",
+      "0x10",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500a78"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xcd018",
+     "args": [
+      "0x7500a8c",
+      "0x0",
+      "0x20",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500a8c"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xcc5ec",
+     "args": [
+      "0x7500aac",
+      "0x0",
+      "0x10",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500aac"
+    },
+    {
+     "name": "memset",
+     "caller": "0x7d6e0",
+     "args": [
+      "0x7500c68",
+      "0x0",
+      "0x400",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500c68"
+    },
+    {
+     "name": "fopen",
+     "caller": "0x7da6c",
+     "args": [
+      "0x1398c",
+      "0x14bd6",
+      "0x80",
+      "0x7102b58"
+     ],
+     "ret": "0x78ff000"
+    },
+    {
+     "name": "fread",
+     "caller": "0x7da88",
+     "args": [
+      "0x7102b68",
+      "0x1",
+      "0x80",
+      "0x78ff000"
+     ],
+     "ret": "0x80"
+    },
+    {
+     "name": "fclose",
+     "caller": "0x7da94",
+     "args": [
+      "0x78ff000",
+      "0x1",
+      "0x80",
+      "0x78ff000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7102a90",
+      "0x18b30",
+      "0x70",
+      "0x188b0"
+     ],
+     "ret": "0x7102a90"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7102b00",
+      "0x71029f8",
+      "0x10",
+      "0x188b0"
+     ],
+     "ret": "0x7102b00"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d7f4",
+     "args": [
+      "0x7500cb8",
+      "0x7102b64",
+      "0x2",
+      "0x188b0"
+     ],
+     "ret": "0x7500cb8"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d804",
+     "args": [
+      "0x7500cba",
+      "0x7102be8",
+      "0x40",
+      "0x188b0"
+     ],
+     "ret": "0x7500cba"
+    },
+    {
+     "name": "gettimeofday",
+     "caller": "0x9157c",
+     "args": [
+      "0x7102ad8",
+      "0x0",
+      "0x80",
+      "0x7102b58"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d7f4",
+     "args": [
+      "0x7500cfa",
+      "0x7102b64",
+      "0x2",
+      "0x7102b58"
+     ],
+     "ret": "0x7500cfa"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d804",
+     "args": [
+      "0x7500cfc",
+      "0x7102b68",
+      "0x8",
+      "0x7102b58"
+     ],
+     "ret": "0x7500cfc"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7500d04",
+      "0x18b30",
+      "0x24",
+      "0x7102b58"
+     ],
+     "ret": "0x7500d04"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7500d28",
+      "0x7102c38",
+      "0x10",
+      "0x7102b58"
+     ],
+     "ret": "0x7500d28"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d988",
+     "args": [
+      "0x7500cb8",
+      "0x7102c80",
+      "0x40",
+      "0x188b0"
+     ],
+     "ret": "0x7500cb8"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b998",
+     "args": [
+      "0x7102bc0",
+      "0x7102c80",
+      "0x40",
+      "0x0"
+     ],
+     "ret": "0x7102bc0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7102c00",
+      "0x18b30",
+      "0x30",
+      "0x0"
+     ],
+     "ret": "0x7102c00"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7102c30",
+      "0x7102b28",
+      "0x10",
+      "0x0"
+     ],
+     "ret": "0x7102c30"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7da08",
+     "args": [
+      "0x7102d30",
+      "0x7102c80",
+      "0x30",
+      "0x188b0"
+     ],
+     "ret": "0x7102d30"
+    },
+    {
+     "name": "__memcpy_chk",
+     "caller": "0x7c0e4",
+     "args": [
+      "0x7102b28",
+      "0x7102d30",
+      "0x30",
+      "0x188"
+     ],
+     "ret": "0x7102b28"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x7826c",
+     "args": [
+      "0x12e3c",
+      "0x10",
+      "0x12e3c",
+      "0x7a10000"
+     ],
+     "ret": "0x200"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x782b0",
+     "args": [
+      "0x40",
+      "0x4",
+      "0x12e3c",
+      "0x7a10000"
+     ],
+     "ret": "0x7503b10"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78574",
+     "args": [
+      "0x7503b10",
+      "0x0",
+      "0x100",
+      "0x7a10000"
+     ],
+     "ret": "0x7503b10"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x7826c",
+     "args": [
+      "0x155d2",
+      "0x10",
+      "0x155d2",
+      "0x7a10000"
+     ],
+     "ret": "0x2"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x782b0",
+     "args": [
+      "0x1",
+      "0x4",
+      "0x155d2",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c10"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78574",
+     "args": [
+      "0x7503c10",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c10"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x787c4",
+     "args": [
+      "0x20",
+      "0x4",
+      "0x87",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c20"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78854",
+     "args": [
+      "0x7503c20",
+      "0x0",
+      "0x80",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c20"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x787c4",
+     "args": [
+      "0x1",
+      "0x4",
+      "0x9",
+      "0x7a10000"
+     ],
+     "ret": "0x7503ca0"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78854",
+     "args": [
+      "0x7503ca0",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x7503ca0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501408",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c1ec",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c230",
+     "args": [
+      "0x7501490",
+      "0x7501490",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501490",
+      "0x7501490",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c2a4",
+     "args": [
+      "0x7501690",
+      "0x7501690",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501690",
+      "0x7501690",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "clock_gettime",
+     "caller": "0x4c2e4",
+     "args": [
+      "0x1",
+      "0x7102f78",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c30c",
+     "args": [
+      "0x7501848",
+      "0x7501848",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501848",
+      "0x7501848",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c3c0",
+     "args": [
+      "0x75018a0",
+      "0x75018a0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75018a0",
+      "0x0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501668",
+      "0x0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4e4b0",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x7c02800",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x4e4c0",
+     "args": [
+      "0x14d2a",
+      "0x75014d8",
+      "0x7c02800",
+      "0x20"
+     ],
+     "ret": "0x3"
+    },
+    {
+     "name": "memmove",
+     "caller": "0x407fc",
+     "args": [
+      "0x7501501",
+      "0x14d2a",
+      "0x3",
+      "0x20"
+     ],
+     "ret": "0x7501501"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x6cc3c",
+     "args": [
+      "0x7501501",
+      "0x14d2a",
+      "0x3",
+      "0x20"
+     ],
+     "ret": "0x3"
+    },
+    {
+     "name": "malloc",
+     "caller": "0xaf010",
+     "args": [
+      "0x20",
+      "0x7c02800",
+      "0x7c02820",
+      "0x20"
+     ],
+     "ret": "0x7503cb0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x4e630",
+     "args": [
+      "0x7503cb0",
+      "0x7c02800",
+      "0x20",
+      "0x20"
+     ],
+     "ret": "0x7503cb0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75014d8",
+      "0x7c02800",
+      "0x20",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memset",
+     "caller": "0x4e520",
+     "args": [
+      "0x7102f80",
+      "0x0",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x7102f80"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x6b594",
+     "args": [
+      "0x7501740",
+      "0x7501740",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x6b264",
+     "args": [
+      "0x7501710",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_cond_broadcast",
+     "caller": "0x6b270",
+     "args": [
+      "0x75016e0",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501710",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_create",
+     "caller": "0x6b5d0",
+     "args": [
+      "0x75016d8",
+      "0x0",
+      "0x6b420",
+      "0x75016d0"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501740",
+      "0x0",
+      "0x6b420",
+      "0x75016d0"
+     ],
+     "ret": "0x0"
+    }
+   ],
+   "invalid": [],
+   "threads": [
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x7501b08",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e000",
+     "caller": "0x6b5d0",
+     "transition": 33634
+    },
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x7501c80",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e100",
+     "caller": "0x6b5d0",
+     "transition": 33634
+    },
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x75016d0",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e200",
+     "caller": "0x6b5d0",
+     "transition": 33854
+    }
+   ]
+  },
+  "mode_2": {
+   "mode": 2,
+   "get_interface": {
+    "reason": "returned",
+    "x0": "0x0",
+    "transitions": 33786
+   },
+   "table": [
+    "0x6",
+    "0x4b3b8",
+    "0x4b57c",
+    "0x4b684",
+    "0x4b6dc",
+    "0x4b760",
+    "0x4b768",
+    "0x4b7d4",
+    "0x4b810",
+    "0x4b980",
+    "0x4baf0",
+    "0x4baf8",
+    "0x4bb00",
+    "0x4bb08",
+    "0x4bb10",
+    "0x4bb18",
+    "0x4bb1c",
+    "0x4bb20",
+    "0x4bb24",
+    "0x4bb28",
+    "0x4bb2c",
+    "0x4bb30",
+    "0x4bb34",
+    "0x4bb38",
+    "0x0",
+    "0x4bb3c",
+    "0x4bb40",
+    "0x4bb48",
+    "0x4bb50",
+    "0x4bb70"
+   ],
+   "begin_session": {
+    "reason": "returned",
+    "x0": "0x0",
+    "transitions": 33856
+   },
+   "transitions": [
+    29,
+    70
+   ],
+   "events": [
+    {
+     "kind": "global_write",
+     "addr": "0xc2a80",
+     "size": 8,
+     "value": "0x7c0f010",
+     "pc": "0x1107a8",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a88",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x1109f0",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ab0",
+     "size": 4,
+     "value": "0x2",
+     "pc": "0x110a8c",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a90",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x110ac8",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2a98",
+     "size": 8,
+     "value": "0x0",
+     "pc": "0x110e88",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2aa0",
+     "size": 8,
+     "value": "0x7c0f020",
+     "pc": "0x111030",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2aa8",
+     "size": 8,
+     "value": "0x7c0f030",
+     "pc": "0x111040",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ab8",
+     "size": 8,
+     "value": "0x7c0e000",
+     "pc": "0x111218",
+     "at": {
+      "handler": "0x1324ac",
+      "function": "sub_4b57c",
+      "transition": 33788
+     }
+    },
+    {
+     "kind": "global_write",
+     "addr": "0xc2ac0",
+     "size": 1,
+     "value": "0x0",
+     "pc": "0x62b9c",
+     "at": {
+      "handler": "0x37b14",
+      "function": "sub_5ea28",
+      "transition": 33853
+     }
+    }
+   ],
+   "callbacks": [],
+   "globals_after": {
+    "0xc2a78": "0x4d200000101",
+    "0xc2a80": "0x7c0f010",
+    "0xc2a88": "0x0",
+    "0xc2a90": "0x0",
+    "0xc2a98": "0x0",
+    "0xc2aa0": "0x7c0f020",
+    "0xc2aa8": "0x7c0f030",
+    "0xc2ab0": "0x2",
+    "0xc2ab8": "0x7c0e000",
+    "0xc2ac0": "0x0"
+   },
+   "jni": [
+    {
+     "index": "vm6",
+     "name": "JavaVM.GetEnv",
+     "args": [
+      "0x7200000",
+      "0x7102f68",
+      "0x10006"
+     ],
+     "ret": "0x0",
+     "caller": "0xd7498",
+     "transition": 3
+    },
+    {
+     "index": 6,
+     "name": "FindClass",
+     "args": [
+      "0x7202000",
+      "0x7102f70",
+      "0x10006",
+      "0x38000000dc00",
+      "0xdc00"
+     ],
+     "strings": {
+      "x1": "android/app/ActivityThread"
+     },
+     "caller": "0xd4708",
+     "transition": 6,
+     "ret": "0x7204000",
+     "model": "configured"
+    },
+    {
+     "index": 113,
+     "name": "GetStaticMethodID",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7102f90",
+      "0x7102f70",
+      "0xdc00"
+     ],
+     "strings": {
+      "x2": "currentActivityThread",
+      "x3": "()Landroid/app/ActivityThread;"
+     },
+     "caller": "0xcaad0",
+     "transition": 13,
+     "ret": "0x7204100",
+     "model": "configured"
+    },
+    {
+     "index": 33,
+     "name": "GetMethodID",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7102f90",
+      "0x7102f70",
+      "0xdc00"
+     ],
+     "strings": {
+      "x2": "getApplication",
+      "x3": "()Landroid/app/Application;"
+     },
+     "caller": "0xd6564",
+     "transition": 20,
+     "ret": "0x7204200",
+     "model": "configured"
+    },
+    {
+     "index": 115,
+     "name": "CallStaticObjectMethodV",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0x35e78",
+     "transition": 23,
+     "ret": "0x7204300",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcf1ec",
+     "transition": 24,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 228,
+     "name": "ExceptionCheck",
+     "args": [
+      "0x7202000",
+      "0x7204000",
+      "0x7204100",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcd26c",
+     "transition": 25,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 35,
+     "name": "CallObjectMethodV",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0x35f14",
+     "transition": 26,
+     "ret": "0x7204400",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd7e40",
+     "transition": 27,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 228,
+     "name": "ExceptionCheck",
+     "args": [
+      "0x7202000",
+      "0x7204300",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd0648",
+     "transition": 28,
+     "ret": "0x0",
+     "model": "configured"
+    },
+    {
+     "index": 21,
+     "name": "NewGlobalRef",
+     "args": [
+      "0x7202000",
+      "0x7204400",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xd88f8",
+     "transition": 29,
+     "ret": "0x7204500",
+     "model": "configured"
+    },
+    {
+     "index": 23,
+     "name": "DeleteLocalRef",
+     "args": [
+      "0x7202000",
+      "0x7204400",
+      "0x7204200",
+      "0x7102ed0",
+      "0xdc00"
+     ],
+     "strings": {},
+     "caller": "0xcab5c",
+     "transition": 30,
+     "ret": "0x0",
+     "model": "configured"
+    }
+   ],
+   "syscalls": [
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e414",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e464",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102cf8",
+      "0x200",
+      "0xffffffffffffffff",
+      "0xdc00",
+      "0x0"
+     ],
+     "pc": "0x6e494",
+     "transition": 48,
+     "ret": "0x0"
+    },
+    {
+     "nr": 113,
+     "args": [
+      "0x0",
+      "0x7102bf8",
+      "0x0",
+      "0x60ff548eabf21eff",
+      "0x91d5cd4c675ae42a",
+      "0xe8d4f22adacc1ab5"
+     ],
+     "pc": "0xcfba8",
+     "transition": 33573,
+     "ret": "0x0"
+    }
+   ],
+   "libc_tail": [
+    {
+     "name": "__memset_chk",
+     "caller": "0xd5430",
+     "args": [
+      "0x7501310",
+      "0x0",
+      "0xf8",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7501310"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xd1c10",
+     "args": [
+      "0x7500a78",
+      "0x0",
+      "0x10",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500a78"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xcd018",
+     "args": [
+      "0x7500a8c",
+      "0x0",
+      "0x20",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500a8c"
+    },
+    {
+     "name": "__memset_chk",
+     "caller": "0xcc5ec",
+     "args": [
+      "0x7500aac",
+      "0x0",
+      "0x10",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500aac"
+    },
+    {
+     "name": "memset",
+     "caller": "0x7d6e0",
+     "args": [
+      "0x7500c68",
+      "0x0",
+      "0x400",
+      "0xffffffffffffffff"
+     ],
+     "ret": "0x7500c68"
+    },
+    {
+     "name": "fopen",
+     "caller": "0x7da6c",
+     "args": [
+      "0x1398c",
+      "0x14bd6",
+      "0x80",
+      "0x7102b58"
+     ],
+     "ret": "0x78ff000"
+    },
+    {
+     "name": "fread",
+     "caller": "0x7da88",
+     "args": [
+      "0x7102b68",
+      "0x1",
+      "0x80",
+      "0x78ff000"
+     ],
+     "ret": "0x80"
+    },
+    {
+     "name": "fclose",
+     "caller": "0x7da94",
+     "args": [
+      "0x78ff000",
+      "0x1",
+      "0x80",
+      "0x78ff000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7102a90",
+      "0x18b30",
+      "0x70",
+      "0x188b0"
+     ],
+     "ret": "0x7102a90"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7102b00",
+      "0x71029f8",
+      "0x10",
+      "0x188b0"
+     ],
+     "ret": "0x7102b00"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d7f4",
+     "args": [
+      "0x7500cb8",
+      "0x7102b64",
+      "0x2",
+      "0x188b0"
+     ],
+     "ret": "0x7500cb8"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d804",
+     "args": [
+      "0x7500cba",
+      "0x7102be8",
+      "0x40",
+      "0x188b0"
+     ],
+     "ret": "0x7500cba"
+    },
+    {
+     "name": "gettimeofday",
+     "caller": "0x9157c",
+     "args": [
+      "0x7102ad8",
+      "0x0",
+      "0x80",
+      "0x7102b58"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d7f4",
+     "args": [
+      "0x7500cfa",
+      "0x7102b64",
+      "0x2",
+      "0x7102b58"
+     ],
+     "ret": "0x7500cfa"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d804",
+     "args": [
+      "0x7500cfc",
+      "0x7102b68",
+      "0x8",
+      "0x7102b58"
+     ],
+     "ret": "0x7500cfc"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7500d04",
+      "0x18b30",
+      "0x24",
+      "0x7102b58"
+     ],
+     "ret": "0x7500d04"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7500d28",
+      "0x7102c38",
+      "0x10",
+      "0x7102b58"
+     ],
+     "ret": "0x7500d28"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7d988",
+     "args": [
+      "0x7500cb8",
+      "0x7102c80",
+      "0x40",
+      "0x188b0"
+     ],
+     "ret": "0x7500cb8"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b998",
+     "args": [
+      "0x7102bc0",
+      "0x7102c80",
+      "0x40",
+      "0x0"
+     ],
+     "ret": "0x7102bc0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b628",
+     "args": [
+      "0x7102c00",
+      "0x18b30",
+      "0x30",
+      "0x0"
+     ],
+     "ret": "0x7102c00"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x8b4e0",
+     "args": [
+      "0x7102c30",
+      "0x7102b28",
+      "0x10",
+      "0x0"
+     ],
+     "ret": "0x7102c30"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x7da08",
+     "args": [
+      "0x7102d30",
+      "0x7102c80",
+      "0x30",
+      "0x188b0"
+     ],
+     "ret": "0x7102d30"
+    },
+    {
+     "name": "__memcpy_chk",
+     "caller": "0x7c0e4",
+     "args": [
+      "0x7102b28",
+      "0x7102d30",
+      "0x30",
+      "0x188"
+     ],
+     "ret": "0x7102b28"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x7826c",
+     "args": [
+      "0x12e3c",
+      "0x10",
+      "0x12e3c",
+      "0x7a10000"
+     ],
+     "ret": "0x200"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x782b0",
+     "args": [
+      "0x40",
+      "0x4",
+      "0x12e3c",
+      "0x7a10000"
+     ],
+     "ret": "0x7503b10"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78574",
+     "args": [
+      "0x7503b10",
+      "0x0",
+      "0x100",
+      "0x7a10000"
+     ],
+     "ret": "0x7503b10"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x7826c",
+     "args": [
+      "0x155d2",
+      "0x10",
+      "0x155d2",
+      "0x7a10000"
+     ],
+     "ret": "0x2"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x782b0",
+     "args": [
+      "0x1",
+      "0x4",
+      "0x155d2",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c10"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78574",
+     "args": [
+      "0x7503c10",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c10"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x787c4",
+     "args": [
+      "0x20",
+      "0x4",
+      "0x87",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c20"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78854",
+     "args": [
+      "0x7503c20",
+      "0x0",
+      "0x80",
+      "0x7a10000"
+     ],
+     "ret": "0x7503c20"
+    },
+    {
+     "name": "calloc",
+     "caller": "0x787c4",
+     "args": [
+      "0x1",
+      "0x4",
+      "0x9",
+      "0x7a10000"
+     ],
+     "ret": "0x7503ca0"
+    },
+    {
+     "name": "memset",
+     "caller": "0x78854",
+     "args": [
+      "0x7503ca0",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x7503ca0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501408",
+      "0x0",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c1ec",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c230",
+     "args": [
+      "0x7501490",
+      "0x7501490",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501490",
+      "0x7501490",
+      "0x4",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c2a4",
+     "args": [
+      "0x7501690",
+      "0x7501690",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501690",
+      "0x7501690",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "clock_gettime",
+     "caller": "0x4c2e4",
+     "args": [
+      "0x1",
+      "0x7102f78",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c30c",
+     "args": [
+      "0x7501848",
+      "0x7501848",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501848",
+      "0x7501848",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4c3c0",
+     "args": [
+      "0x75018a0",
+      "0x75018a0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75018a0",
+      "0x0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501668",
+      "0x0",
+      "0x0",
+      "0x7a10000"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x4e4b0",
+     "args": [
+      "0x75014d8",
+      "0x75014d8",
+      "0x7c02800",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x4e4c0",
+     "args": [
+      "0x14d2a",
+      "0x75014d8",
+      "0x7c02800",
+      "0x20"
+     ],
+     "ret": "0x3"
+    },
+    {
+     "name": "memmove",
+     "caller": "0x407fc",
+     "args": [
+      "0x7501501",
+      "0x14d2a",
+      "0x3",
+      "0x20"
+     ],
+     "ret": "0x7501501"
+    },
+    {
+     "name": "strlen",
+     "caller": "0x6cc3c",
+     "args": [
+      "0x7501501",
+      "0x14d2a",
+      "0x3",
+      "0x20"
+     ],
+     "ret": "0x3"
+    },
+    {
+     "name": "malloc",
+     "caller": "0xaf010",
+     "args": [
+      "0x20",
+      "0x7c02800",
+      "0x7c02820",
+      "0x20"
+     ],
+     "ret": "0x7503cb0"
+    },
+    {
+     "name": "memcpy",
+     "caller": "0x4e630",
+     "args": [
+      "0x7503cb0",
+      "0x7c02800",
+      "0x20",
+      "0x20"
+     ],
+     "ret": "0x7503cb0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x75014d8",
+      "0x7c02800",
+      "0x20",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "memset",
+     "caller": "0x4e520",
+     "args": [
+      "0x7102f80",
+      "0x0",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x7102f80"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x6b594",
+     "args": [
+      "0x7501740",
+      "0x7501740",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_lock",
+     "caller": "0x6b264",
+     "args": [
+      "0x7501710",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_cond_broadcast",
+     "caller": "0x6b270",
+     "args": [
+      "0x75016e0",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501710",
+      "0x7501710",
+      "0x6",
+      "0x20"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_create",
+     "caller": "0x6b5d0",
+     "args": [
+      "0x75016d8",
+      "0x0",
+      "0x6b420",
+      "0x75016d0"
+     ],
+     "ret": "0x0"
+    },
+    {
+     "name": "pthread_mutex_unlock",
+     "caller": "0x6b12c",
+     "args": [
+      "0x7501740",
+      "0x0",
+      "0x6b420",
+      "0x75016d0"
+     ],
+     "ret": "0x0"
+    }
+   ],
+   "invalid": [],
+   "threads": [
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x7501b08",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e000",
+     "caller": "0x6b5d0",
+     "transition": 33634
+    },
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x7501c80",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e100",
+     "caller": "0x6b5d0",
+     "transition": 33634
+    },
+    {
+     "start_routine": "0x6b420",
+     "arg": "0x75016d0",
+     "attr_hex": null,
+     "synthetic_tid": "0x7a1e200",
+     "caller": "0x6b5d0",
+     "transition": 33854
+    }
+   ]
+  }
+ }
+}

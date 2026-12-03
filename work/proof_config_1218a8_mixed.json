@@ -1,0 +1,21 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1218a8",
+  "source": "work/ida_decompile_stable/0x1218a8_0x1218a8.c",
+  "output": "work/proof_1218a8_mixed.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_1218a8_mixed.json",
+  "ida_repair": null,
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x2194b511fb9aa767"
+    },
+    {
+      "state": "0xbd667ea88f6b41a5"
+    }
+  ]
+}

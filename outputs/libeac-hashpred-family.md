@@ -71,7 +71,8 @@ Status as of this write-up. A scan listed as *running* is still going in the bac
 | `[−2^32, 0)` | none | done |
 | natural loop domain `{0x30 + 32·i : 0 ≤ i < 16725}` = every `v750` from the entry value `0x82AB0` down to the exit value `0x30` | **none** | done |
 | `[0, 2^40)` | `0x3F` only | done (352 s) |
-| `[−2^40, 0)`, cube scaling | — | running → `outputs/libeac-hashpred-1dea88-v674.json` |
+| `[−2^40, 0)` | none | done (288 s) |
+| SAT cube scaling (all bits above the low k fixed to 0, `x ≠ 0x3F`) | k=8: unsat 1.2 s; k=12: unsat 2.7 s; k=16: unsat 77.4 s | done: still exponential, so 64 bits is far out of reach → `outputs/libeac-hashpred-1dea88-v674.json` |
 
 Consequences for `0x1DEA88` **[exhaustive over the stated domain]**:
 

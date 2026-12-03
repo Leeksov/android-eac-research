@@ -1,0 +1,451 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic (post-BeginSession relocated model; JNI generic defaults; artificial property/maps inputs); cipher identification from taps of protected handlers",
+ "stage2": "RC4 KSA keyed with the 32-byte record trailer, then PRGA: i+=1; j+=S[i]; swap; t=S[i]+S[j]; t2=S[(i<<5^j>>3)]+S[(j<<5^i>>3)]; out=(S[t]+S[t2^0xAA]) ^ S[j+S[i]]; payload ^= out (see work/reporters2_rc4plus.py variant C)",
+ "stage1": "per-byte XOR, K_pos = byte (pos mod 4) of a 32-bit chained state; state update = MBA-obfuscated multiply/xorshift mixer in 10-bit limbs (bfi #20,#12), input includes the previous plaintext byte; closed form not recovered",
+ "rows": [
+  {
+   "reporter": "root",
+   "variant": "root_zygisk",
+   "type": "0x9591f867",
+   "record_u16_at_4": 2,
+   "payload_len": 64,
+   "stage1_output_at_ctor": "a684cef1c0e15374def6b83d648ab0f256c6fc102ab1cf65e858c8a00bc2cbd989bf1f72f3742be8ff7f1c98629ef7b7ec1c9f66a00d1c76cabf9d3784995b14",
+   "queued_payload": "2759fbed4d9e0b9c32c60fcbd83a09b1d738b7dc1bcec9035484c5f6a9260f48ce62871cd97a3638832c0397e736009dc3c8234540f91e246671286e3a3553dc",
+   "trailer": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "trailer_first_24_bytes_equal_prng_outputs_2_to_4": true,
+   "stage2_rc4plus_variant_reproduces_queued_payload": true,
+   "stage2_decrypt_of_queued": "a684cef1c0e15374def6b83d648ab0f256c6fc102ab1cf65e858c8a00bc2cbd989bf1f72f3742be8ff7f1c98629ef7b7ec1c9f66a00d1c76cabf9d3784995b14"
+  },
+  {
+   "reporter": "memory",
+   "variant": "memory_one",
+   "type": "0xa6bb9cb5",
+   "record_u16_at_4": 2,
+   "payload_len": 128,
+   "stage1_output_at_ctor": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b454463202aceb7daded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc237339e4232e35920c12e748f9906e43f2cfb8e17af60b484d2d9fe6688c052317ec62c23e58f93b2b118fe354443867c949a8a4593c5b8b02c5417c0c36d342f4d08",
+   "queued_payload": "70d2735a8a275eddba285002ab42e05b65e8e82575cde0facf68591090e6687a3a7075fffbf9f798cec6a81b10a8c74b7aa9cc8dbf15640b3f14d540f36e3ffb46995a6bf5c0ab904cd44ae46974736a9f0d8b0c9c95cea8613061b31cef5e3449d7b201b1ca8ec07c6cc2896d427866c9f48994edc0b76ab47ad54fc52161b2",
+   "trailer": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "trailer_first_24_bytes_equal_prng_outputs_2_to_4": true,
+   "stage2_rc4plus_variant_reproduces_queued_payload": true,
+   "stage2_decrypt_of_queued": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b454463202aceb7daded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc237339e4232e35920c12e748f9906e43f2cfb8e17af60b484d2d9fe6688c052317ec62c23e58f93b2b118fe354443867c949a8a4593c5b8b02c5417c0c36d342f4d08",
+   "stage1_taps_path_region": [
+    {
+     "pos": 38,
+     "p": 199,
+     "c": 215,
+     "k": 16,
+     "p_chr": null
+    },
+    {
+     "pos": 39,
+     "p": 32,
+     "c": 72,
+     "k": 104,
+     "p_chr": " "
+    },
+    {
+     "pos": 40,
+     "p": 47,
+     "c": 178,
+     "k": 157,
+     "p_chr": "/"
+    },
+    {
+     "pos": 41,
+     "p": 100,
+     "c": 149,
+     "k": 241,
+     "p_chr": "d"
+    },
+    {
+     "pos": 42,
+     "p": 97,
+     "c": 183,
+     "k": 214,
+     "p_chr": "a"
+    },
+    {
+     "pos": 43,
+     "p": 116,
+     "c": 20,
+     "k": 96,
+     "p_chr": "t"
+    },
+    {
+     "pos": 44,
+     "p": 97,
+     "c": 149,
+     "k": 244,
+     "p_chr": "a"
+    },
+    {
+     "pos": 45,
+     "p": 47,
+     "c": 0,
+     "k": 47,
+     "p_chr": "/"
+    },
+    {
+     "pos": 46,
+     "p": 108,
+     "c": 48,
+     "k": 92,
+     "p_chr": "l"
+    },
+    {
+     "pos": 47,
+     "p": 111,
+     "c": 97,
+     "k": 14,
+     "p_chr": "o"
+    },
+    {
+     "pos": 48,
+     "p": 99,
+     "c": 85,
+     "k": 54,
+     "p_chr": "c"
+    },
+    {
+     "pos": 49,
+     "p": 97,
+     "c": 125,
+     "k": 28,
+     "p_chr": "a"
+    },
+    {
+     "pos": 50,
+     "p": 108,
+     "c": 112,
+     "k": 28,
+     "p_chr": "l"
+    },
+    {
+     "pos": 51,
+     "p": 47,
+     "c": 174,
+     "k": 129,
+     "p_chr": "/"
+    },
+    {
+     "pos": 52,
+     "p": 116,
+     "c": 95,
+     "k": 43,
+     "p_chr": "t"
+    },
+    {
+     "pos": 53,
+     "p": 109,
+     "c": 225,
+     "k": 140,
+     "p_chr": "m"
+    },
+    {
+     "pos": 54,
+     "p": 112,
+     "c": 102,
+     "k": 22,
+     "p_chr": "p"
+    },
+    {
+     "pos": 55,
+     "p": 47,
+     "c": 89,
+     "k": 118,
+     "p_chr": "/"
+    },
+    {
+     "pos": 56,
+     "p": 115,
+     "c": 147,
+     "k": 224,
+     "p_chr": "s"
+    },
+    {
+     "pos": 57,
+     "p": 97,
+     "c": 218,
+     "k": 187,
+     "p_chr": "a"
+    },
+    {
+     "pos": 58,
+     "p": 109,
+     "c": 96,
+     "k": 13,
+     "p_chr": "m"
+    },
+    {
+     "pos": 59,
+     "p": 112,
+     "c": 25,
+     "k": 105,
+     "p_chr": "p"
+    },
+    {
+     "pos": 60,
+     "p": 108,
+     "c": 77,
+     "k": 33,
+     "p_chr": "l"
+    },
+    {
+     "pos": 61,
+     "p": 101,
+     "c": 194,
+     "k": 167,
+     "p_chr": "e"
+    },
+    {
+     "pos": 62,
+     "p": 46,
+     "c": 55,
+     "k": 25,
+     "p_chr": "."
+    },
+    {
+     "pos": 63,
+     "p": 115,
+     "c": 51,
+     "k": 64,
+     "p_chr": "s"
+    },
+    {
+     "pos": 64,
+     "p": 111,
+     "c": 158,
+     "k": 241,
+     "p_chr": "o"
+    }
+   ],
+   "stage1_taps_check_c_equals_ciphertext_at_ctor": false
+  },
+  {
+   "reporter": "memory",
+   "variant": "memory_one_b",
+   "type": "0xa6bb9cb5",
+   "record_u16_at_4": 2,
+   "payload_len": 128,
+   "stage1_output_at_ctor": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b4544655a7e4da7caded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc2416ce61daa7f14263c4ed93be78a44ee719014d2ea9aef48eea0370216079c905c765290633c97b170486cacbad973881c8c342aaf6202d0cd6f854a2fefe91e018b",
+   "queued_payload": "70d2735a8a275eddba285002ab42e05b65e8e82575cde0facf685910f743204b3b7075fffbf9f798cec6a81b10a8c74b7aa9cc8dbf15640b3f14d540f36e49a43ec6c2f7b8c656f0e1603468c9a52e0105c8cef6c759f2d1a854ff74d24e7c84376434b2b5c94f90eef53c1398b6f070779bb53357a0565126f039cd18102d31",
+   "trailer": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "trailer_first_24_bytes_equal_prng_outputs_2_to_4": true,
+   "stage2_rc4plus_variant_reproduces_queued_payload": true,
+   "stage2_decrypt_of_queued": "f10f4646075806355618e7f417f25918e416a3e944b2e69c73b4544655a7e4da7caded91d1f7ea48b295b71495003061557d70ae5fe1665993da60194dc2416ce61daa7f14263c4ed93be78a44ee719014d2ea9aef48eea0370216079c905c765290633c97b170486cacbad973881c8c342aaf6202d0cd6f854a2fefe91e018b",
+   "stage1_taps_path_region": [
+    {
+     "pos": 38,
+     "p": 229,
+     "c": 244,
+     "k": 17,
+     "p_chr": null
+    },
+    {
+     "pos": 39,
+     "p": 32,
+     "c": 72,
+     "k": 104,
+     "p_chr": " "
+    },
+    {
+     "pos": 40,
+     "p": 47,
+     "c": 178,
+     "k": 157,
+     "p_chr": "/"
+    },
+    {
+     "pos": 41,
+     "p": 100,
+     "c": 149,
+     "k": 241,
+     "p_chr": "d"
+    },
+    {
+     "pos": 42,
+     "p": 97,
+     "c": 183,
+     "k": 214,
+     "p_chr": "a"
+    },
+    {
+     "pos": 43,
+     "p": 116,
+     "c": 20,
+     "k": 96,
+     "p_chr": "t"
+    },
+    {
+     "pos": 44,
+     "p": 97,
+     "c": 149,
+     "k": 244,
+     "p_chr": "a"
+    },
+    {
+     "pos": 45,
+     "p": 47,
+     "c": 0,
+     "k": 47,
+     "p_chr": "/"
+    },
+    {
+     "pos": 46,
+     "p": 108,
+     "c": 48,
+     "k": 92,
+     "p_chr": "l"
+    },
+    {
+     "pos": 47,
+     "p": 111,
+     "c": 97,
+     "k": 14,
+     "p_chr": "o"
+    },
+    {
+     "pos": 48,
+     "p": 99,
+     "c": 85,
+     "k": 54,
+     "p_chr": "c"
+    },
+    {
+     "pos": 49,
+     "p": 97,
+     "c": 125,
+     "k": 28,
+     "p_chr": "a"
+    },
+    {
+     "pos": 50,
+     "p": 108,
+     "c": 112,
+     "k": 28,
+     "p_chr": "l"
+    },
+    {
+     "pos": 51,
+     "p": 47,
+     "c": 174,
+     "k": 129,
+     "p_chr": "/"
+    },
+    {
+     "pos": 52,
+     "p": 116,
+     "c": 95,
+     "k": 43,
+     "p_chr": "t"
+    },
+    {
+     "pos": 53,
+     "p": 109,
+     "c": 225,
+     "k": 140,
+     "p_chr": "m"
+    },
+    {
+     "pos": 54,
+     "p": 112,
+     "c": 102,
+     "k": 22,
+     "p_chr": "p"
+    },
+    {
+     "pos": 55,
+     "p": 47,
+     "c": 89,
+     "k": 118,
+     "p_chr": "/"
+    },
+    {
+     "pos": 56,
+     "p": 115,
+     "c": 147,
+     "k": 224,
+     "p_chr": "s"
+    },
+    {
+     "pos": 57,
+     "p": 97,
+     "c": 218,
+     "k": 187,
+     "p_chr": "a"
+    },
+    {
+     "pos": 58,
+     "p": 109,
+     "c": 96,
+     "k": 13,
+     "p_chr": "m"
+    },
+    {
+     "pos": 59,
+     "p": 112,
+     "c": 25,
+     "k": 105,
+     "p_chr": "p"
+    },
+    {
+     "pos": 60,
+     "p": 108,
+     "c": 77,
+     "k": 33,
+     "p_chr": "l"
+    },
+    {
+     "pos": 61,
+     "p": 101,
+     "c": 194,
+     "k": 167,
+     "p_chr": "e"
+    },
+    {
+     "pos": 62,
+     "p": 88,
+     "c": 65,
+     "k": 25,
+     "p_chr": "X"
+    },
+    {
+     "pos": 63,
+     "p": 46,
+     "c": 108,
+     "k": 66,
+     "p_chr": "."
+    },
+    {
+     "pos": 64,
+     "p": 115,
+     "c": 230,
+     "k": 149,
+     "p_chr": "s"
+    },
+    {
+     "pos": 65,
+     "p": 111,
+     "c": 29,
+     "k": 114,
+     "p_chr": "o"
+    }
+   ],
+   "stage1_taps_check_c_equals_ciphertext_at_ctor": false
+  },
+  {
+   "reporter": "hardware",
+   "variant": "hardware",
+   "type": "0x3fe8e969",
+   "record_u16_at_4": 2,
+   "payload_len": 128,
+   "stage1_output_at_ctor": "e8a5a9a9742f67dcf9576b73642013d46ab024cf437b66ecf9636dbcfa4a0c1e0c9fa91253d6ea63b006d9aa6345b4354cc9a49714ea9c51a156fd47178bdd18d38b31309eb3e561cb2b154f05b36799742f9367afd5172fded0b7d4f8e261a4d8cd3cea79721563663b3ca909f7e01f70a10b348af13a06974566487f22c40f",
+   "queued_payload": "69789cb5f9503f341567dc85d890aa97eb4e6f037204608a45bf60ea58aec88f4b42317c79d8f7b3cc55c6a5e6ed431f631d18b4f41e9e030d98481ea927d5d00b5059b832538fdff370c6ad88f838086535b70b87c40b5e41865ea7b63c4156bd396b645b0a2abbe462ba63e2c90ce333101165df81a13834ff706a8e2ce8b5",
+   "trailer": "c5e57893bf1eb9aae11ec754ba24b550b6f5dfeca96e60ca2d9b4a1288b9fa86",
+   "trailer_first_24_bytes_equal_prng_outputs_2_to_4": true,
+   "stage2_rc4plus_variant_reproduces_queued_payload": true,
+   "stage2_decrypt_of_queued": "e8a5a9a9742f67dcf9576b73642013d46ab024cf437b66ecf9636dbcfa4a0c1e0c9fa91253d6ea63b006d9aa6345b4354cc9a49714ea9c51a156fd47178bdd18d38b31309eb3e561cb2b154f05b36799742f9367afd5172fded0b7d4f8e261a4d8cd3cea79721563663b3ca909f7e01f70a10b348af13a06974566487f22c40f"
+  }
+ ]
+}

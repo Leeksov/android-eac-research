@@ -1,0 +1,129 @@
+{
+ "evidence": "machine replay of one handler visit from a captured synthetic frame",
+ "0x27db90": {
+  "frame_before": {
+   "0x80": "0x10006",
+   "0x110": "0x0",
+   "0x118": "0x0",
+   "0x1f0": "0x0",
+   "0x200": "0xec086c4",
+   "0x238": "0xe1eb3bb9b742514a",
+   "0x240": "0x3a35c7eaa167a30b",
+   "0x248": "0x0",
+   "0x250": "0x0",
+   "0x2b0": "0x0"
+  },
+  "after": {
+   "0x80": "0x6be067ffede22c5f",
+   "0x110": "0x69d05a721035876c",
+   "0x118": "0x4722772a6bf19ac9",
+   "0x1f0": "0xbcb3117b2c415da1",
+   "0x200": "0xec086c4",
+   "0x238": "0xbd2eb90707e57eef",
+   "0x240": "0xce36b956164e2a2b",
+   "0x248": "0xa04a269122424079",
+   "0x250": "0xe92fcb9f091daa65",
+   "0x2b0": "0xc7a70e11b1d5a9f7",
+   "0x360": "0x69d05a721035876c",
+   "0x368": "0x4722772a6bf19ac9",
+   "0x370": "0xbd2eb90707e57eef",
+   "0x378": "0xce36b956164e2a2b",
+   "0x380": "0x0",
+   "0x388": "0x2f4000",
+   "0x390": "0x0",
+   "0x398": "0x0"
+  },
+  "patched": {
+   "0x12670": [
+    "0x110",
+    "0x360"
+   ],
+   "0x12678": [
+    "0x118",
+    "0x368"
+   ],
+   "0x127c0": [
+    "0x238",
+    "0x370"
+   ],
+   "0x127c8": [
+    "0x240",
+    "0x378"
+   ],
+   "0x12980": []
+  },
+  "multiplier_sensitivity_to_frame_qwords": {
+   "0x8": "emulation error (address/state slot)",
+   "0xe8": "emulation error (address/state slot)",
+   "0x248": "emulation error (address/state slot)",
+   "0x2c0": "emulation error (address/state slot)",
+   "0x2c8": "emulation error (address/state slot)",
+   "0x2d0": "emulation error (address/state slot)",
+   "0x310": "emulation error (address/state slot)"
+  }
+ },
+ "0x27771c": {
+  "frame_before": {
+   "0x80": "0x7500000",
+   "0x110": "0x69d05a721035876c",
+   "0x118": "0x4722772a6bf19ac9",
+   "0x1f0": "0xbcb3117b2c415da1",
+   "0x200": "0x84314cab309ea781",
+   "0x238": "0xbd2eb90707e57eef",
+   "0x240": "0xce36b956164e2a2b",
+   "0x248": "0x0",
+   "0x250": "0xe92fcb9f091daa65",
+   "0x2b0": "0xc7a70e11b1d5a9f7"
+  },
+  "after": {
+   "0x80": "0xb670de75b11d669",
+   "0x110": "0xd9b58caed613b5b2",
+   "0x118": "0x26dd358a8a9b465a",
+   "0x1f0": "0xf3b5ad1a158b369",
+   "0x200": "0x84314cab309ea781",
+   "0x238": "0xed4f9aa2563f3edf",
+   "0x240": "0x2d031ac51f452c73",
+   "0x248": "0x5ef864524f2c4a9",
+   "0x250": "0x9bfa743a22bc35cf",
+   "0x2b0": "0x42e525c58fef6c69",
+   "0x360": "0x0",
+   "0x368": "0x0",
+   "0x370": "0x0",
+   "0x378": "0x0",
+   "0x380": "0xd9b58caed613b5b2",
+   "0x388": "0x26dd358a8a9b465a",
+   "0x390": "0xed4f9aa2563f3edf",
+   "0x398": "0x2d031ac51f452c73"
+  },
+  "patched": {
+   "0x127d0": [
+    "0x110",
+    "0x380"
+   ],
+   "0x127d8": [
+    "0x118",
+    "0x388"
+   ],
+   "0x12650": [
+    "0x238",
+    "0x390"
+   ],
+   "0x12658": [
+    "0x240",
+    "0x398"
+   ],
+   "0x129e0": [],
+   "0x129e8": [],
+   "0x129f0": []
+  },
+  "multiplier_sensitivity_to_frame_qwords": {
+   "0x8": "emulation error (address/state slot)",
+   "0xe8": "emulation error (address/state slot)",
+   "0x1e0": "emulation error (address/state slot)",
+   "0x2c0": "emulation error (address/state slot)",
+   "0x2c8": "emulation error (address/state slot)",
+   "0x2d0": "emulation error (address/state slot)",
+   "0x310": "emulation error (address/state slot)"
+  }
+ }
+}

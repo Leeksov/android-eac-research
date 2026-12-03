@@ -1,0 +1,349 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "evidence": "synthetic: post-BeginSession(mode 1) model; all server-side packets are artificial; framing from readable 0x5C7A4/0x5C4B8/0x5C2CC/0x5CAD4/0x4CDF0",
+ "packet_header": "u16 version(2) | u16 flags | u64 connection_id | u64 sequence | u32 crc32c(init 0, field zeroed) | fragment",
+ "message_header": "u32 total_len | u32 word1 | u32 crc32c(init 0, field zeroed) | body (u32 body[4..8] read as message type by protected 0x4D79C)",
+ "handshake": [
+  {
+   "step": "server_connect_request_flags_0x8",
+   "inbound_hex": "02000800887766554433221100000000000000007f8cb904",
+   "client_packets": [
+    {
+     "client_data": "0x7c0e000",
+     "data_ptr": "0x75015b8",
+     "size": 24,
+     "data_hex": "0200130088776655443322114324d4c95b6621e106115af5"
+    }
+   ]
+  },
+  {
+   "step": "server_accept_flags_0x20_seq_eq_client_nonce",
+   "inbound_hex": "0200200088776655443322114324d4c95b6621e1b49e8d61",
+   "client_packets": [
+    {
+     "client_data": "0x7c0e000",
+     "data_ptr": "0x75015b8",
+     "size": 24,
+     "data_hex": "02004700887766554433221100000000000000000769723c"
+    }
+   ],
+   "conn_id_after": "0x1122334455667788"
+  },
+  {
+   "step": "server_data_flags_0x3_msgtype_0",
+   "inbound_hex": "0200030088776655443322110000000000000000972ccfb62c000000000000004ab7e3ba0000000000000000000000000000000000000000000000000000000000000000",
+   "client_packets": [
+    {
+     "client_data": "0x7c0e000",
+     "data_ptr": "0x7501e20",
+     "size": 24,
+     "data_hex": "0200070088776655443322110000000000000000c0eb4b7e"
+    }
+   ]
+  }
+ ],
+ "message_type_scan_body_word1": {
+  "0": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "1": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "2": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "3": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "4": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "5": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "6": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "7": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "8": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "9": {
+   "protected_transitions": 27,
+   "analytics": [
+    "NoConnectionResetV2E"
+   ],
+   "readable": [
+    "0x4dec0",
+    "0x4d2ac",
+    "0x40748",
+    "0x4f8a4",
+    "0x3bf54",
+    "0x49630",
+    "0x6caf4",
+    "0x4a148",
+    "0x58714",
+    "0x4a27c",
+    "0x57e0c",
+    "0x5b654"
+   ]
+  },
+  "10": {
+   "protected_transitions": 27,
+   "analytics": [],
+   "readable": [
+    "0x4e1a0",
+    "0x49504",
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "11": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "12": {
+   "protected_transitions": 27,
+   "analytics": [
+    "NoConnectionResetV2B"
+   ],
+   "readable": [
+    "0x4e1a0",
+    "0x4d2ac",
+    "0x40748",
+    "0x4f8a4",
+    "0x3bf54",
+    "0x49630",
+    "0x6caf4",
+    "0x4a148",
+    "0x58714",
+    "0x4a27c",
+    "0x57e0c",
+    "0x5b654"
+   ]
+  },
+  "13": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "14": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "15": {
+   "protected_transitions": 27,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ],
+   "readable": [
+    "0x4dec0",
+    "0x4d2ac",
+    "0x40748",
+    "0x4f8a4",
+    "0x3bf54",
+    "0x49630",
+    "0x6caf4",
+    "0x4a148",
+    "0x58714",
+    "0x4a27c",
+    "0x57e0c",
+    "0x5b654"
+   ]
+  },
+  "16": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "17": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "18": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "19": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "20": {
+   "protected_transitions": 27,
+   "analytics": [
+    "NoConnectionResetV2D"
+   ],
+   "readable": [
+    "0x4dec0",
+    "0x4d2ac",
+    "0x40748",
+    "0x4f8a4",
+    "0x3bf54",
+    "0x49630",
+    "0x6caf4",
+    "0x4a148",
+    "0x58714",
+    "0x4a27c",
+    "0x57e0c",
+    "0x5b654"
+   ]
+  },
+  "21": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "22": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "23": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "24": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  },
+  "25": {
+   "protected_transitions": 25,
+   "analytics": [],
+   "readable": [
+    "0x6b2c4",
+    "0x6b23c",
+    "0x6c2e4",
+    "0x6bf10"
+   ]
+  }
+ }
+}

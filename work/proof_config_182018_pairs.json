@@ -1,0 +1,18 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x182018",
+  "source": "work/ida_decompile_redo/0x182018_0x182018.c",
+  "output": "work/proof_182018_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_182018_pairs.json",
+  "ida_repair": "data item at the JUMPOUT target 0x182460 converted to code; function created",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xb22dab9b075b19c3"
+    }
+  ]
+}

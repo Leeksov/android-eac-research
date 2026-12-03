@@ -1,0 +1,27 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x17a4c4",
+  "source": "work/ida_decompile_redo/0x17a4c4_0x17a4c4.c",
+  "output": "work/proof_17a4c4_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_17a4c4_pairs.json",
+  "ida_repair": "data items at the JUMPOUT target 0x17ac44 and at 0x17ae54 converted to code; function created",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xa86fc5d06e9c9945"
+    },
+    {
+      "state": "0xa41894da66f898a9"
+    },
+    {
+      "state": "0xe48a524acdf2e8f5"
+    },
+    {
+      "state": "0xb91977642da57c5b"
+    }
+  ]
+}

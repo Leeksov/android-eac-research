@@ -1,0 +1,21 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0xe9dc8",
+  "source": "work/ida_decompile_redo/0xe9dc8_0xe9dc8.c",
+  "output": "work/proof_e9dc8_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_e9dc8_pairs.json",
+  "ida_repair": "data items at thunk-entry targets 0xea29c and 0xec2a8-0xec2b4 converted to code; tail 0xec48c-0xeeba8 detached from sub_CB1C0; function created",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xbd4c3f4750cbc87d"
+    },
+    {
+      "state": "0xf02649a14f3a6b5d"
+    }
+  ]
+}

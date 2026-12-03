@@ -3,17 +3,17 @@
   "scope": "candidate handlers behind exact state thunks; full library reverse and runtime policy remain incomplete",
   "summary": {
     "candidate_handlers": 451,
-    "handlers_with_proven_exit_sets_for_identified_literals": 416,
-    "handlers_with_proven_paired_state_target_sets": 344,
-    "handlers_with_mixed_paired_and_target_only_sets": 38,
-    "handlers_with_proven_target_sets_only": 34,
+    "handlers_with_proven_exit_sets_for_identified_literals": 448,
+    "handlers_with_proven_paired_state_target_sets": 372,
+    "handlers_with_mixed_paired_and_target_only_sets": 41,
+    "handlers_with_proven_target_sets_only": 35,
     "handlers_with_fully_derived_local_context_effects": 3,
-    "handlers_with_only_synthetic_samples": 35,
+    "handlers_with_only_synthetic_samples": 3,
     "identified_literal_inputs": 1137,
-    "literal_inputs_with_proven_exit_sets": 1072,
-    "literal_inputs_with_proven_paired_state_target_sets": 974,
-    "literal_inputs_with_proven_target_sets_only": 98,
-    "literal_inputs_with_only_synthetic_samples": 65,
+    "literal_inputs_with_proven_exit_sets": 1131,
+    "literal_inputs_with_proven_paired_state_target_sets": 1029,
+    "literal_inputs_with_proven_target_sets_only": 102,
+    "literal_inputs_with_only_synthetic_samples": 6,
     "sample_status_counts": {
       "stable_synthetic_pair": 1075,
       "divergent_synthetic_pair": 62
@@ -70,9 +70,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 3
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 3,
+      "proof_file": "libeac-handler-38a7c-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -157,9 +157,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 4
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 4,
+      "proof_file": "libeac-handler-3d760-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -208,9 +208,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-499fc-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -452,9 +452,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-e6740-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -520,9 +520,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-e9dc8-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -747,9 +747,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-fafdc-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -851,9 +851,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "mixed_paired_and_target_only_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-102010-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -1021,9 +1021,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-10dbe8-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -1382,9 +1382,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "mixed_paired_and_target_only_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-1218a8-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -1656,9 +1656,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-134d9c-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -1900,9 +1900,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-143b98-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -1951,9 +1951,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
+      "control_flow_status": "proven_target_sets_only_for_identified_literals",
       "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "proof_file": "libeac-handler-1459b4-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2344,9 +2344,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-163054-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2361,9 +2361,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-164308-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2378,9 +2378,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 4
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "mixed_paired_and_target_only_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 3,
+      "proof_file": "libeac-handler-168c78-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2601,9 +2601,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-1784e0-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2618,9 +2618,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 4
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 4,
+      "proof_file": "libeac-handler-17a4c4-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2635,9 +2635,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-17b03c-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2686,9 +2686,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-182018-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2839,9 +2839,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 3
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 3,
+      "proof_file": "libeac-handler-18cbc0-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -2960,9 +2960,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-193c00-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3081,9 +3081,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-19b2c4-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3185,9 +3185,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-1a2aa8-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3236,9 +3236,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-1acbbc-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3357,9 +3357,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-1b6c60-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3583,9 +3583,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-1c4a44-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3651,9 +3651,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-1c86fc-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -3736,9 +3736,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 3
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 3,
+      "proof_file": "libeac-handler-1ccc8c-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -4460,9 +4460,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-1f9094-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -5074,9 +5074,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-2317d0-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -5210,9 +5210,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 2
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 2,
+      "proof_file": "libeac-handler-239894-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },
@@ -5826,9 +5826,9 @@
       "six_seed_sample_status_counts": {
         "stable_six_seed_pair": 1
       },
-      "control_flow_status": "synthetic_samples_only",
-      "literal_inputs_with_proven_pairs": 0,
-      "proof_file": null,
+      "control_flow_status": "proven_paired_state_target_sets_for_identified_literals",
+      "literal_inputs_with_proven_pairs": 1,
+      "proof_file": "libeac-handler-266344-pairs.md",
       "memory_and_register_effects": "not fully proven",
       "runtime_reachability_and_policy": "not proven"
     },

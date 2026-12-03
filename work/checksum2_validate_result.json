@@ -1,0 +1,362 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "model": "work/checksum2_model.py",
+ "machine_fit": {
+  "pass1_T_0x266344_v1": "12/12",
+  "pass1_fold_0x124120_to_0x15E750": "12/12",
+  "pass2_T_0x1F9094_v1": "12/12",
+  "pass2_fold_native_return_to_dispatch": "6/6",
+  "pass2_reference_h(R)=mix(R,0,0x79298C6F09973729)": "8/8",
+  "pass2_rule natural<=>U^V==mix(R)&&ctx168&1": "12/12",
+  "pass1_rule natural<=>U^V==mix(R)&&ctx168&1": "12/12"
+ },
+ "machine_e2e_natural": {
+  "pass1": {
+   "native_in_match": true,
+   "native_out_match": true,
+   "U": "0x7e6e7015a68ef660",
+   "V": "0xde2fa0f106a75a12",
+   "U_V_match_dispatch_entry": true,
+   "X=U^V": "0xa041d0e4a029ac72",
+   "ref=mix(R,0,Kr)": "0xa041d0e4a029ac72",
+   "python_natural": true,
+   "Kt_match_ctx_slots_at_T_visit": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "pass2": {
+   "native_in_match": true,
+   "native_out_match": true,
+   "U": "0x6d056ad1a8980e85",
+   "V": "0x2882adb6bc0078c2",
+   "U_V_match_dispatch_entry": true,
+   "X=U^V": "0x4587c76714987647",
+   "ref=mix(R,0,Kr)": "0x4587c76714987647",
+   "python_natural": true,
+   "Kt_match_ctx_slots_at_T_visit": [
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "machine_e2e_byte_probes": [
+  {
+   "byte": "none",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x35550",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x80000",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb7fcf",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb7ff0",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb7ff8",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb6000",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xc8000",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x100000",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x303fff",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x12978",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    false,
+    true
+   ],
+   "python": [
+    false,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x129d8",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    true,
+    false
+   ],
+   "python": [
+    true,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x32000",
+   "source": "outputs/libeac-checksum-dispatch.json",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x60fd2",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x3dd10",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x7187f",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x19aeec",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x2c37cc",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x297396",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb7fdf",
+   "source": "fresh machine replay",
+   "machine": [
+    false,
+    false
+   ],
+   "python": [
+    false,
+    false
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xb7fff",
+   "source": "fresh machine replay",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xc7fff",
+   "source": "fresh machine replay",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0x1c45d",
+   "source": "fresh machine replay",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  },
+  {
+   "byte": "0xbad28",
+   "source": "fresh machine replay",
+   "machine": [
+    true,
+    true
+   ],
+   "python": [
+    true,
+    true
+   ],
+   "agree": true
+  }
+ ],
+ "probe_agreement": "24/24"
+}

@@ -1,0 +1,99 @@
+{
+  "name": "0x1DEA88 v674 (0x1E0664), input v750 = 0x89BFE1D53611BDA1*ctx[0]",
+  "predicate": "AND_j h_cj(x) ^ h_c0(x) == K_j; h_c(x)=c*f(c*(x^c)); f(y)=y^((y>>32)>>(y>>60))",
+  "c0": "0xddb645c3c3419785",
+  "equations": [
+    [
+      "0xed5ed9bc8468506b",
+      "0xd84459e8b8375e03"
+    ],
+    [
+      "0xf5b14ff5df39c529",
+      "0x509b7b815614ac46"
+    ],
+    [
+      "0xe38919526f9983c5",
+      "0x9fe37a0fa900691d"
+    ]
+  ],
+  "structure": {
+    "f_involution_z3": "proven",
+    "all_multipliers_odd": true,
+    "h_inverse_random_checks": true
+  },
+  "planted_search": {
+    "candidates_checked": 227819,
+    "solutions": [
+      {
+        "x": "0x3f",
+        "class": "small"
+      }
+    ],
+    "single_equation_hits": [
+      [
+        "0x3f"
+      ],
+      [
+        "0x3f"
+      ],
+      [
+        "0x3f"
+      ]
+    ]
+  },
+  "exhaustive_scans": [
+    {
+      "label": "[0, 2^40)",
+      "lo": "0x0",
+      "count": 1099511627776,
+      "step": "0x1",
+      "solutions": [
+        "0x000000000000003f"
+      ],
+      "scanner_summary": "DONE count=1099511627776 all=1 eq0=1 eq1=1 eq2=1",
+      "seconds": 352.1
+    },
+    {
+      "label": "[-2^40, 0)",
+      "lo": "0xffffff0000000000",
+      "count": 1099511627776,
+      "step": "0x1",
+      "solutions": [],
+      "scanner_summary": "DONE count=1099511627776 all=0 eq0=0 eq1=0 eq2=0",
+      "seconds": 288.2
+    },
+    {
+      "label": "natural loop counter domain {0x82AB0 - 32k : 1 <= k <= 16725} = {0x30 + 32i}",
+      "lo": "0x30",
+      "count": 16725,
+      "step": "0x20",
+      "solutions": [],
+      "scanner_summary": "DONE count=16725 all=0 eq0=0 eq1=0 eq2=0",
+      "seconds": 0.0
+    }
+  ],
+  "all_solutions_found": [
+    "0x3f"
+  ],
+  "sat_cube_scaling": [
+    {
+      "free_low_bits": 8,
+      "status": "unsat",
+      "seconds": 1.2
+    },
+    {
+      "free_low_bits": 12,
+      "status": "unsat",
+      "seconds": 2.7
+    },
+    {
+      "free_low_bits": 16,
+      "status": "unsat",
+      "seconds": 77.4
+    }
+  ],
+  "random_function_estimate": {
+    "note": "heuristic only: if h_cj ^ h_c0 behaved like independent random 64-bit functions, the expected number of solutions other than the planted one is 2^64 * 2^(-64*n_eq)",
+    "log2_expected_spurious_solutions": -128
+  }
+}

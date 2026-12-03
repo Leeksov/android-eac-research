@@ -1,0 +1,18 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1784e0",
+  "source": "work/ida_decompile_redo/0x1784e0_0x1784e0.c",
+  "output": "work/proof_1784e0_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_1784e0_pairs.json",
+  "ida_repair": "tail chunk 0x178e14-0x17a4c4 (the JUMPOUT target) detached from thunk owner sub_CDCE4; function end set to 0x17a4c4",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xbd1597dcfb43a5dd"
+    }
+  ]
+}

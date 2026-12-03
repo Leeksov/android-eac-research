@@ -1,0 +1,24 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x38a7c",
+  "source": "work/ida_decompile_redo/0x38a7c_0x38a7c.c",
+  "output": "work/proof_38a7c_pairs.json",
+  "method": "idaproofs: proofs-B automatic whole-function symbolic execution (work/proofsB_symexec.py) on IDA-repaired Hex-Rays pseudocode; no manual bindings",
+  "runner": "python3 work/idaproofs_prove.py --config work/proof_config_38a7c_pairs.json",
+  "ida_repair": "function entry moved from 0x38a74 to 0x38a7c (two dead instructions after thunk `B` at 0x38a70 were the old entry)",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0xbf773d10eed79e09"
+    },
+    {
+      "state": "0x1df1b35ca8e3a8c3"
+    },
+    {
+      "state": "0x4f8b89cb643b4971"
+    }
+  ]
+}
