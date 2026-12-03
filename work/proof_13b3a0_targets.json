@@ -1,0 +1,79 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x13b3a0",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0x19f456d608120aa5": {
+      "remaining_boolean_selectors": [
+        "atom13",
+        "atom14",
+        "atom15",
+        "atom38",
+        "atom39",
+        "atom40",
+        "atom41",
+        "atom47",
+        "atom48",
+        "atom49",
+        "atom50",
+        "atom51",
+        "atom55",
+        "atom56",
+        "atom57",
+        "atom58",
+        "atom59",
+        "atom60",
+        "atom61"
+      ],
+      "selector_sites": {
+        "atom13": "== @ 0x13b928",
+        "atom14": "== @ 0x13b928",
+        "atom15": "== @ 0x13b948",
+        "atom38": "!= @ 0x13bfc0",
+        "atom39": "== @ 0x13bfe0",
+        "atom40": "< @ 0x13c004",
+        "atom41": "== @ 0x13c010",
+        "atom47": "> @ 0x13c17c",
+        "atom48": "<= @ 0x13c184",
+        "atom49": "> @ 0x13c18c",
+        "atom50": "!= @ 0x13c420",
+        "atom51": "!= @ 0x13c434",
+        "atom55": "!= @ 0x13c4a4",
+        "atom56": "== @ 0x13c4c4",
+        "atom57": "== @ 0x13c4e4",
+        "atom58": "== @ 0x13c4e4",
+        "atom59": "== @ 0x13c4f8",
+        "atom60": "!= @ 0x13c524",
+        "atom61": "== @ 0x13c52c"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xca620"
+        },
+        {
+          "next_state": null,
+          "target": "0xcb888"
+        },
+        {
+          "next_state": null,
+          "target": "0xd7dac"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xca620"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 16,
+      "body_calls": 0,
+      "modelling_caveats": [
+        "stack access outside the addressed local treated as opaque scratch memory"
+      ],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    }
+  }
+}

@@ -127,9 +127,11 @@
     },
     "0x224b98": {
       "bridge_start": "0x2225f8",
-      "depth": "none",
-      "report": null,
-      "results": [],
+      "depth": "paired",
+      "report": "libeac-bridge-224b98-pairs.md",
+      "results": [
+        "libeac-bridge-224b98-pairs.json"
+      ],
       "triage_report": "libeac-bridge-2225f8-triage.md"
     },
     "0xdfe6c": {

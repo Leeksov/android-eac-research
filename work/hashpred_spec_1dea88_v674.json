@@ -1,0 +1,53 @@
+{
+  "name": "0x1DEA88 v674 (0x1E0664), input v750 = 0x89BFE1D53611BDA1*ctx[0]",
+  "c0": "0xDDB645C3C3419785",
+  "equations": [
+    [
+      "0xED5ED9BC8468506B",
+      "0xD84459E8B8375E03"
+    ],
+    [
+      "0xF5B14FF5DF39C529",
+      "0x509B7B815614AC46"
+    ],
+    [
+      "0xE38919526F9983C5",
+      "0x9FE37A0FA900691D"
+    ]
+  ],
+  "extra_candidates": [
+    "0x803648207FD9ECED",
+    "0x89BFE1D53611BDA1",
+    "0x82AB0",
+    "0x20",
+    "0x3ABF5A932E6999F"
+  ],
+  "scan_ranges": [
+    [
+      "0",
+      "0x10000000000",
+      "1",
+      "[0, 2^40)"
+    ],
+    [
+      "-0x10000000000",
+      "0x10000000000",
+      "1",
+      "[-2^40, 0)"
+    ],
+    [
+      "0x30",
+      "16725",
+      "32",
+      "natural loop counter domain {0x82AB0 - 32k : 1 <= k <= 16725} = {0x30 + 32i}"
+    ]
+  ],
+  "threads": 10,
+  "sat_timeout_s": 0,
+  "cube_free_bits": [
+    8,
+    12,
+    16
+  ],
+  "cube_timeout_s": 120
+}

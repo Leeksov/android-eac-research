@@ -1,0 +1,90 @@
+{
+  "name": "0x2225F8 v664 (0x222DA4..0x222EA4), input v166",
+  "predicate": "AND_j h_cj(x) ^ h_c0(x) == K_j; h_c(x)=c*f(c*(x^c)); f(y)=y^((y>>32)>>(y>>60))",
+  "c0": "0xc8afc2f5c5c3b65d",
+  "equations": [
+    [
+      "0xc15bc89a7e1b357f",
+      "0x699fd4249df3fb98"
+    ],
+    [
+      "0xc3aacc80ca87a2c9",
+      "0x1b928b7e9928da07"
+    ],
+    [
+      "0xc18ce3fe3ecc6aa5",
+      "0xce5a456d58ee4810"
+    ]
+  ],
+  "structure": {
+    "f_involution_z3": "proven",
+    "all_multipliers_odd": true,
+    "h_inverse_random_checks": true
+  },
+  "planted_search": {
+    "candidates_checked": 227812,
+    "solutions": [
+      {
+        "x": "0x0",
+        "class": "small"
+      }
+    ],
+    "single_equation_hits": [
+      [
+        "0x0"
+      ],
+      [
+        "0x0"
+      ],
+      [
+        "0x0"
+      ]
+    ]
+  },
+  "exhaustive_scans": [
+    {
+      "label": "[0, 2^40)",
+      "lo": "0x0",
+      "count": 1099511627776,
+      "step": "0x1",
+      "solutions": [
+        "0x0000000000000000"
+      ],
+      "scanner_summary": "DONE count=1099511627776 all=1 eq0=1 eq1=1 eq2=1",
+      "seconds": 983.4
+    },
+    {
+      "label": "[-2^40, 0)",
+      "lo": "0xffffff0000000000",
+      "count": 1099511627776,
+      "step": "0x1",
+      "solutions": [],
+      "scanner_summary": "DONE count=1099511627776 all=0 eq0=0 eq1=0 eq2=0",
+      "seconds": 7637.5
+    }
+  ],
+  "all_solutions_found": [
+    "0x0"
+  ],
+  "sat_cube_scaling": [
+    {
+      "free_low_bits": 8,
+      "status": "unsat",
+      "seconds": 0.7
+    },
+    {
+      "free_low_bits": 12,
+      "status": "unsat",
+      "seconds": 66.5
+    },
+    {
+      "free_low_bits": 16,
+      "status": "unknown",
+      "seconds": 120.0
+    }
+  ],
+  "random_function_estimate": {
+    "note": "heuristic only: if h_cj ^ h_c0 behaved like independent random 64-bit functions, the expected number of solutions other than the planted one is 2^64 * 2^(-64*n_eq)",
+    "log2_expected_spurious_solutions": -128
+  }
+}

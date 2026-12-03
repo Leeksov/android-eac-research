@@ -18,12 +18,12 @@
     "sites_in_exact_thunk_store_catalogue": 0,
     "sites_in_other_thunk_store_catalogue": 0,
     "sites_with_ida_owner_function": 26,
-    "sites_with_paired_proofs_for_observed_inputs": 10,
-    "changed_links_at_sites_with_paired_proofs_for_observed_inputs": 758,
+    "sites_with_paired_proofs_for_observed_inputs": 11,
+    "changed_links_at_sites_with_paired_proofs_for_observed_inputs": 768,
     "sites_with_mixed_depth_proofs_for_observed_inputs": 1,
     "sites_with_target_only_proofs_for_observed_inputs": 6,
-    "sites_with_exit_proofs_for_all_observed_inputs": 17,
-    "changed_links_at_sites_with_exit_proofs_for_all_observed_inputs": 1067
+    "sites_with_exit_proofs_for_all_observed_inputs": 18,
+    "changed_links_at_sites_with_exit_proofs_for_all_observed_inputs": 1077
   },
   "sites": [
     {
@@ -2390,12 +2390,16 @@
       "ida_owner_function": "0x2225f8",
       "ida_owner_name": "sub_2225F8",
       "ida_owner_lookup_error": null,
-      "paired_proof_report": null,
-      "paired_proof_result_files": [],
+      "paired_proof_report": "libeac-bridge-224b98-pairs.md",
+      "paired_proof_result_files": [
+        "libeac-bridge-224b98-pairs.json"
+      ],
       "mixed_depth_proof_report": null,
       "target_only_proof_report": null,
-      "exit_proof_report": null,
-      "exit_proof_result_files": [],
+      "exit_proof_report": "libeac-bridge-224b98-pairs.md",
+      "exit_proof_result_files": [
+        "libeac-bridge-224b98-pairs.json"
+      ],
       "triage_report": "libeac-bridge-2225f8-triage.md",
       "exact_nine_instruction_thunk_store": false,
       "other_catalogued_thunk_store": false,

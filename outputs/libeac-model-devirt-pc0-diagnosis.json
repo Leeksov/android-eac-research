@@ -1,0 +1,555 @@
+{
+ "scope": "original devirt_probe model, unchanged arguments; extra observation hooks only; synthetic",
+ "stop_pc": "0x0",
+ "error": "Unhandled CPU exception (UC_ERR_EXCEPTION)",
+ "stop_info": {},
+ "transitions": 33631,
+ "last_transitions": [
+  {
+   "handler": "0xf5e80",
+   "input_state": "0x5d38d1c1a474123d",
+   "input_context_pointer": "0x7102790",
+   "context_pointer": "0x7102790",
+   "terminal": "0xf6838",
+   "next_state": "0x42e1886996ee82ba",
+   "target": "0xd4f00"
+  },
+  {
+   "handler": "0x27d25c",
+   "input_state": "0xb366324b2c16877b",
+   "input_context_pointer": "0x71027d0",
+   "context_pointer": "0x71027d0",
+   "terminal": "0x27dafc",
+   "next_state": "0x49dbc",
+   "target": "0xd7f00"
+  },
+  {
+   "handler": "0x2f3da0",
+   "input_state": "0x2fb88178a375ec93",
+   "input_context_pointer": "0x71027d0",
+   "context_pointer": "0x71027d0",
+   "terminal": "0x2f4a90",
+   "next_state": "0xcd2f8",
+   "target": "0xcc4a4"
+  },
+  {
+   "handler": "0x2f3da0",
+   "input_state": "0xe36f7ee67baa31bf",
+   "input_context_pointer": "0x71027d0",
+   "context_pointer": "0x71027d0",
+   "terminal": "0x2f4a90",
+   "next_state": "0xd0",
+   "target": "0xc833c"
+  },
+  {
+   "handler": "0x2dd79c",
+   "input_state": "0xd0f7e9f741883ec3",
+   "input_context_pointer": "0x71028a0",
+   "context_pointer": "0x71028a0",
+   "terminal": "0x2ddf94",
+   "next_state": "0x60713c0e7eec3f1e",
+   "target": "0xcf4f4"
+  },
+  {
+   "handler": "0x2f9554",
+   "input_state": "0x243f511b4858020b",
+   "input_context_pointer": "0x71028a0",
+   "context_pointer": "0x71028a0",
+   "terminal": "0x2fa444",
+   "next_state": "0x52810",
+   "target": "0xd408c"
+  }
+ ],
+ "last_blocks": [
+  [
+   33631,
+   "0x36ee8"
+  ],
+  [
+   33631,
+   "0xb0a80"
+  ],
+  [
+   33631,
+   "0xb0a98"
+  ],
+  [
+   33631,
+   "0xb0aac"
+  ],
+  [
+   33631,
+   "0x36f0c"
+  ],
+  [
+   33631,
+   "0xb0a80"
+  ],
+  [
+   33631,
+   "0xb0a98"
+  ],
+  [
+   33631,
+   "0xb0aac"
+  ],
+  [
+   33631,
+   "0x36f20"
+  ],
+  [
+   33631,
+   "0xb0a80"
+  ],
+  [
+   33631,
+   "0xb0a98"
+  ],
+  [
+   33631,
+   "0xb0aac"
+  ],
+  [
+   33631,
+   "0x36f34"
+  ],
+  [
+   33631,
+   "0xb0a80"
+  ],
+  [
+   33631,
+   "0xb0a98"
+  ],
+  [
+   33631,
+   "0xb0aac"
+  ],
+  [
+   33631,
+   "0x36f44"
+  ],
+  [
+   33631,
+   "0xb0a80"
+  ],
+  [
+   33631,
+   "0xb0a98"
+  ],
+  [
+   33631,
+   "0xb0aac"
+  ],
+  [
+   33631,
+   "0x36f58"
+  ],
+  [
+   33631,
+   "0xb0ab0"
+  ],
+  [
+   33631,
+   "0xb0ac8"
+  ],
+  [
+   33631,
+   "0xb0adc"
+  ],
+  [
+   33631,
+   "0x36f68"
+  ],
+  [
+   33631,
+   "0x36f84"
+  ],
+  [
+   33631,
+   "0x36f94"
+  ],
+  [
+   33631,
+   "0xb0ab0"
+  ],
+  [
+   33631,
+   "0xb0ac8"
+  ],
+  [
+   33631,
+   "0xb0adc"
+  ],
+  [
+   33631,
+   "0x36fa0"
+  ],
+  [
+   33631,
+   "0x36fbc"
+  ],
+  [
+   33631,
+   "0x36fc4"
+  ],
+  [
+   33631,
+   "0xb0ab0"
+  ],
+  [
+   33631,
+   "0xb0ac8"
+  ],
+  [
+   33631,
+   "0xb0adc"
+  ],
+  [
+   33631,
+   "0x36fd0"
+  ],
+  [
+   33631,
+   "0x36fec"
+  ],
+  [
+   33631,
+   "0x36ff4"
+  ],
+  [
+   33631,
+   "0xb0ab0"
+  ],
+  [
+   33631,
+   "0xb0ac8"
+  ],
+  [
+   33631,
+   "0xb0adc"
+  ],
+  [
+   33631,
+   "0x37000"
+  ],
+  [
+   33631,
+   "0x3701c"
+  ],
+  [
+   33631,
+   "0x37024"
+  ],
+  [
+   33631,
+   "0xb0ab0"
+  ],
+  [
+   33631,
+   "0xb0ac8"
+  ],
+  [
+   33631,
+   "0xb0adc"
+  ],
+  [
+   33631,
+   "0x37030"
+  ],
+  [
+   33631,
+   "0x3704c"
+  ],
+  [
+   33631,
+   "0x3707c"
+  ],
+  [
+   33631,
+   "0x370ac"
+  ],
+  [
+   33631,
+   "0x370dc"
+  ],
+  [
+   33631,
+   "0x3710c"
+  ],
+  [
+   33631,
+   "0x3713c"
+  ],
+  [
+   33631,
+   "0x371bc"
+  ],
+  [
+   33631,
+   "0x371e4"
+  ],
+  [
+   33631,
+   "0x52828"
+  ],
+  [
+   33631,
+   "0x52834"
+  ],
+  [
+   33631,
+   "0x0"
+  ]
+ ],
+ "virtual_call_observations": [
+  {
+   "x0": "0xc29f0",
+   "x8": "0x2f4000",
+   "x19": "0x4201bddc",
+   "x20": "0x7102c20",
+   "x21": "0x9bd0a58",
+   "x30": "0x52828",
+   "pc": "0x52828",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0xc29f0",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0x7102c20",
+   "x21": "0x7502530",
+   "x30": "0x52828",
+   "pc": "0x5282c",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0xc29f0",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0x7102c20",
+   "x21": "0x7502530",
+   "x30": "0x52828",
+   "pc": "0x52830",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0xc29f0",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0x7102c20",
+   "x21": "0x7502530",
+   "x30": "0x52828",
+   "pc": "0x52834",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0xc29f0",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0xc29f0",
+   "x21": "0x7502530",
+   "x30": "0x52828",
+   "pc": "0x52838",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0x7502458",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0xc29f0",
+   "x21": "0x7502540",
+   "x30": "0x52828",
+   "pc": "0x5283c",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0x7502458",
+   "x8": "0x7502580",
+   "x19": "0x4201bddc",
+   "x20": "0xc29f0",
+   "x21": "0x7502540",
+   "x30": "0x52828",
+   "pc": "0x52840",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0x7502458",
+   "x8": "0xb93e0",
+   "x19": "0x4201bddc",
+   "x20": "0xc29f0",
+   "x21": "0x7502540",
+   "x30": "0x52828",
+   "pc": "0x52844",
+   "sp": "0x7102bb0"
+  },
+  {
+   "x0": "0x7502458",
+   "x8": "0x0",
+   "x19": "0x4201bddc",
+   "x20": "0xc29f0",
+   "x21": "0x7502540",
+   "x30": "0x52828",
+   "pc": "0x52848",
+   "sp": "0x7102bb0",
+   "object": "0x7502458",
+   "vtable_ptr": "0xb93e0",
+   "vtable_slot_0x18": "0x0"
+  }
+ ],
+ "fn_52810_entries": [
+  {
+   "lr": "0xd40a0",
+   "w1": "0x4201bddc"
+  }
+ ],
+ "plt_entries_executed": {
+  "memset": 17,
+  "malloc": 14,
+  "pthread_mutexattr_init": 46,
+  "pthread_mutexattr_settype": 46,
+  "pthread_mutex_init": 46,
+  "__memset_chk": 32,
+  "pthread_mutex_lock": 34,
+  "syscall": 4,
+  "pthread_mutex_unlock": 34,
+  "pthread_cond_init": 6,
+  "pthread_cond_broadcast": 2,
+  "fopen": 2,
+  "fread": 2,
+  "fclose": 2,
+  "memcpy": 28,
+  "gettimeofday": 3,
+  "__memcpy_chk": 2,
+  "strlen": 4,
+  "calloc": 8,
+  "sem_init": 2,
+  "__cxa_atexit": 3,
+  "clock_gettime": 2,
+  "time": 1,
+  "free": 3
+ },
+ "libc_calls_tail": [
+  [
+   "memcpy",
+   "0x7502380",
+   "0x7502340",
+   "0x40"
+  ],
+  [
+   "free",
+   "0x7502340",
+   "0x7502340",
+   "0x40"
+  ],
+  [
+   "malloc",
+   "0x40",
+   "0x7102b48",
+   "0x40"
+  ],
+  [
+   "malloc",
+   "0x40",
+   "0x7102b48",
+   "0x40"
+  ],
+  [
+   "pthread_mutex_unlock",
+   "0xc2a48",
+   "0x7102b48",
+   "0x40"
+  ],
+  [
+   "pthread_mutex_lock",
+   "0x75015d8",
+   "0x75015d8",
+   "0x40"
+  ],
+  [
+   "pthread_mutex_unlock",
+   "0x75015d8",
+   "0x7102b48",
+   "0x40"
+  ],
+  [
+   "free",
+   "0x7502380",
+   "0x7102b48",
+   "0x40"
+  ],
+  [
+   "pthread_mutex_lock",
+   "0xc6c48",
+   "0x4201bddc",
+   "0x40"
+  ],
+  [
+   "syscall",
+   "0xb2",
+   "0x4201bddc",
+   "0x40"
+  ],
+  [
+   "pthread_mutex_unlock",
+   "0xc6c48",
+   "0x4201bddc",
+   "0x40"
+  ],
+  [
+   "__cxa_atexit",
+   "0x373ac",
+   "0xc29f0",
+   "0xb9160"
+  ],
+  [
+   "pthread_mutex_lock",
+   "0xc6c48",
+   "0xc29f0",
+   "0xb9160"
+  ],
+  [
+   "pthread_mutex_unlock",
+   "0xc6c48",
+   "0xc29f0",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x28",
+   "0xc29f0",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x28",
+   "0x46",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x28",
+   "0x47",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x28",
+   "0x48",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x28",
+   "0x49",
+   "0xb9160"
+  ],
+  [
+   "malloc",
+   "0x50",
+   "0x4a",
+   "0xb9160"
+  ]
+ ],
+ "automapped": []
+}

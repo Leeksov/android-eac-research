@@ -1,0 +1,165 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1410fc",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xe688cae1393c11ab": {
+      "remaining_boolean_selectors": [
+        "atom4",
+        "atom5",
+        "atom6"
+      ],
+      "selector_sites": {
+        "atom4": "== @ 0x141408",
+        "atom5": "== @ 0x141408",
+        "atom6": "== @ 0x14142c"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9340"
+        },
+        {
+          "next_state": null,
+          "target": "0xca900"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9340"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 14,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    },
+    "0xaa9a49d7e16c0865": {
+      "remaining_boolean_selectors": [
+        "atom1",
+        "atom10",
+        "atom11",
+        "atom12",
+        "atom13",
+        "atom14",
+        "atom15",
+        "atom16",
+        "atom17",
+        "atom18",
+        "atom19",
+        "atom2",
+        "atom20",
+        "atom23",
+        "atom24",
+        "atom25",
+        "atom26",
+        "atom27",
+        "atom28",
+        "atom29",
+        "atom3",
+        "atom30",
+        "atom31",
+        "atom32",
+        "atom33",
+        "atom34",
+        "atom37",
+        "atom38",
+        "atom40",
+        "atom41",
+        "atom42",
+        "atom43",
+        "atom44",
+        "atom45",
+        "atom46",
+        "atom49",
+        "atom50",
+        "atom51",
+        "atom7",
+        "atom9"
+      ],
+      "selector_sites": {
+        "atom1": "!= @ 0x141164",
+        "atom2": "!= @ 0x1413e8",
+        "atom3": "!= @ 0x1413ec",
+        "atom7": "== @ 0x14144c",
+        "atom9": "!= @ 0x1415a8",
+        "atom10": "!= @ 0x1416bc",
+        "atom11": "> @ 0x1416d8",
+        "atom12": "> @ 0x141700",
+        "atom13": "!= @ 0x141710",
+        "atom14": "== @ 0x14172c",
+        "atom15": "<= @ 0x14174c",
+        "atom16": "== @ 0x141758",
+        "atom17": "!= @ 0x14177c",
+        "atom18": "== @ 0x141794",
+        "atom19": "<= @ 0x1417a8",
+        "atom20": "== @ 0x1417b4",
+        "atom23": "> @ 0x141854",
+        "atom24": "== @ 0x14195c",
+        "atom25": "== @ 0x14195c",
+        "atom26": "> @ 0x1419a4",
+        "atom27": "== @ 0x141ab0",
+        "atom28": "== @ 0x141ab0",
+        "atom29": "== @ 0x141af8",
+        "atom30": "!= @ 0x141ac0",
+        "atom31": "!= @ 0x141ac0",
+        "atom32": "< @ 0x141b5c",
+        "atom33": "!= @ 0x141b5c",
+        "atom34": "== @ 0x141b5c",
+        "atom37": "== @ 0x141df4",
+        "atom38": "!= @ 0x141e2c",
+        "atom40": "> @ 0x141ec0",
+        "atom41": "== @ 0x141f28",
+        "atom42": "== @ 0x141f28",
+        "atom43": "== @ 0x141f28",
+        "atom44": "!= @ 0x141f84",
+        "atom45": "!= @ 0x141f84",
+        "atom46": "== @ 0x141f88",
+        "atom49": "== @ 0x142028",
+        "atom50": "== @ 0x142054",
+        "atom51": "== @ 0x142084"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9f48"
+        },
+        {
+          "next_state": null,
+          "target": "0xcadb8"
+        },
+        {
+          "next_state": null,
+          "target": "0xcbb04"
+        },
+        {
+          "next_state": null,
+          "target": "0xcc764"
+        },
+        {
+          "next_state": null,
+          "target": "0xcc7a0"
+        },
+        {
+          "next_state": null,
+          "target": "0xcfe68"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xcbb04"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 15,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    }
+  }
+}

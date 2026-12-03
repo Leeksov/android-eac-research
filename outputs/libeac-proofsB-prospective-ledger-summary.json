@@ -1,0 +1,22 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "prospective counts only (scratch copy of build_coverage_ledger.py with proofs-B handlers added); published ledger not modified; does not include the parallel proofs-A stream",
+ "published": {
+  "handlers_with_proven_exit_sets_for_identified_literals": 48,
+  "handlers_with_proven_paired_state_target_sets": 37,
+  "handlers_with_mixed_paired_and_target_only_sets": 4,
+  "handlers_with_proven_target_sets_only": 7,
+  "literal_inputs_with_proven_exit_sets": 128,
+  "literal_inputs_with_proven_paired_state_target_sets": 106,
+  "literal_inputs_with_proven_target_sets_only": 22
+ },
+ "prospective_with_proofsB": {
+  "handlers_with_proven_exit_sets_for_identified_literals": 282,
+  "handlers_with_proven_paired_state_target_sets": 239,
+  "handlers_with_mixed_paired_and_target_only_sets": 28,
+  "handlers_with_proven_target_sets_only": 15,
+  "literal_inputs_with_proven_exit_sets": 734,
+  "literal_inputs_with_proven_paired_state_target_sets": 678,
+  "literal_inputs_with_proven_target_sets_only": 56
+ }
+}

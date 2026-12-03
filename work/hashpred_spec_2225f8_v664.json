@@ -1,0 +1,46 @@
+{
+  "name": "0x2225F8 v664 (0x222DA4..0x222EA4), input v166",
+  "c0": "0xC8AFC2F5C5C3B65D",
+  "equations": [
+    [
+      "0xC15BC89A7E1B357F",
+      "0x699FD4249DF3FB98"
+    ],
+    [
+      "0xC3AACC80CA87A2C9",
+      "0x1B928B7E9928DA07"
+    ],
+    [
+      "0xC18CE3FE3ECC6AA5",
+      "0xCE5A456D58EE4810"
+    ]
+  ],
+  "extra_candidates": [
+    "0x2EF4BCCB21A6C373",
+    "0x69ED85D3C36E9EDD",
+    "0x3FFFFFF",
+    "0xB62"
+  ],
+  "scan_ranges": [
+    [
+      "0",
+      "0x10000000000",
+      "1",
+      "[0, 2^40)"
+    ],
+    [
+      "-0x10000000000",
+      "0x10000000000",
+      "1",
+      "[-2^40, 0)"
+    ]
+  ],
+  "threads": 10,
+  "sat_timeout_s": 0,
+  "cube_free_bits": [
+    8,
+    12,
+    16
+  ],
+  "cube_timeout_s": 120
+}

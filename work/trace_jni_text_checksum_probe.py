@@ -18,7 +18,12 @@ LIB = (ROOT / "outputs/libeac.so").read_bytes()
 override = None
 if where != "none":
     addr = int(where, 16)
-    override = {addr: bytes([LIB[addr] ^ 0x01])}  # file offset == vaddr for this segment range
+    from elftools.elf.elffile import ELFFile
+    import io
+    segments = [(int(g.header.p_vaddr), int(g.header.p_offset), int(g.header.p_filesz))
+                for g in ELFFile(io.BytesIO(LIB)).iter_segments() if g.header.p_type == "PT_LOAD"]
+    original = next((LIB[addr - v + o] for v, o, f in segments if v <= addr < v + f), 0)  # 0 outside file-backed segments
+    override = {addr: bytes([original ^ 0x01])}
 trans, sysc, info = [], [], {}
 snaps = {0xD16A0: [], 0x16059C: []}
 _, _, pc, _, error = run(0, from_entry=True, simulate_getenv=True, simulate_libc=True,

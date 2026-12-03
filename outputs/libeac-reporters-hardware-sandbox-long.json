@@ -1,0 +1,300 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "synthetic hardware/sandbox callbacks with artificial JNI/property model and 4000-transition budget",
+ "runs": [
+  {
+   "case": "hardware_jni_long",
+   "stop_pc": "0x0",
+   "error": "Unhandled CPU exception (UC_ERR_EXCEPTION)",
+   "stop_info": {},
+   "protected_transitions": 536,
+   "jni_call_count": 33,
+   "jni_indices": [
+    6,
+    33,
+    23,
+    35,
+    6,
+    113,
+    167,
+    115,
+    23,
+    23,
+    23,
+    169,
+    170,
+    23,
+    228,
+    6,
+    33,
+    23,
+    35,
+    6,
+    33,
+    23,
+    167,
+    35,
+    23,
+    23,
+    228,
+    31,
+    94,
+    23,
+    101,
+    23,
+    228
+   ],
+   "property_calls": [
+    "ro.build.date",
+    "ro.product.manufacturer",
+    "ro.product.model",
+    "ro.product.board",
+    "ro.soc.model",
+    "ro.build.id",
+    "ro.build.fingerprint",
+    "ro.product.device",
+    "ro.build.version.release",
+    "ro.bootloader",
+    "ro.build.version.security_patch"
+   ],
+   "libc_call_counts": {
+    "malloc": 26,
+    "memset": 29,
+    "strlen": 1,
+    "memmove": 4,
+    "free": 16,
+    "__system_property_get": 11,
+    "memcpy": 9,
+    "vsnprintf": 1,
+    "__strlen_chk": 2,
+    "time": 1,
+    "pthread_mutex_lock": 9,
+    "pthread_mutex_unlock": 9,
+    "syscall": 3,
+    "pthread_mutexattr_init": 1,
+    "pthread_mutexattr_settype": 1,
+    "pthread_mutex_init": 1,
+    "__cxa_atexit": 2
+   },
+   "readable_entries": {
+    "0x37e5c": 1,
+    "0xaeff4": 26,
+    "0x75cd8": 2,
+    "0x35ea0": 3,
+    "0x35e04": 1,
+    "0x75dc4": 1,
+    "0x40748": 1,
+    "0x73328": 1,
+    "0x75d54": 2,
+    "0xaf070": 16,
+    "0x53950": 8,
+    "0x727d8": 6,
+    "0x6caf4": 1,
+    "0x75a30": 1,
+    "0x36128": 1,
+    "0x6b100": 3,
+    "0x3bf54": 1,
+    "0x6b120": 3,
+    "0x50f94": 1,
+    "0x49d2c": 1,
+    "0x96500": 3,
+    "0x51518": 1,
+    "0x6b060": 1,
+    "0x96644": 3,
+    "0x50fd4": 1,
+    "0x51120": 1,
+    "0x6e340": 4,
+    "0x5140c": 1,
+    "0x4fc74": 1,
+    "0x519a4": 1,
+    "0x512f0": 1,
+    "0x4db94": 1,
+    "0x4c100": 1,
+    "0x4dec0": 1,
+    "0x4c7f8": 1,
+    "0x4c460": 1,
+    "0x49dbc": 1,
+    "0x52810": 1,
+    "0x36d60": 1,
+    "0x37868": 1,
+    "0x51c58": 5,
+    "0x38840": 1,
+    "0x3b0b8": 1,
+    "0x3c0f4": 1,
+    "0x3d524": 1,
+    "0xb0a80": 5,
+    "0xb0ab0": 5
+   },
+   "report_ctor_calls": [
+    [
+     "0x3fe8e969",
+     1,
+     192
+    ]
+   ],
+   "queued_records": [
+    {
+     "type": "0x3fe8e969",
+     "sub": 1,
+     "payload_len": 192,
+     "payload_hex": "26bf5a2e1221e6d4242843f6de7aba4642817be4e86829182d28f81223339d0d18bc4019994fb4cd94369e3a07fc67fbe55ec07fbe5401a17ab2d7fbfb462f02f2366fd1e8f807d4eb97155c2d1b5c2ddfd0e61054b8d3c9026fae38632f29742e74a4ea034e64cd9117f744f992976346f784eae4d28f46eb630e3f06545ca9b0e51db2281fd548380c711a8208642ffed7014b7383138b216f3528248bedda42accc23d3ee5a2b741493860c05577d42cbc9f70ef18e631324737773d72f98",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ],
+   "most_repeated_handlers": [
+    [
+     "0x2f0774",
+     111
+    ],
+    [
+     "0x229214",
+     39
+    ],
+    [
+     "0x22cd84",
+     38
+    ],
+    [
+     "0x2dffac",
+     33
+    ],
+    [
+     "0x28f900",
+     21
+    ]
+   ]
+  },
+  {
+   "case": "sandbox_jni_long",
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 346,
+   "jni_call_count": 33,
+   "jni_indices": [
+    6,
+    33,
+    33,
+    23,
+    35,
+    31,
+    33,
+    23,
+    35,
+    169,
+    170,
+    23,
+    23,
+    35,
+    31,
+    94,
+    95,
+    169,
+    170,
+    23,
+    94,
+    95,
+    169,
+    170,
+    23,
+    94,
+    95,
+    169,
+    170,
+    23,
+    23,
+    23,
+    228
+   ],
+   "property_calls": [],
+   "libc_call_counts": {
+    "memset": 14,
+    "strlen": 4,
+    "malloc": 11,
+    "memcpy": 6,
+    "time": 1,
+    "pthread_mutex_lock": 7,
+    "pthread_mutex_unlock": 7,
+    "syscall": 2,
+    "pthread_mutexattr_init": 1,
+    "pthread_mutexattr_settype": 1,
+    "pthread_mutex_init": 1,
+    "__cxa_atexit": 1,
+    "free": 8
+   },
+   "readable_entries": {
+    "0x75cd8": 1,
+    "0x35ea0": 3,
+    "0x75dc4": 4,
+    "0x40748": 4,
+    "0xaeff4": 11,
+    "0x75e74": 3,
+    "0xaf068": 1,
+    "0x36128": 1,
+    "0x6b100": 3,
+    "0x3bf54": 1,
+    "0x6b120": 3,
+    "0x50f94": 1,
+    "0x49d2c": 1,
+    "0x96500": 2,
+    "0x51518": 1,
+    "0x6b060": 1,
+    "0x96644": 2,
+    "0x50fd4": 1,
+    "0x51120": 1,
+    "0x6e340": 4,
+    "0xaf070": 8,
+    "0x5140c": 1,
+    "0x4fc74": 1,
+    "0x519a4": 1,
+    "0x512f0": 1,
+    "0x4db94": 1,
+    "0x4c100": 1,
+    "0x4dec0": 1,
+    "0x4c7f8": 1,
+    "0x4c460": 1,
+    "0x49dbc": 1,
+    "0xaf078": 1,
+    "0x75d54": 1
+   },
+   "report_ctor_calls": [
+    [
+     "0x6023ff3e",
+     1,
+     256
+    ]
+   ],
+   "queued_records": [
+    {
+     "type": "0x6023ff3e",
+     "sub": 1,
+     "payload_len": 256,
+     "payload_hex": "6bddbec5a7524fd57948e98a81bacad3974a0f20edd9ff8c0a31f6cbac4313555bc7a89e1ea45e6a591780fbbfb09a44ef0e12683a06e272984e0c0cdd7d7d641eb430e1b6d206bbfded05dd55a824aeab7114909f47dd6a8eaf14648e7c245f081bcc1ff274039a15cd725091756e15e709bfe7be937530dc1c1eeab63683240353531d32a360bcd1abbb4840f99307a7195a8810e09dc28f0203d72021e808f61bbba6de4c668ec17df5f1b31b207f947ce0291795d74c04b1c07a0fcf53d5b7945988c0b0fa0695d0dc312e1430900ed6d3c213beaa9dfe7ca6a9cba9ef8aaf1aac0b3e721433fb392eaa243fe3999285c36d17546d545be2b39083949561",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ],
+   "most_repeated_handlers": [
+    [
+     "0x1e68bc",
+     165
+    ],
+    [
+     "0x13b3a0",
+     57
+    ],
+    [
+     "0x1c03f0",
+     7
+    ],
+    [
+     "0x1784e0",
+     6
+    ],
+    [
+     "0x293d7c",
+     6
+    ]
+   ]
+  }
+ ]
+}

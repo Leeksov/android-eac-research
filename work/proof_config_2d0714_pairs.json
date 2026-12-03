@@ -1,0 +1,23 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2d0714",
+  "source": "work/ida_decompile_stable/0x2d0714_0x2d0714.c",
+  "output": "work/proof_2d0714_pairs.json",
+  "method": "proofsB automatic whole-function symbolic execution (work/proofsB_symexec.py); no manual bindings",
+  "runner": "python3 work/proofsB_prove_batch.py --config work/proof_config_2d0714_pairs.json",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x67439e995b3949f1"
+    },
+    {
+      "state": "0x9944a47897e2bb8f"
+    },
+    {
+      "state": "0x5160ae19d506a831"
+    }
+  ]
+}

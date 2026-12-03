@@ -1,0 +1,109 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x13cfe0",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xd503f1fc8d3b3361": {
+      "remaining_boolean_selectors": [
+        "atom32",
+        "atom33",
+        "atom36"
+      ],
+      "selector_sites": {
+        "atom32": "== @ 0x13d8c0",
+        "atom33": "== @ 0x13d8c0",
+        "atom36": "== @ 0x13d9bc"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xccf54"
+        },
+        {
+          "next_state": null,
+          "target": "0xd1cfc"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd1cfc"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 9,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    },
+    "0xc9ea4ae3847c8b1b": {
+      "remaining_boolean_selectors": [
+        "atom12",
+        "atom13",
+        "atom31"
+      ],
+      "selector_sites": {
+        "atom12": "== @ 0x13d32c",
+        "atom13": "== @ 0x13d32c",
+        "atom31": "== @ 0x13d854"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcdc00"
+        },
+        {
+          "next_state": null,
+          "target": "0xd548c"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd548c"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 9,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    },
+    "0x605af05fd3b40f4b": {
+      "remaining_boolean_selectors": [
+        "atom44",
+        "atom45",
+        "atom46"
+      ],
+      "selector_sites": {
+        "atom44": "== @ 0x13ddb8",
+        "atom45": "== @ 0x13ddb8",
+        "atom46": "== @ 0x13de20"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xd0aac"
+        },
+        {
+          "next_state": null,
+          "target": "0xd3914"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd0aac"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 9,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    }
+  }
+}

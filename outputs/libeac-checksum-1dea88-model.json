@@ -1,0 +1,49 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "evidence": {
+    "closed_form": "static (Hex-Rays) + machine replay",
+    "validation": "machine replay (Unicorn free run) and synthetic frames"
+  },
+  "k_slot": "0x2b0",
+  "k_value": "0xc7a70e11b1d5a9f7",
+  "initial_plain_accumulators": {
+    "0x2d0": "0x69d05a721035876c",
+    "0x2c0": "0x4722772a6bf19ac9",
+    "0x148": "0xbd2eb90707e57eef",
+    "0xe0": "0xce36b956164e2a2b"
+  },
+  "plain_seed_copies_in_frame": {
+    "0x110": "0x69d05a721035876c",
+    "0x118": "0x4722772a6bf19ac9",
+    "0x238": "0xbd2eb90707e57eef",
+    "0x240": "0xce36b956164e2a2b"
+  },
+  "start_v750": "0x82ab0",
+  "start_ptr": "0x35550",
+  "final_plain_accumulators": {
+    "0x2d0": "0xe493aaa344f1d976",
+    "0x2c0": "0x543e2c6e540821bf",
+    "0x148": "0xb2f65f9b03eb567",
+    "0xe0": "0xeb1d4ddc45b43634"
+  },
+  "final_encoded_slots": {
+    "0x2d0": "0xc41ab2973dd53ed2",
+    "0x2c0": "0x9502f2f8e0b0f945",
+    "0x148": "0xf1dad6079852470f",
+    "0xe0": "0x3ea89a57fa955864"
+  },
+  "entries": 16725,
+  "last_stripe_end": "0xb7ff0",
+  "checks": {
+    "entry_1": true,
+    "entry_100": true,
+    "entry_1000": true,
+    "entry_16724": true,
+    "exit_0xD4D50": true,
+    "entries": [
+      16725,
+      16725
+    ]
+  },
+  "synthetic_frames_1_31_match": true
+}

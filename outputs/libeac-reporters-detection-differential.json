@@ -1,0 +1,1802 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "synthetic offline reporter callbacks with artificial inputs; records pushed to pending-report vector 0xC2A30; no runtime evidence",
+ "runs": [
+  {
+   "case": "root_baseline_nothing_found",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 76,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_baseline_nothing_found",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 76,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_debuggable_1",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 79,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     56,
+     "/system/build.prop"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_debuggable_1",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 79,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     56,
+     "/system/build.prop"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_bridge_houdini",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 79,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_bridge_houdini",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 79,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "root_bridge_zygisk",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 153,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83adabd975625eca50d0c3dba6c168a73dec6f701ed9cf6796afcf9f08bd0ad6d1a92a1c69064881489c78641b23c7e6e5b4e10f5",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "root_bridge_zygisk",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 153,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83adabd975625eca50d0c3dba6c168a73dec6f701ed9cf6796afcf9f08bd0ad6d1a92a1c69064881489c78641b23c7e6e5b4e10f5",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "root_selinux_ctx_write_ok",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 165,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83a7a6e435625eca50d0c3dba6c168a733d2d4698ed9cf679afe23b4f4f4209d6ff4ffa8f647bda87c95298aaa661a35fb593207e",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "root_selinux_ctx_write_ok",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 165,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     64,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83a7a6e435625eca50d0c3dba6c168a733d2d4698ed9cf679afe23b4f4f4209d6ff4ffa8f647bda87c95298aaa661a35fb593207e",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "root_su_path_exists",
+   "reporter": "root",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 150,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83adabd975625eca50d0c3dba6c168a73d895cc2aed9cf6799202bafdaaa49cf518fd1e4ba661f6e2c8323f623e7fb1b0ee7a7881",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "root_su_path_exists",
+   "reporter": "root",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 150,
+   "syscalls": [
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     56,
+     "/sys/fs/selinux/context"
+    ],
+    [
+     79,
+     "/sbin/.magisk"
+    ],
+    [
+     79,
+     "/sbin/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk"
+    ],
+    [
+     79,
+     "/debug_ramdisk/.magisk/device/socket"
+    ],
+    [
+     79,
+     "/data/adb/magisk"
+    ],
+    [
+     79,
+     "/data/adb/modules"
+    ],
+    [
+     79,
+     "/system/bin/su"
+    ],
+    [
+     79,
+     "/system/xbin/su"
+    ],
+    [
+     79,
+     "/vendor/bin/su"
+    ],
+    [
+     56,
+     "/proc/self/mountinfo"
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0x9591f867",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0x9591f867",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "689e3d76a6efd27c038990b83adabd975625eca50d0c3dba6c168a73d895cc2aed9cf6799202bafdaaa49cf518fd1e4ba661f6e2c8323f623e7fb1b0ee7a7881",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_empty",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 9,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "memory_empty",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 9,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "memory_one_system_line",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 85,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "3f15b5c16156873d8b67cf71193a6b646813c58aefa1a968f7fa1695ad419a091d8e049a36cf2d501d6104a28dfca575cde458ee296edfbf004d30c98b7fc467",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_one_system_line",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 85,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "3f15b5c16156873d8b67cf71193a6b646813c58aefa1a968f7fa1695ad419a091d8e049a36cf2d501d6104a28dfca575cde458ee296edfbf004d30c98b7fc467",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 138,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa169505c3eb5d3c8e049a787e7957a9161be027232ca546991ec675f692ebe295d3a8e8dfb83356195a6689ee2587d0d515837d5747c814d6ff5f1cd0467f68473e8b1823ddc5694af478a3c871cb0a07967206dc5e8fdadcc175372fa6b7eeaa0be7ffe32ec6",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 138,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa169505c3eb5d3c8e049a787e7957a9161be027232ca546991ec675f692ebe295d3a8e8dfb83356195a6689ee2587d0d515837d5747c814d6ff5f1cd0467f68473e8b1823ddc5694af478a3c871cb0a07967206dc5e8fdadcc175372fa6b7eeaa0be7ffe32ec6",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_renamed",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 138,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa16950ba4cfde3c8e049a787e7957a9161be027232ca546991ec675f692ebe295d3a8e8dfb83355733afc7cee263069f240d110d1f17c693dcde3b9b5273f9ad16a830a0e46bd65c60a227374b7a536157bbd9e306366362ffb0ec60e17294365343c4e6d1104",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_renamed",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 138,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa16950ba4cfde3c8e049a787e7957a9161be027232ca546991ec675f692ebe295d3a8e8dfb83355733afc7cee263069f240d110d1f17c693dcde3b9b5273f9ad16a830a0e46bd65c60a227374b7a536157bbd9e306366362ffb0ec60e17294365343c4e6d1104",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_rwxp",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 139,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa1695fa1402523c8e049a787e7957a901febdc768e1abf227c26742079b79d8330244d175523d5afd56ffb81641f7bbd693d8090e282b3f82d5444866e344d1d3b580ad2e6eef17f59386a3e05779ed8a8d1e8f8d53e8bee468691ed94f62c307b43263530099",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_rwxp",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 139,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf71ad67bb9a6813c58aefa1a968f7fa1695fa1402523c8e049a787e7957a901febdc768e1abf227c26742079b79d8330244d175523d5afd56ffb81641f7bbd693d8090e282b3f82d5444866e344d1d3b580ad2e6eef17f59386a3e05779ed8a8d1e8f8d53e8bee468691ed94f62c307b43263530099",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_rw-p",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 92,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "3f15b5c16156873d8b67cf71712055eb6813c58aefa1a968f7fa1695579719c11d8e049a161deb7f724b38679a14434dc02a501eb54fea505556fcb5a7c28ba7",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_system_plus_sample_rw-p",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 92,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     64
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 64,
+     "payload_hex": "3f15b5c16156873d8b67cf71712055eb6813c58aefa1a968f7fa1695579719c11d8e049a161deb7f724b38679a14434dc02a501eb54fea505556fcb5a7c28ba7",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_sample_only",
+   "reporter": "memory",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 146,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf7161e442396813c58aefa1a968f7fa1695607c7504268e049aaf825c9aa433e6b85b945aece36027453cffb36b75a0718342fe215280d38e1271013da34061634041a925a355b90b0323282fad24cdfad94c2273ed084a629ab43f7346d289921775db1881eb4195e87e2063dee941da31602c2cd4",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "memory_sample_only",
+   "reporter": "memory",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 146,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/maps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ],
+    [
+     113,
+     null
+    ]
+   ],
+   "report_ctor_calls": [
+    [
+     "0xa6bb9cb5",
+     1,
+     128
+    ]
+   ],
+   "prng_0x6e340_calls": 4,
+   "queued_records": [
+    {
+     "type": "0xa6bb9cb5",
+     "sub": 1,
+     "payload_len": 128,
+     "payload_hex": "3f15b5c16156873d8b67cf7161e442396813c58aefa1a968f7fa1695607c7504268e049aaf825c9aa433e6b85b945aece36027453cffb36b75a0718342fe215280d38e1271013da34061634041a925a355b90b0323282fad24cdfad94c2273ed084a629ab43f7346d289921775db1881eb4195e87e2063dee941da31602c2cd4",
+     "tail32_hex": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a"
+    }
+   ]
+  },
+  {
+   "case": "integrity_empty_smaps",
+   "reporter": "integrity",
+   "seed": 0,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 15,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/smaps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  },
+  {
+   "case": "integrity_empty_smaps",
+   "reporter": "integrity",
+   "seed": 1,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions": 15,
+   "syscalls": [
+    [
+     56,
+     "/proc/self/smaps"
+    ],
+    [
+     63,
+     null
+    ],
+    [
+     57,
+     null
+    ]
+   ],
+   "report_ctor_calls": [],
+   "prng_0x6e340_calls": 0,
+   "queued_records": []
+  }
+ ]
+}

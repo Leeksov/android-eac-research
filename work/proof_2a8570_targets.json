@@ -1,0 +1,160 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2a8570",
+  "scope": "automatic whole-function typed symbolic execution of Hex-Rays pseudocode (proofs-B); relational sub-terms not fixed by the literal state abstracted to free Booleans; Z3 all-SAT to UNSAT over all free context symbols; side effects and runtime reachability not proven",
+  "assumptions": [
+    "Hex-Rays pseudocode (work/ida_decompile_*/<h>_<h>.c) faithfully represents the instructions from the handler start to the terminal BR",
+    "ctx = x20; ctx+0x8 = -0xB62 (image delta), ctx+0x310 = literal input state; every other ctx slot, register and memory word is unconstrained",
+    "stores through pointers that are not provably ctx-relative do not alias ctx slots (counted as unknown_stores)",
+    "relational sub-expressions not decided by the literal state are replaced by free Booleans; the set is conservative (Boolean combinations are not shown reachable)"
+  ],
+  "cases": {
+    "0x29db441a4da3e305": {
+      "remaining_boolean_selectors": [
+        "B_0",
+        "B_1",
+        "B_10",
+        "B_104",
+        "B_11",
+        "B_12",
+        "B_13",
+        "B_14",
+        "B_15",
+        "B_16",
+        "B_17",
+        "B_18",
+        "B_19",
+        "B_2",
+        "B_21",
+        "B_271",
+        "B_273",
+        "B_274",
+        "B_3",
+        "B_337",
+        "B_338",
+        "B_4",
+        "B_5",
+        "B_6",
+        "B_7",
+        "B_8",
+        "B_9",
+        "B_93",
+        "B_95",
+        "ctx_120",
+        "ctx_168",
+        "ctx_1d8",
+        "ctx_1e8",
+        "ctx_2b8"
+      ],
+      "boolean_selector_conditions": {
+        "B_0": "(= ((_ extract 35 0) ctx_1e8) #x000000000)",
+        "B_1": "(= ((_ extract 35 0) ctx_1e8) #x000000000)",
+        "B_2": "(= ((_ extract 35 0) ctx_2b8) #x000000000)",
+        "B_3": "(bvule (bvmul #xfffffffff ((_ extract 35 0) ctx_2b8))\n       (bvadd ((_ extract 35 0) ctx_1d8)\n              (bvmul #xfffffffff ((_ extract 35 0) ctx_2b8))))",
+        "B_4": "(let ((a!1 (bvadd (ite B_3 #x0000000 #x0000001)\n                  (bvmul #xfffffff (ite B_2 #x0000000 #x0000001))\n                  ((_ extract 63 36) ctx_1d8)\n                  (bvmul #xfffffff ((_ e",
+        "B_5": "(let ((a!1 (bvadd (ite B_3 #x0000000 #x0000001)\n                  (bvmul #xfffffff (ite B_2 #x0000000 #x0000001))\n                  ((_ extract 63 36) ctx_1d8)\n                  (bvmul #xfffffff ((_ e",
+        "B_6": "(let ((a!1 (bvmul #xe28e148f22638bb9\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 58) ctx_1d8)\n                          (bvnot ((_ extract 57",
+        "B_7": "(let ((a!1 (bvmul #xe28e148f22638bb9\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 58) ctx_1d8)\n                          (bvnot ((_ extract 57",
+        "B_8": "(let ((a!1 (bvmul #xe28e148f22638bb9\n                  (concat (bvnot ((_ extract 63 61) ctx_1d8))\n                          ((_ extract 60 58) ctx_1d8)\n                          (bvnot ((_ extract 57",
+        "B_9": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001)))\n(let ((a!2 (bvor (concat #b0000000000000000000000000000000\n                   ",
+        "B_10": "(= ((_ extract 35 0) ctx_120) #x000000000)",
+        "B_11": "(bvule (bvmul #xfffffffff ((_ extract 35 0) ctx_120))\n       (bvadd (bvmul #xfffffffff ((_ extract 35 0) ctx_1e8))\n              (bvmul #xfffffffff ((_ extract 35 0) ctx_120))))",
+        "B_12": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001)))\n(let ((a!2 (bvor (concat #b0000000000000000000000000000000\n                   ",
+        "B_13": "(= ((_ extract 63 63) ctx_120) #b0)",
+        "B_14": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001))\n      (a!3 (bvadd (concat #x0 ((_ extract 63 36) ctx_2b8))\n                  (b",
+        "B_15": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001))\n      (a!3 (bvadd (concat #x0 ((_ extract 63 36) ctx_2b8))\n                  (b",
+        "B_16": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001))\n      (a!3 (bvadd (concat #x0 ((_ extract 63 36) ctx_2b8))\n                  (b",
+        "B_17": "(let ((a!1 (bvmul #xfffffff\n                  (ite B_10\n                       ((_ extract 63 36) ctx_120)\n                       (bvadd #x0000001 ((_ extract 63 36) ctx_120)))))\n      (a!3 (ite B_2\n ",
+        "B_18": "(let ((a!1 (bvmul #xfffffff\n                  (ite B_10\n                       ((_ extract 63 36) ctx_120)\n                       (bvadd #x0000001 ((_ extract 63 36) ctx_120)))))\n      (a!3 (ite B_2\n ",
+        "B_19": "(let ((a!1 (ite (or (and B_4 B_5) (not (and B_6 B_7)) (not B_8))\n                #x00000000\n                #x00000001))\n      (a!3 (bvadd (concat #x0 ((_ extract 63 36) ctx_2b8))\n                  (b",
+        "B_21": "(let ((a!1 (ite B_2\n                (bvadd ((_ extract 63 36) ctx_2b8)\n                       (bvmul #xfffffff ((_ extract 63 36) ctx_1d8))\n                       ((_ extract 63 36) ctx_168))\n        ",
+        "B_93": "(let ((a!1 (concat #b1111111111111111111111111111111\n                   (bvnot (bvxor ((_ extract 63 63) ctx_120) (ite B_15 #b0 #b1)))))\n      (a!2 (ite (and (or B_14 (not B_13)) (or (not B_14) B_13))",
+        "B_95": "(let ((a!1 (ite B_2\n                (bvadd ((_ extract 63 36) ctx_2b8)\n                       (bvmul #xfffffff ((_ extract 63 36) ctx_1d8))\n                       ((_ extract 63 36) ctx_168))\n        ",
+        "B_104": "(let ((a!1 (bvor (bvnot (bvxor ((_ extract 63 63) ctx_120) (ite B_15 #b0 #b1)))\n                 (ite B_16 #b1 #b0)))\n      (a!2 (ite (and (or B_14 (not B_13)) (or (not B_14) B_13)) #b0 #b1))\n      (a",
+        "B_271": "(let ((a!1 (bvmul #xf77c1ce8ef2ff95d\n                  (concat (bvnot ((_ extract 63 60) ctx_168))\n                          ((_ extract 59 59) ctx_168)\n                          (bvnot ((_ extract 58",
+        "B_273": "(let ((a!1 (bvmul #xc78f976472e4810f\n                  (concat (bvnot ((_ extract 63 62) ctx_168))\n                          ((_ extract 61 59) ctx_168)\n                          (bvnot ((_ extract 58",
+        "B_274": "(let ((a!1 (bvmul #xfe46fd2efb6d6fad\n                  (concat (bvnot ((_ extract 63 57) ctx_168))\n                          ((_ extract 56 55) ctx_168)\n                          (bvnot ((_ extract 54",
+        "B_337": "(let ((a!1 (bvadd ((_ extract 63 36) mem_15)\n                  (bvmul #xfffffff ((_ extract 63 36) mem_18))\n                  (bvmul #xfffffff (ite B_256 #x0000000 #x0000001))))\n      (a!2 (bvadd #x00",
+        "B_338": "(let ((a!1 (bvadd ((_ extract 63 36) mem_15)\n                  (bvmul #xfffffff ((_ extract 63 36) mem_18))\n                  (bvmul #xfffffff (ite B_256 #x0000000 #x0000001))))\n      (a!2 (bvadd #x00"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xcab74"
+        },
+        {
+          "next_state": null,
+          "target": "0xd0194"
+        },
+        {
+          "next_state": null,
+          "target": "0xd2564"
+        },
+        {
+          "next_state": null,
+          "target": "0xd55ec"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xcab74"
+        },
+        {
+          "next_state": null,
+          "target": "0xcab74"
+        }
+      ],
+      "extra_unicorn_seeds": [
+        {
+          "seed": 6,
+          "next_state": "0xaeff4",
+          "target": "0xcab74",
+          "error": null
+        },
+        {
+          "seed": 7,
+          "next_state": "0xaeff4",
+          "target": "0xcab74",
+          "error": null
+        },
+        {
+          "seed": 8,
+          "next_state": "0xaeff4",
+          "target": "0xcab74",
+          "error": null
+        },
+        {
+          "seed": 9,
+          "next_state": "0xaeff4",
+          "target": "0xcab74",
+          "error": null
+        }
+      ],
+      "exact_replay": {
+        "ground_equal": 10,
+        "non_ground": 0,
+        "mismatch": []
+      },
+      "char_signedness_sensitive": false,
+      "ctx_slots_written": [
+        "0x0",
+        "0x120",
+        "0x160",
+        "0x168",
+        "0x1c0",
+        "0x1d8",
+        "0x1e0",
+        "0x1e8",
+        "0x200",
+        "0x2c0",
+        "0x2d0",
+        "0x310",
+        "0x78"
+      ],
+      "unknown_stores": 6,
+      "unknown_loads": 13,
+      "ctx_havoc": false
+    }
+  }
+}

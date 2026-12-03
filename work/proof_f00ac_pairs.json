@@ -1,0 +1,100 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0xf00ac",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xabb8b8d6ea254663": {
+      "remaining_boolean_selectors": [],
+      "selector_sites": {},
+      "transitions": [
+        {
+          "next_state": "0xb2dc69db8b5f3579",
+          "target": "0xca210"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xb2dc69db8b5f3579",
+          "target": "0xca210"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0xe848eade7eb2425b": {
+      "remaining_boolean_selectors": [
+        "atom24",
+        "atom25",
+        "atom26",
+        "atom5",
+        "atom6",
+        "atom7"
+      ],
+      "selector_sites": {
+        "atom5": "== @ 0xf038c",
+        "atom6": "== @ 0xf038c",
+        "atom7": "== @ 0xf0408",
+        "atom24": "== @ 0xf0bf4",
+        "atom25": "== @ 0xf0bf4",
+        "atom26": "== @ 0xf0bf4"
+      },
+      "transitions": [
+        {
+          "next_state": "0xaeff4",
+          "target": "0xce500"
+        },
+        {
+          "next_state": "0xb2dc69db8b5f3579",
+          "target": "0xca210"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xaeff4",
+          "target": "0xce500"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 1,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0x6a9d3e93246194c3": {
+      "remaining_boolean_selectors": [
+        "atom0",
+        "atom1",
+        "atom2"
+      ],
+      "selector_sites": {
+        "atom0": "== @ 0xf02b4",
+        "atom1": "== @ 0xf02b4",
+        "atom2": "== @ 0xf02f8"
+      },
+      "transitions": [
+        {
+          "next_state": "0xa863cf1942a53bdf",
+          "target": "0xd7488"
+        },
+        {
+          "next_state": "0xd616613fb83f8a6d",
+          "target": "0xd6c04"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xa863cf1942a53bdf",
+          "target": "0xd7488"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 3,
+      "body_calls": 0,
+      "modelling_caveats": []
+    }
+  }
+}

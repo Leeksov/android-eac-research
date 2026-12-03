@@ -1,0 +1,30 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x176b74",
+  "source": "work/ida_decompile_stable/0x176b74_0x176b74.c",
+  "output": "work/proof_176b74_pairs.json",
+  "kind": "pairs",
+  "method": "proofs-A whole-body symbolic execution (work/proofsA_symexec.py); no manual bindings; comparisons over non-literal context abstracted to free Booleans",
+  "runner": "work/proofsA_prove.py",
+  "bindings": {
+    "ctx+0x310": "$state",
+    "ctx+0x8": "$delta (-0xb62)",
+    "other context/memory/registers": "opaque symbols"
+  },
+  "allsat_cap": 32,
+  "solver_timeout_ms": 30000,
+  "cases": [
+    {
+      "state": "0xa0f64be1a4b5d8b7"
+    },
+    {
+      "state": "0xe395ba284d9fa817"
+    },
+    {
+      "state": "0xf858f95c46b7faab"
+    },
+    {
+      "state": "0x5bb579daed5edea5"
+    }
+  ]
+}

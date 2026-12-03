@@ -1,0 +1,367 @@
+{
+ "evidence_level": "vtables/RTTI: static after relocation; object identity and contents: synthetic replay state at JNI_OnLoad return",
+ "threads": [
+  {
+   "object": "0x7501b08",
+   "vtable": "0xba210",
+   "rtti": "N13easyanticheat17cBackgroundWorkerE",
+   "slots": {
+    "0x0": "0x6b8d8",
+    "0x8": "0x6b954",
+    "0x10": "0x6bee4",
+    "0x18": "0x6b930",
+    "0x20": "0x6bf10",
+    "0x28": "0x6b560",
+    "0x30": "0xbb978",
+    "0x38": "0x17a5b"
+   },
+   "start_routine": "0x6b420",
+   "note": "0x6B420 calls (*(arg->vtable+0x20))(arg)",
+   "effective_thread_entry": "0x6bf10"
+  },
+  {
+   "object": "0x7501c80",
+   "vtable": "0xba210",
+   "rtti": "N13easyanticheat17cBackgroundWorkerE",
+   "slots": {
+    "0x0": "0x6b8d8",
+    "0x8": "0x6b954",
+    "0x10": "0x6bee4",
+    "0x18": "0x6b930",
+    "0x20": "0x6bf10",
+    "0x28": "0x6b560",
+    "0x30": "0xbb978",
+    "0x38": "0x17a5b"
+   },
+   "start_routine": "0x6b420",
+   "note": "0x6B420 calls (*(arg->vtable+0x20))(arg)",
+   "effective_thread_entry": "0x6bf10"
+  }
+ ],
+ "listener_vector_0xc29f0": [
+  {
+   "object": "0x7502e18",
+   "vtable": "0xb9520",
+   "rtti": "13cRootReporter",
+   "slots": {
+    "0x0": "0x37e2c",
+    "0x8": "0x51c70",
+    "0x10": "0x38870",
+    "0x18": "0x37e34",
+    "0x20": "0x37e38",
+    "0x28": "0x37e3c",
+    "0x30": "0x37e40",
+    "0x38": "0x37e44"
+   },
+   "control_block": "0x7502e00"
+  },
+  {
+   "object": "0x7502e78",
+   "vtable": "0xb9650",
+   "rtti": "16cSandboxReporter",
+   "slots": {
+    "0x0": "0x37e2c",
+    "0x8": "0x51c70",
+    "0x10": "0x3c124",
+    "0x18": "0x37e34",
+    "0x20": "0x37e38",
+    "0x28": "0x37e3c",
+    "0x30": "0x37e40",
+    "0x38": "0x37e44"
+   },
+   "control_block": "0x7502e60"
+  },
+  {
+   "object": "0x7502ea8",
+   "vtable": "0xb96e8",
+   "rtti": "18cIntegrityReporter",
+   "slots": {
+    "0x0": "0x37e2c",
+    "0x8": "0x51c70",
+    "0x10": "0x3d554",
+    "0x18": "0x37e34",
+    "0x20": "0x37e38",
+    "0x28": "0x37e3c",
+    "0x30": "0x37e40",
+    "0x38": "0x37e44"
+   },
+   "control_block": "0x7502e90"
+  },
+  {
+   "object": "0x7502de8",
+   "vtable": "0xb93e0",
+   "rtti": "19cHardwareIdReporter",
+   "slots": {
+    "0x0": "0x37e2c",
+    "0x8": "0x51c70",
+    "0x10": "0x37898",
+    "0x18": "0x37e34",
+    "0x20": "0x37e38",
+    "0x28": "0x37e3c",
+    "0x30": "0x37e40",
+    "0x38": "0x37e44"
+   },
+   "control_block": "0x7502dd0"
+  },
+  {
+   "object": "0x7502e48",
+   "vtable": "0xb95b8",
+   "rtti": "15cMemoryReporter",
+   "slots": {
+    "0x0": "0x37e2c",
+    "0x8": "0x51c70",
+    "0x10": "0x3b0e8",
+    "0x18": "0x37e34",
+    "0x20": "0x37e38",
+    "0x28": "0x37e3c",
+    "0x30": "0x37e40",
+    "0x38": "0x37e44"
+   },
+   "control_block": "0x7502e30"
+  }
+ ],
+ "atexit": [
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4818",
+   "dso": "0xb9160",
+   "caller": "0x5bb48",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4830",
+   "dso": "0xb9160",
+   "caller": "0x5bb5c",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4848",
+   "dso": "0xb9160",
+   "caller": "0x5bb70",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4860",
+   "dso": "0xb9160",
+   "caller": "0x73ffffc",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9588c",
+   "arg": "0xc48b0",
+   "dso": "0xb9160",
+   "caller": "0x709f4",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9588c",
+   "arg": "0xc48c8",
+   "dso": "0xb9160",
+   "caller": "0x70a24",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9588c",
+   "arg": "0xc48e0",
+   "dso": "0xb9160",
+   "caller": "0x70a68",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc48f8",
+   "dso": "0xb9160",
+   "caller": "0x70a98",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4910",
+   "dso": "0xb9160",
+   "caller": "0x70abc",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x9502c",
+   "arg": "0xc4928",
+   "dso": "0xb9160",
+   "caller": "0x73ffffc",
+   "transition": 0
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x4bdf8",
+   "arg": "0xc2ac0",
+   "dso": "0xb9160",
+   "caller": "0x4bc2c",
+   "transition": 104
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x4aed4",
+   "arg": "0xc2a30",
+   "dso": "0xb9160",
+   "caller": "0x49d90",
+   "transition": 33603
+  },
+  {
+   "kind": "__cxa_atexit",
+   "fn": "0x373ac",
+   "arg": "0xc29f0",
+   "dso": "0xb9160",
+   "caller": "0x37234",
+   "transition": 33631
+  }
+ ],
+ "heap_vtable_objects": {
+  "13cRootReporter": [
+   {
+    "object": "0x7502e18",
+    "vtable": "0xb9520"
+   }
+  ],
+  "15cMemoryReporter": [
+   {
+    "object": "0x7502e48",
+    "vtable": "0xb95b8"
+   }
+  ],
+  "16cSandboxReporter": [
+   {
+    "object": "0x7502e78",
+    "vtable": "0xb9650"
+   }
+  ],
+  "18cIntegrityReporter": [
+   {
+    "object": "0x7502ea8",
+    "vtable": "0xb96e8"
+   }
+  ],
+  "19cHardwareIdReporter": [
+   {
+    "object": "0x7502de8",
+    "vtable": "0xb93e0"
+   }
+  ],
+  "N13easyanticheat11netprotocol5hydra2v519cGameClientProtocolE": [
+   {
+    "object": "0x75000b0",
+    "vtable": "0xb9a98"
+   }
+  ],
+  "N13easyanticheat11netprotocol5hydra2v619cGameClientProtocolE": [
+   {
+    "object": "0x7500a70",
+    "vtable": "0xb9b68"
+   }
+  ],
+  "N13easyanticheat17cBackgroundWorkerE": [
+   {
+    "object": "0x75016d0",
+    "vtable": "0xba210"
+   },
+   {
+    "object": "0x7501b08",
+    "vtable": "0xba210"
+   },
+   {
+    "object": "0x7501c80",
+    "vtable": "0xba210"
+   }
+  ],
+  "N13easyanticheat6client4cEACE": [
+   {
+    "object": "0x7500090",
+    "vtable": "0xb9180"
+   }
+  ],
+  "N13easyanticheat6client5hydra16cGameClientHydraE": [
+   {
+    "object": "0x7500098",
+    "vtable": "0xb9850"
+   }
+  ],
+  "NSt6__ndk110__function6__funcIPFbPvENS_9allocatorIS4_EES3_EE": [
+   {
+    "object": "0x7502f10",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x7502fa0",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x7503030",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x75030c0",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x7503150",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x75031e0",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x7503270",
+    "vtable": "0xb9470"
+   },
+   {
+    "object": "0x7503300",
+    "vtable": "0xb9470"
+   }
+  ],
+  "NSt6__ndk120__shared_ptr_emplaceI13cRootReporterNS_9allocatorIS1_EEEE": [
+   {
+    "object": "0x7502e00",
+    "vtable": "0xb92a0"
+   }
+  ],
+  "NSt6__ndk120__shared_ptr_emplaceI15cMemoryReporterNS_9allocatorIS1_EEEE": [
+   {
+    "object": "0x7502e30",
+    "vtable": "0xb92f0"
+   }
+  ],
+  "NSt6__ndk120__shared_ptr_emplaceI16cSandboxReporterNS_9allocatorIS1_EEEE": [
+   {
+    "object": "0x7502e60",
+    "vtable": "0xb9340"
+   }
+  ],
+  "NSt6__ndk120__shared_ptr_emplaceI18cIntegrityReporterNS_9allocatorIS1_EEEE": [
+   {
+    "object": "0x7502e90",
+    "vtable": "0xb9390"
+   }
+  ],
+  "NSt6__ndk120__shared_ptr_emplaceI19cHardwareIdReporterNS_9allocatorIS1_EEEE": [
+   {
+    "object": "0x7502dd0",
+    "vtable": "0xb9250"
+   }
+  ]
+ },
+ "listener_vector_range": [
+  "0x7502ec0",
+  "0x7502f10"
+ ]
+}

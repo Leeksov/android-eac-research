@@ -1,0 +1,73 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1227d8",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0x49691f0a5aaa6f2d": {
+      "remaining_boolean_selectors": [
+        "atom11",
+        "atom13",
+        "atom14",
+        "atom15",
+        "atom16",
+        "atom17",
+        "atom18",
+        "atom19",
+        "atom22",
+        "atom23",
+        "atom24",
+        "atom37",
+        "atom38",
+        "atom39",
+        "atom40"
+      ],
+      "selector_sites": {
+        "atom11": "> @ 0x122db4",
+        "atom13": ">= @ 0x122ec8",
+        "atom14": "!= @ 0x122ed0",
+        "atom15": "== @ 0x1230a0",
+        "atom16": "== @ 0x1230a0",
+        "atom17": "== @ 0x1230e0",
+        "atom18": "!= @ 0x123128",
+        "atom19": "!= @ 0x123128",
+        "atom22": "== @ 0x1231b8",
+        "atom23": "== @ 0x1231c4",
+        "atom24": "== @ 0x1231c4",
+        "atom37": "== @ 0x123614",
+        "atom38": "== @ 0x123614",
+        "atom39": "== @ 0x12363c",
+        "atom40": "== @ 0x123668"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xc9f48"
+        },
+        {
+          "next_state": null,
+          "target": "0xca5c8"
+        },
+        {
+          "next_state": null,
+          "target": "0xcfe68"
+        },
+        {
+          "next_state": null,
+          "target": "0xd4824"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd4824"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 30,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    }
+  }
+}

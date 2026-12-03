@@ -1,0 +1,41 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x15a114",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0x68ffd9c8727d3949": {
+      "remaining_boolean_selectors": [
+        "atom11",
+        "atom3",
+        "atom4"
+      ],
+      "selector_sites": {
+        "atom3": "== @ 0x15a4dc",
+        "atom4": "== @ 0x15a4dc",
+        "atom11": "== @ 0x15a608"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xd13ec"
+        },
+        {
+          "next_state": null,
+          "target": "0xd7880"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xd13ec"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 18,
+      "body_calls": 0,
+      "modelling_caveats": [],
+      "next_state_not_proven_reason": "next state unresolved: no resolved store to ctx+0x310 (state pointer not linked to x20 context in Hex-Rays output)"
+    }
+  }
+}

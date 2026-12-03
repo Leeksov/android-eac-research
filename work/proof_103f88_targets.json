@@ -1,0 +1,75 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x103f88",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xcc0a75d21f7c4f71": {
+      "remaining_boolean_selectors": [
+        "atom27",
+        "atom28",
+        "atom29",
+        "atom30",
+        "atom31",
+        "atom32",
+        "atom33",
+        "atom34",
+        "atom35",
+        "atom36",
+        "atom43",
+        "atom44",
+        "atom51",
+        "atom52",
+        "atom53",
+        "atom54",
+        "atom55"
+      ],
+      "selector_sites": {
+        "atom27": "== @ 0x104884",
+        "atom28": "== @ 0x104884",
+        "atom29": "== @ 0x1048b0",
+        "atom30": "== @ 0x1048b0",
+        "atom31": "<= @ 0x104900",
+        "atom32": "== @ 0x104904",
+        "atom33": ">= @ 0x104928",
+        "atom34": "== @ 0x104958",
+        "atom35": "> @ 0x104968",
+        "atom36": "== @ 0x1049cc",
+        "atom43": "== @ 0x104b0c",
+        "atom44": "== @ 0x104b44",
+        "atom51": "<= @ 0x104ee8",
+        "atom52": "< @ 0x104f00",
+        "atom53": "> @ 0x104f14",
+        "atom54": "> @ 0x104f34",
+        "atom55": "> @ 0x10501c"
+      },
+      "transitions": [
+        {
+          "next_state": null,
+          "target": "0xca5c8"
+        },
+        {
+          "next_state": null,
+          "target": "0xce240"
+        },
+        {
+          "next_state": null,
+          "target": "0xd2a38"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": null,
+          "target": "0xce240"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": [
+        "stack access outside the addressed local treated as opaque scratch memory"
+      ],
+      "next_state_not_proven_reason": "pair enumeration status: cap (cap 32); next state depends on non-literal symbols ['mem_6']"
+    }
+  }
+}

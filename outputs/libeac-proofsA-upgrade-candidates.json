@@ -1,0 +1,328 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "scope": "engine-derived pair sets for handlers the ledger records as target-only; not integrated, needs review before replacing existing proofs",
+  "handlers": [
+    {
+      "handler": "0x1804b4",
+      "all_inputs_paired": true,
+      "paired_inputs": 3,
+      "inputs": 3,
+      "states": {
+        "0x7e40f9176c9a60ab": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0xb2dc69db8b5f3579",
+              "0xca210"
+            ],
+            [
+              "0xed69bf0dede0d518",
+              "0xcab4c"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0x68df3e0a9ebaba53": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0xffffffffffffff40",
+              "0xc833c"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0x434c94ab251826b1": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x5f8bc5edde6f041b",
+              "0xd4360"
+            ],
+            [
+              "0xb2dc69db8b5f3579",
+              "0xca210"
+            ]
+          ],
+          "selectors": 3
+        }
+      }
+    },
+    {
+      "handler": "0x169e34",
+      "all_inputs_paired": true,
+      "paired_inputs": 4,
+      "inputs": 4,
+      "states": {
+        "0x4ef7b0de35763aa5": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0xb61849bc116d10b3",
+              "0xcae74"
+            ]
+          ],
+          "selectors": 0
+        },
+        "0xe7e027f354a7c017": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x35de0",
+              "0xd5074"
+            ]
+          ],
+          "selectors": 0
+        },
+        "0xf54a78fb34929c45": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0xe7e027f354a7c017",
+              "0xccf30"
+            ],
+            [
+              "0xf259d0f860169232",
+              "0xc9390"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0x7e055a19dc1df1f5": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x36d8a2cc6ac5f983",
+              "0xca210"
+            ],
+            [
+              "0xb61849bc116d10b3",
+              "0xcf1dc"
+            ]
+          ],
+          "selectors": 3
+        }
+      }
+    },
+    {
+      "handler": "0x12d450",
+      "all_inputs_paired": true,
+      "paired_inputs": 1,
+      "inputs": 1,
+      "states": {
+        "0xc64a53d8dc24a11d": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x49dbc",
+              "0xc833c"
+            ],
+            [
+              "0x49dbc",
+              "0xd7f00"
+            ],
+            [
+              "0x4db94",
+              "0xccab8"
+            ]
+          ],
+          "selectors": 3
+        }
+      }
+    },
+    {
+      "handler": "0x133158",
+      "all_inputs_paired": true,
+      "paired_inputs": 1,
+      "inputs": 1,
+      "states": {
+        "0x5d4ae59b61ab2e59": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x4126c",
+              "0xd1a6c"
+            ],
+            [
+              "0x4476796eaec88d09",
+              "0xd6464"
+            ],
+            [
+              "0x4d2793f8277e51fb",
+              "0xc9a84"
+            ],
+            [
+              "0x53883fbcaf6d7e17",
+              "0xd09e8"
+            ]
+          ],
+          "selectors": 16
+        }
+      }
+    },
+    {
+      "handler": "0x16ced4",
+      "all_inputs_paired": false,
+      "paired_inputs": 2,
+      "inputs": 3,
+      "states": {
+        "0xbdcb1e3c4bb60089": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x1ee440eda299f571",
+              "0xd0660"
+            ],
+            [
+              "0x1ee440eda299f571",
+              "0xd3f08"
+            ],
+            [
+              "0x1ee440eda299f571",
+              "0xd8290"
+            ]
+          ],
+          "selectors": 6
+        },
+        "0x6540126163a266cd": {
+          "pair_status": "cap",
+          "samples_in_pair_set": null,
+          "pairs": null,
+          "selectors": 6
+        },
+        "0x8c27d5727ab1d23b": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x75d54",
+              "0xd3634"
+            ],
+            [
+              "0x8ccf81bd1fe6ff7f",
+              "0xca8c4"
+            ]
+          ],
+          "selectors": 6
+        }
+      }
+    },
+    {
+      "handler": "0x1c13ac",
+      "all_inputs_paired": true,
+      "paired_inputs": 2,
+      "inputs": 2,
+      "states": {
+        "0x609daa8ef3418f11": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x72720",
+              "0xd385c"
+            ],
+            [
+              "0x66093adda5acc14f",
+              "0xcf12c"
+            ],
+            [
+              "0xe0edc2442cf19e55",
+              "0xd701c"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0xdade557ae053b24d": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x94aa31a2f27bd761",
+              "0xd830c"
+            ],
+            [
+              "0xf4328bed400581d3",
+              "0xd29dc"
+            ]
+          ],
+          "selectors": 3
+        }
+      }
+    },
+    {
+      "handler": "0xeeba8",
+      "all_inputs_paired": true,
+      "paired_inputs": 3,
+      "inputs": 3,
+      "states": {
+        "0xb29f7b2ec2b330f5": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x49504",
+              "0xc88b4"
+            ],
+            [
+              "0x7c2fbc3459df5b4f",
+              "0xc9538"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0x2f5a625631332077": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x4c460",
+              "0xd49fc"
+            ],
+            [
+              "0x4f6bc",
+              "0xd727c"
+            ],
+            [
+              "0x4f6bc",
+              "0xd85bc"
+            ]
+          ],
+          "selectors": 3
+        },
+        "0x7c2fbc3459df5b4f": {
+          "pair_status": "exact",
+          "samples_in_pair_set": true,
+          "pairs": [
+            [
+              "0x4c460",
+              "0xd49fc"
+            ],
+            [
+              "0x4a122414ecca1717",
+              "0xd77b0"
+            ],
+            [
+              "0xb08dba622820dbf4",
+              "0xc9adc"
+            ],
+            [
+              "0xcd53221d9828dd28",
+              "0xc9adc"
+            ]
+          ],
+          "selectors": 6
+        }
+      }
+    }
+  ]
+}

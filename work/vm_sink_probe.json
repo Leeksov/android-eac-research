@@ -1,0 +1,4124 @@
+{
+ "summary": {
+  "evidence": "vm stream: machine-replay test of the statically state-tainted memory operands (vm_state_taint.json).\nFor every handler with such a sink, run the handler span on the exact ELF bytes with one fixed random context,\nonce per valid input state (literal thunk states + computed states seen in synthetic stateful runs) and once per\nrandom 64-bit state, and record the effective address at each sink PC.\nIf the address is identical for all valid states the state term is an opaque (keyed) zero, not an operand fetch.\nEvidence: machine replay (unicorn), synthetic context bytes; per-sink result is conservative to the states tried.",
+  "totals": {
+   "varies_with_valid_state": 210,
+   "varies_with_valid_state|random_states_change_address": 117,
+   "varies_with_valid_state|random_states_same_address": 93,
+   "invariant_over_valid_states": 40,
+   "invariant_over_valid_states|random_states_same_address": 14,
+   "invariant_over_valid_states|random_states_change_address": 26
+  }
+ },
+ "handlers": [
+  {
+   "handler": "0x36554",
+   "valid_states": [
+    "0x6ee01ee87d2c0019",
+    "0xc470783dba202ccb",
+    "0xe0606ccad12476c3"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x3668c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffffc",
+      "0x764cac0",
+      "0x764cad8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x38a7c",
+   "valid_states": [
+    "0x1df1b35ca8e3a8c3",
+    "0x4a0eb73df0313605",
+    "0x4f8b89cb643b4971",
+    "0xbf773d10eed79e09"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x38bcc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cab8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x3e3b8",
+   "valid_states": [
+    "0x5ffe436a2afff98d",
+    "0xc6781feb8cb793f3",
+    "0xe8c062ed21070185"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x3e544",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca98"
+     ]
+    },
+    {
+     "pc": "0x3e6b4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x9bcef6d1dcef0b79"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x4e7f0",
+   "valid_states": [
+    "0x465be6db8efc09a9",
+    "0x9393e813c644dbb5",
+    "0xc27e81365f643df7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x4e93c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x607b8",
+   "valid_states": [
+    "0x4c6683219f758617",
+    "0xefe732ba2e70b991"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x609dc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffff0",
+      "0x764cab0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x73530",
+   "valid_states": [
+    "0x4a948af1b7617c29",
+    "0x82aa13dbdddbee87",
+    "0x8a836820963305ef",
+    "0xa7c659e44c723331"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x73628",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0xd19ac8ce3efed568"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x74164",
+   "valid_states": [
+    "0x65f2d8f75a4b1d1d",
+    "0x992f63a0b9ac73f7",
+    "0xcd866fb2b459f85f",
+    "0xed670898b78e929b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x74814",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x75276f8"
+     ]
+    },
+    {
+     "pc": "0x74824",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1338"
+     ]
+    },
+    {
+     "pc": "0x74874",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x748e0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x480d42ea97356eb4",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0xe6740",
+   "valid_states": [
+    "0x2a54aab11f811289",
+    "0xdad4b1f9849450f3"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0xe697c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab4"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0xe9dc8",
+   "valid_states": [
+    "0x5925faf2c186b859",
+    "0xbd4c3f4750cbc87d",
+    "0xf02649a14f3a6b5d"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0xeb9bc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x77656a8"
+     ]
+    },
+    {
+     "pc": "0xeb9d4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x12928",
+      "0x6ffffe0",
+      "0x764cb30"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0xf5e80",
+   "valid_states": [
+    "0x125a59781306942b",
+    "0x5d38d1c1a474123d"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0xf606c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13c8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0xff9b0",
+   "valid_states": [
+    "0x5da4fceaeb99b3f5"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0xffd64",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x100a7c",
+   "valid_states": [
+    "0x2cd736a29fd1e8cb",
+    "0xad0e960b71d431cb"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1010f0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x12888",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x101118",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x12938",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x101148",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x128e8",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x101150",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x12918",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x101158",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x102010",
+   "valid_states": [
+    "0x356c345300aff7d3",
+    "0x93b4e260d436ed09"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x102258",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca30"
+     ]
+    },
+    {
+     "pc": "0x102284",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca40"
+     ]
+    },
+    {
+     "pc": "0x10259c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x77656a8"
+     ]
+    },
+    {
+     "pc": "0x1025d4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x77656b0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x105120",
+   "valid_states": [
+    "0x58cfe59e468667fd"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x105470",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x108798",
+   "valid_states": [
+    "0x27b860daa6283ac5",
+    "0x7bc7659c0242877b",
+    "0xe9ca54318b9998dd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x108a70",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1378"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x10ac18",
+   "valid_states": [
+    "0x5571c8e652f2857b",
+    "0xb949e758101dfc99",
+    "0xceed00267bfc1091"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x10adb4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x10b188",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8",
+      "0x74851e8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x11cff4",
+   "valid_states": [
+    "0x10f942e815a0304b",
+    "0x4ef9cf490a9f6df7",
+    "0xf074b16af40493bd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x11d720",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffb0",
+      "0x6ffffd0"
+     ]
+    },
+    {
+     "pc": "0x11d72c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffc0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x11d738",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffb0",
+      "0x6ffffd0"
+     ]
+    },
+    {
+     "pc": "0x11d740",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffc0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x11d74c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffb0",
+      "0x6ffffd0"
+     ]
+    },
+    {
+     "pc": "0x11d758",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffb0",
+      "0x6ffffd0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1227d8",
+   "valid_states": [
+    "0x49691f0a5aaa6f2d",
+    "0x82dab321fa488fad"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x122a08",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb20"
+     ]
+    },
+    {
+     "pc": "0x122a10",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb19"
+     ]
+    },
+    {
+     "pc": "0x122aa0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb1b"
+     ]
+    },
+    {
+     "pc": "0x122d64",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb20"
+     ]
+    },
+    {
+     "pc": "0x122d80",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cb10",
+      "0x764cb28"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x124c1c",
+   "valid_states": [
+    "0xb6a49b919ccbe94b",
+    "0xfa7064884486b8c7",
+    "0xfe652ace19cc721f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1251b0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x76cd87facb1a0938"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x12775c",
+   "valid_states": [
+    "0x233d2daf66329ad5",
+    "0xb065122481788741",
+    "0xc8092253f515870b",
+    "0xefb2d6e7acf10e5d"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1278ec",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca70"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x128100",
+   "valid_states": [
+    "0x49b05297c753328b",
+    "0x7448009c3bc84f1f",
+    "0xfd17ec203f424c4b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x128408",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x128968",
+   "valid_states": [
+    "0x1f390173a92586cd",
+    "0xa119e8b6a56b4eab"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x128b3c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13c8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x129650",
+   "valid_states": [
+    "0x4eb0a788db46e21",
+    "0x321775847031d955",
+    "0x3d5aa6228aa397ff",
+    "0xecb0b43f6c4215ef"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1299e0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1299e8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1324ac",
+   "valid_states": [
+    "0x44380e1291e0acab",
+    "0x9b3eacd6a9077d3b",
+    "0xd902fadb698344e7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x13266c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x77cb9f0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x133158",
+   "valid_states": [
+    "0x5d4ae59b61ab2e59",
+    "0xe56bfc1c9d5c28af"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1332d0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x1332d8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1332e0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x134d9c",
+   "valid_states": [
+    "0xf95903fb660685f",
+    "0x360fb799adc34fbb",
+    "0x895688b160ea189b",
+    "0xe690fb60198c7f81"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x134eb8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb00"
+     ]
+    },
+    {
+     "pc": "0x134f7c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x2135031f0f7b6d31",
+      "0x6ffffe0",
+      "0x7508e44"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1360dc",
+   "valid_states": [
+    "0xcbf894b0841ebf4b",
+    "0xedc5404283464099",
+    "0xfe6420bef5d08d93"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x136350",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd8",
+      "0x6ffffe0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x139ba8",
+   "valid_states": [
+    "0x46aef9ccb20efd1d",
+    "0x53337c798d97c00d",
+    "0xcde2136128bca301"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x139dc0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x139e98",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x13a418",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x13aab4",
+   "valid_states": [
+    "0xc642b25bb9c29e9",
+    "0x6d879ed2ee93849b",
+    "0xaea97fb07fee7a8f",
+    "0xfbafa81e71ee0201"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x13ae18",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cb60"
+     ]
+    },
+    {
+     "pc": "0x13b0d8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cb60"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x13b3a0",
+   "valid_states": [
+    "0x19f456d608120aa5"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x13b488",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x74f1358"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x13cfe0",
+   "valid_states": [
+    "0x605af05fd3b40f4b",
+    "0x77d548f5486fb94b",
+    "0xc9ea4ae3847c8b1b",
+    "0xd503f1fc8d3b3361"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x13d400",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0xede8c98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x13e09c",
+   "valid_states": [
+    "0x9117e6572e364563",
+    "0xb6d1fe6f1151924b",
+    "0xe47ac0e96740a425"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x13e3a0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1410fc",
+   "valid_states": [
+    "0xaa9a49d7e16c0865",
+    "0xe688cae1393c11ab"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x141290",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb1a"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x142e08",
+   "valid_states": [
+    "0x6626e2e82f54c17f",
+    "0xa5d22e688c8800a7",
+    "0xe3b3ccb3c0e5ba99"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x143298",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caf8",
+      "0x764cb28"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x149450",
+   "valid_states": [
+    "0xe9c54508f3d1145",
+    "0xcab8735ca7900db3",
+    "0xe3d4553f688dca59",
+    "0xf5d2a808e3945c2f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x14966c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cb20",
+      "0x764cbf8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x155744",
+   "valid_states": [
+    "0x7b7fa93820dbc22f",
+    "0xa6bd748f2723b5c1",
+    "0xb80083df94437bb1"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x155974",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13c8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x157cd0",
+   "valid_states": [
+    "0xbddcd6cb233bafd",
+    "0x2cda154cbe5b17b3",
+    "0x6b098c610f39ea6f",
+    "0xb32d2337ac6e9441"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x158200",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0xeac"
+     ]
+    },
+    {
+     "pc": "0x15821c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f138c"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1596bc",
+   "valid_states": [
+    "0x2c51970ab988105b",
+    "0xa417fcc463abc84d",
+    "0xbfd9544a4b561b17"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x159794",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x1597f0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x821d0f52bf456976"
+     ]
+    },
+    {
+     "pc": "0x1597f4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x15df00",
+   "valid_states": [
+    "0x285da1826ca13c3d",
+    "0xc6bb3294912a2725",
+    "0xf1a055143f6be63f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x15e57c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x15e5a4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca40"
+     ]
+    },
+    {
+     "pc": "0x15e608",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca50"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x163054",
+   "valid_states": [
+    "0x80fa4b06c470a6b9",
+    "0x9e5489163c6ce5cf"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x163110",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab0"
+     ]
+    },
+    {
+     "pc": "0x16311c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab0"
+     ]
+    },
+    {
+     "pc": "0x1632e8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab0"
+     ]
+    },
+    {
+     "pc": "0x16353c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x7508e50"
+     ]
+    },
+    {
+     "pc": "0x1639a4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x7508e50"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x164308",
+   "valid_states": [
+    "0x390e2e8739fc2b71",
+    "0xeedb8ee7bfc48d31"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1648d0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x16a5b0",
+   "valid_states": [
+    "0xa1b685f34fd70d31",
+    "0xd86b073134fe720b",
+    "0xf20c6a5860c24b71",
+    "0xfefde1cb4c683d6f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x16ab80",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0xeafc1c8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x16ced4",
+   "valid_states": [
+    "0x6540126163a266cd",
+    "0x8c27d5727ab1d23b",
+    "0xbdcb1e3c4bb60089"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x16d2bc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13af"
+     ]
+    },
+    {
+     "pc": "0x16d2cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    },
+    {
+     "pc": "0x16d2fc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x16d308",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x16d3b0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x16d580",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x7478bd0",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x16f25c",
+   "valid_states": [
+    "0x4bdd2fa6d50ef0fd",
+    "0x55982d2e71293e0f"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x16fa44",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x16faac",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x16fadc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x17a4c4",
+   "valid_states": [
+    "0xa41894da66f898a9",
+    "0xa86fc5d06e9c9945",
+    "0xb91977642da57c5b",
+    "0xe48a524acdf2e8f5"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x17a904",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x77656b8"
+     ]
+    },
+    {
+     "pc": "0x17aef0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x77656b8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x18b200",
+   "valid_states": [
+    "0x1ccc5cd7d78bb305",
+    "0x305379ba253d9437",
+    "0x6c030991e020ac21",
+    "0xccea70676285e551"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x18b418",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8"
+     ]
+    },
+    {
+     "pc": "0x18b428",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8"
+     ]
+    },
+    {
+     "pc": "0x18b494",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x7508e50"
+     ]
+    },
+    {
+     "pc": "0x18b620",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x18b904",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1912e0",
+   "valid_states": [
+    "0x34a74bfb6f879943",
+    "0x744b28fac687227d",
+    "0xfd6cba62df3b931d"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1913f8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca70"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x19335c",
+   "valid_states": [
+    "0x20e093ade7d69b93",
+    "0xcf1ec9a9d331120f",
+    "0xf2a12d0f9c20c3b3"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x193574",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca60"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x194d00",
+   "valid_states": [
+    "0x70c6fd22ff4e28db",
+    "0x8df15188bd2604ad",
+    "0xb43c1dad67639e65",
+    "0xcb55c3eac9a1a9c1"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x194ec4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cac0",
+      "0x764cb10"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x197d9c",
+   "valid_states": [
+    "0x689d6d9150e6f677",
+    "0x79c43e1bb45c5929",
+    "0xfd44280f7295d3e7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1980cc",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffd0"
+     ]
+    },
+    {
+     "pc": "0x1980d0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x19a554",
+   "valid_states": [
+    "0x38e5fcdd3e32d275",
+    "0x89c548e32729d85b",
+    "0xbcd297a5c7ddd449",
+    "0xf5dfd049e1fdb4b1"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x19a60c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13b0"
+     ]
+    },
+    {
+     "pc": "0x19a690",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0xd7b741f0a1c3be65"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x19b2c4",
+   "valid_states": [
+    "0x679ca8c0ba325467",
+    "0xb028b733d68792eb",
+    "0xf8c68cc0f9ec393f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x19b56c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd8",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x19b57c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0xec6e838"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1a1410",
+   "valid_states": [
+    "0x2bd8a1d3b9c24ba3",
+    "0x5ba362077d94598b",
+    "0xddbe92f0abeb3647"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1a1644",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cb20"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1a1fe4",
+   "valid_states": [
+    "0x27bbe7c1404d805d",
+    "0xe80603ec42942fa7",
+    "0xf2c61a0d6627afd7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1a29d4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x7478b90",
+      "0x77656d8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1a2aa8",
+   "valid_states": [
+    "0x8904ad8e7dd504bd"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1a2f08",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a36c0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a48e0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a48e4",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a48fc",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a4904",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a6ee0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a6f78",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a6f7c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1a6f8c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1a8c44",
+   "valid_states": [
+    "0x106c64cfa23ae8c1",
+    "0x50ca6eadb347cad3",
+    "0x6dd792992fee71af",
+    "0xa7f94fbf915bcf71"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1a8fd0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1358"
+     ]
+    },
+    {
+     "pc": "0x1a8fe8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1358"
+     ]
+    },
+    {
+     "pc": "0x1a912c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1358"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1b47c4",
+   "valid_states": [
+    "0xc6ca1df9ec86f58f"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1b48b8",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cb08"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1b5bf0",
+   "valid_states": [
+    "0x3e518203b79ae5a9",
+    "0xa570657bf72e7f9f",
+    "0xb9d69938cf1656bf",
+    "0xe4351435e6df7aa7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1b5dac",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x1b6178",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caa0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1b6c60",
+   "valid_states": [
+    "0x19df4df38b062931",
+    "0xc022172714dca07b",
+    "0xfecc96119798d36b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1b6d34",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1bce04",
+   "valid_states": [
+    "0x703916faf9d41b61",
+    "0xfe6f6ea19e39e7c3"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1bd1c0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c8"
+     ]
+    },
+    {
+     "pc": "0x1bd1e4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cad8"
+     ]
+    },
+    {
+     "pc": "0x1bd3c0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cad0"
+     ]
+    },
+    {
+     "pc": "0x1bd5c0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1bdffc",
+   "valid_states": [
+    "0x37bf82171ac89a03",
+    "0x9055dbed906af04f",
+    "0xd3f6913abc0c6f0d",
+    "0xe49cb65c92646c55"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1be710",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x76661a8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1c2c58",
+   "valid_states": [
+    "0x668570950e175e43",
+    "0x841514c438dd8fad",
+    "0xc352f3ecaef6d60b",
+    "0xef5524f5fa90ea81"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1c33e4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cab4"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1c56a0",
+   "valid_states": [
+    "0x7d25ebc499618877",
+    "0xb498708b30931b55",
+    "0xf2b72d6dacaa1a07"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1c59a0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1c86fc",
+   "valid_states": [
+    "0x2deab6d3f8105849",
+    "0x5684255cf8d4d241",
+    "0x9545364bd1bf0f3b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1c87dc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1cb868",
+   "valid_states": [
+    "0x4cf551ea40e53e8d"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1cba34",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x1cbf08",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1d6a5c",
+   "valid_states": [
+    "0x79ea479552b8a685",
+    "0x85950d0d7941b6f7",
+    "0xd5510bd374950585",
+    "0xfebf67677360b2db"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1d6cf8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    },
+    {
+     "pc": "0x1d6d54",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cab8",
+      "0x7665ec0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1d9bc4",
+   "valid_states": [
+    "0x3f33f16307a3914d",
+    "0x89236c6991fbf40b",
+    "0xf4f9c0ceee5a9aeb"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1d9d50",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1e33b8",
+   "valid_states": [
+    "0x4f24333c1fc70add",
+    "0xd6fb682db2ff4d41"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1e3540",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffec",
+      "0x7478c50"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1e68bc",
+   "valid_states": [
+    "0xb93f64e7229395c5"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1e6d6c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x74f1370"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1e8080",
+   "valid_states": [
+    "0x42bd76a8d7d5ef8f",
+    "0x70e5ac20e6c7358b",
+    "0xde5315fc40a91a13"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1e8250",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1e8270",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1e829c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1e82b0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1e84cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x1e8670",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x6ffffe0",
+      "0x9bcef6d1dcef0b79"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1f15f0",
+   "valid_states": [
+    "0x6529b9af551a974d",
+    "0xc1e4d461f9bb6737",
+    "0xdfd5b6582b8ee0f5",
+    "0xfac3d60b2a743d0f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1f1688",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cae0"
+     ]
+    },
+    {
+     "pc": "0x1f1710",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x7b66f2c60258ae41"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x1f203c",
+   "valid_states": [
+    "0x19d5153d0217407b",
+    "0x9606035e78ca695f"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x1f20f8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa8"
+     ]
+    },
+    {
+     "pc": "0x1f217c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0xb0cf47a48f789c7e"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x204480",
+   "valid_states": [
+    "0xa44e2c1537388e3b",
+    "0xb6686c4f3a3a4cd5",
+    "0xd6567ace8f3b13bb"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x204728",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c8"
+     ]
+    },
+    {
+     "pc": "0x204754",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a0"
+     ]
+    },
+    {
+     "pc": "0x204770",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1398"
+     ]
+    },
+    {
+     "pc": "0x2047b0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac8"
+     ]
+    },
+    {
+     "pc": "0x2047bc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a0"
+     ]
+    },
+    {
+     "pc": "0x2047cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x20914c",
+   "valid_states": [
+    "0x8c9d23987d79892b",
+    "0xdd1b9629f8434ce1"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x20943c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x210718",
+   "valid_states": [
+    "0x3b66c067c88ffc2b",
+    "0xc96ed44d0054e575",
+    "0xfdfb00dadfd68319"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x210afc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffff8",
+      "0x764cab0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x213dd0",
+   "valid_states": [
+    "0xca1df97017470257",
+    "0xe9572e84394cc49d"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x214034",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x764ca98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x21a028",
+   "valid_states": [
+    "0x96b35598cab4ade1"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x21a198",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x21ed18",
+   "valid_states": [
+    "0x4dde64811085587",
+    "0x299a6e749a388ebb",
+    "0x6a41be91da247a73",
+    "0xeba65bc1fd4169f7"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x21f384",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cac0",
+      "0x764cb88",
+      "0x764cbc0",
+      "0x764cc38"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x21f7f0",
+   "valid_states": [
+    "0x54d4bc793e23865d",
+    "0x648efe81b5689449",
+    "0xe2b704ad04dfb331"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x21fc0c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cab8"
+     ]
+    },
+    {
+     "pc": "0x21fc48",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13c8",
+      "0x764cab8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2276a8",
+   "valid_states": [
+    "0x34c809f2edd2b38f",
+    "0x62a96ff3b28df939"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x227878",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca98"
+     ]
+    },
+    {
+     "pc": "0x227928",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x9bcef6d1dcef0b79"
+     ]
+    },
+    {
+     "pc": "0x227950",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x74f1360",
+      "0x74f1398"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x22bd80",
+   "valid_states": [
+    "0x6259cc53b7cae6e3",
+    "0xe9643ae144d12d91"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x22bfc4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x22c04c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x821d0f52bf456952"
+     ]
+    },
+    {
+     "pc": "0x22c164",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x22c188",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x22c2c0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x22c2d4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x22c4c8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x22cd84",
+   "valid_states": [
+    "0x220ccf61f49f547b",
+    "0x78a94e9c6066e747",
+    "0xc6139b28bf6802c9",
+    "0xd7f70df3254ea2ab"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x22cf2c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x7478bf8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x22f4d8",
+   "valid_states": [
+    "0x3038b7270fb73e49",
+    "0x5b2cf68e8ddd145f",
+    "0x9754ae771436b081"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x22f5ac",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74809a0"
+     ]
+    },
+    {
+     "pc": "0x22f5b8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2317d0",
+   "valid_states": [
+    "0x49a62ff29f41e251",
+    "0xcfa5991f1647952b"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x231ae0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x231b3c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x231d68",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x2320d8",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x232228",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x248334",
+   "valid_states": [
+    "0x39696bd668562259",
+    "0xc0bd557434965a0d"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2485f4",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cae0"
+     ]
+    },
+    {
+     "pc": "0x248a24",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caf0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x24a2f8",
+   "valid_states": [
+    "0x4fd5c7ff1fe8a6d5",
+    "0x84544cabd36d09f3",
+    "0xf9bc2a833cf61de9"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x24a534",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x24e338",
+   "valid_states": [
+    "0x69051bcf01f593ad",
+    "0xc2e0212d9ea55fbb"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x24e50c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x24e510",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2519fc",
+   "valid_states": [
+    "0x1ee440eda299f571",
+    "0x57822011bd3c0335",
+    "0x7f3110f5df5c190b",
+    "0xfac930c6d34dafad"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x251cec",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x251eec",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0x74f13a8",
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x251f90",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffd0",
+      "0xed2c932dfe9d7b44"
+     ]
+    },
+    {
+     "pc": "0x251f9c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x3fb1bf9d3379e7b0",
+      "0x6ffffd0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x253e90",
+   "valid_states": [
+    "0x953b62aaf2f17e33",
+    "0xcfe23875a1d67e39"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x253f4c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x264200",
+   "valid_states": [
+    "0x216c2bc13086ec43",
+    "0x4383e8dae5d9f4df",
+    "0xab9fbadbcfafc513",
+    "0xf1e689a9e9646b87"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2642b4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffff8",
+      "0x764cb00"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x265204",
+   "valid_states": [
+    "0x79392caa1cfa2d6f",
+    "0xa50b0e0081718623",
+    "0xcdbb9b9141259d9b",
+    "0xeb729546190ffbdd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2654cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca30"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x271c10",
+   "valid_states": [
+    "0x2c91c4793af244c9",
+    "0x66fc78495f863865",
+    "0xd51b00fd589992a3",
+    "0xf3a1aef2a19f4503"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x271ce4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764ca98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x272ec0",
+   "valid_states": [
+    "0x8d2708e4b195790f"
+   ],
+   "reached_terminal": [
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2730f4",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cb28"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x27771c",
+   "valid_states": [
+    "0x92ae169001522577",
+    "0xd547b15e4a5356c1"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2779cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x7537460",
+      "0xbffe25ccd90ab9a8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x27f958",
+   "valid_states": [
+    "0x1d6b9f22620146c7",
+    "0x7d89f38433fc1da7",
+    "0xb9f1ccc6a730e0d9",
+    "0xfec7c72d5d396755"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x27fb70",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffffc",
+      "0x764cadc"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x27ff04",
+   "valid_states": [
+    "0x1963aafd32a8424f",
+    "0xe7eb0012b3515c07"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2802e8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffff8",
+      "0x764ca98"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x280388",
+   "valid_states": [
+    "0x12605ea5828093a9",
+    "0x49454110ef046f0d",
+    "0xc88884122910b0ed"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x28077c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6fffff8",
+      "0x6fffffc"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x284e0c",
+   "valid_states": [
+    "0x29155d851fd19c5b",
+    "0x8685da170f8115e9",
+    "0xc341831ffe020b51",
+    "0xe2a46c85277b3285"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x285018",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6fffff8",
+      "0x764caa8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x285550",
+   "valid_states": [
+    "0x109263e75ca96d2b",
+    "0x2caef1ed8017ac6f",
+    "0xd0865e02263e50fd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2857c8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1398",
+      "0x764cab8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x286de4",
+   "valid_states": [
+    "0x36f0a35de390706f",
+    "0xdefc34e92f58c009"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x287110",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x2871f8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764cac0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x289eb4",
+   "valid_states": [
+    "0x6f21d92308e9b64b",
+    "0x99e9b454094e713f",
+    "0xd156a81374e0840f",
+    "0xd28abb162ae1a9bb"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x28a3cc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1388"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x28b330",
+   "valid_states": [
+    "0x1a3aebe8d4012725",
+    "0x81b684a5095fe7af",
+    "0xad0e8e32246c9a73",
+    "0xf71bce34d2c489f5"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x28b794",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cc34"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x28be84",
+   "valid_states": [
+    "0x97be6132db3299f",
+    "0x5fd7eff89e4d3a13",
+    "0xcdb9a88d02449a4f",
+    "0xe8860fc4881e8bc9"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x28c1e8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x28d3c8",
+   "valid_states": [
+    "0x24e40086be3bf0f7",
+    "0x665bcd43512e8019",
+    "0xb3708196f63a6edf",
+    "0xcb908619eab28dbd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x28d618",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x7683600"
+     ]
+    },
+    {
+     "pc": "0x28d61c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x28d790",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x28d7d4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0xe3868a7a73fe321a"
+     ]
+    },
+    {
+     "pc": "0x28d8b8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x28da08",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f1330"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x291e4c",
+   "valid_states": [
+    "0x121e9b383223764f",
+    "0x7dfb746c27327405",
+    "0xefb1b7451a34795d"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2920f4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac7"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x296e94",
+   "valid_states": [
+    "0x9586f0e969f7bde1",
+    "0xac43fc332fd85d6b",
+    "0xe89aa5cbdb8c689b",
+    "0xfb1ffd539d4cd72b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2971f0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6fffff0",
+      "0x764ca60"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x29e068",
+   "valid_states": [
+    "0x97c18d02e3978397",
+    "0xa5d50896fda3564d",
+    "0xc4dce14a32a978ed",
+    "0xde0dcc46c6dd06e1"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x29e524",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cca0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x29ebc8",
+   "valid_states": [
+    "0x45e18a1240a37845",
+    "0xcd543536b11d8487"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x29eca8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caa8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2afdac",
+   "valid_states": [
+    "0x1b895269bdd827cf",
+    "0xfdd9d864f31b2e03"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2b04e0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    },
+    {
+     "pc": "0x2b0b68",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2b3048",
+   "valid_states": [
+    "0x126c9f4580b4fa3f",
+    "0x5096cc89c4cbe0d1",
+    "0x8184ea38c0d5b6e3",
+    "0xdf3dad7e1b17a35b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2b3404",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cae0",
+      "0x764cb68"
+     ]
+    },
+    {
+     "pc": "0x2b3818",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cae0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2b3a3c",
+   "valid_states": [
+    "0x1730009080b3f969",
+    "0x43a2caf0a4d2d8b9",
+    "0xb2a9bd3093201613",
+    "0xeb2f2014192be9ad"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2b3cd0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca60"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2b45b0",
+   "valid_states": [
+    "0x34cd63b964f608c1",
+    "0x85d58132a9e2c32f",
+    "0xe34d2639d570237b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2b4824",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764caa8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2b52b8",
+   "valid_states": [
+    "0x58f7c30853314595",
+    "0x6dfd555555120f21",
+    "0xd780fd226f83ba77",
+    "0xe18bfdb953f3c1d9"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2b5478",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caf0"
+     ]
+    },
+    {
+     "pc": "0x2b55b8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caf0"
+     ]
+    },
+    {
+     "pc": "0x2b55e0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x5a883fc675d557d0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2c18c8",
+   "valid_states": [
+    "0x3897db0219f76fb7",
+    "0xe0edc2442cf19e55"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2c1984",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764cac8",
+      "0x764cad0"
+     ]
+    },
+    {
+     "pc": "0x2c1ce0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2c463c",
+   "valid_states": [
+    "0x318def34baeee39b",
+    "0xb49cc685f18e8a2d",
+    "0xea6fdce5f256d183"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2c49c8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f13ac"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2c4d10",
+   "valid_states": [
+    "0x168c092691bec3ed",
+    "0x8059569d5961bf6f",
+    "0xf9d14c498767ea13"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2c5050",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2c6638",
+   "valid_states": [
+    "0x266d61bb0b4801a5",
+    "0x990cbf7243d4c72f",
+    "0xbd028636cec35fcd",
+    "0xcc59caa33f78c89d"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2c6ac8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cb0c"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2cec14",
+   "valid_states": [
+    "0x3d99b385d75d91f7",
+    "0x5ee3dad72293d5c7",
+    "0x898bc7bb09753f81"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2cf594",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f1378",
+      "0x77caf20"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2d0714",
+   "valid_states": [
+    "0x5160ae19d506a831",
+    "0x67439e995b3949f1",
+    "0x9944a47897e2bb8f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2d0c5c",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x2d0c70",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x2d0de4",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x2d1048",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x74f1330"
+     ]
+    },
+    {
+     "pc": "0x2d1138",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x15c88",
+      "0x6ffffe0"
+     ]
+    },
+    {
+     "pc": "0x2d11d0",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2d3970",
+   "valid_states": [
+    "0x733fedce25c6d959",
+    "0xc40e9de62b0dee51",
+    "0xf9591beb8ab1e1bb"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2d3a14",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764caf0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2dcd04",
+   "valid_states": [
+    "0x2a016d9f9015e053",
+    "0x3aeafd80a503b727",
+    "0x4af20e36964594b3",
+    "0xb44261094017285f"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2dceec",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cb08",
+      "0x764cc10"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2e6390",
+   "valid_states": [
+    "0x4a3d8c9f78d38c13",
+    "0xa7659a511dd18775",
+    "0xe7a2cb504a8dc403"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2e65ec",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2ea1f4",
+   "valid_states": [
+    "0x8fcca6a3a6ca953f",
+    "0x99e4ab78d1d42dcd",
+    "0xe86718dccacd30a7",
+    "0xf33cb9b30e7289fd"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2ea718",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0x764ca70"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2ecddc",
+   "valid_states": [
+    "0x295ce12c71d9e0f3",
+    "0xb27ce359783290ad"
+   ],
+   "reached_terminal": [
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2ecf64",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764caa0"
+     ]
+    },
+    {
+     "pc": "0x2ecf7c",
+     "valid_state_class": "invariant_over_valid_states",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x764caa0"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2f64ac",
+   "valid_states": [
+    "0x93ca34d809a3ace1",
+    "0xe7e480ca6ba6f9d9",
+    "0xf95fa8963fe2714b"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2f7954",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_same_address",
+     "valid_addresses": [
+      "0x6ffffe0",
+      "0xe358e51948070e48"
+     ]
+    }
+   ]
+  },
+  {
+   "handler": "0x2f7b38",
+   "valid_states": [
+    "0x55531b78b02c9dff",
+    "0x86331acb20d8e625",
+    "0xa0ccfc16db991307",
+    "0xc103140d484d04a9"
+   ],
+   "reached_terminal": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "sinks": [
+    {
+     "pc": "0x2f7dbc",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13c0"
+     ]
+    },
+    {
+     "pc": "0x2f7df0",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x2f7df8",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    },
+    {
+     "pc": "0x2f7e04",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x2f7e60",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    },
+    {
+     "pc": "0x2f7f30",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x764cac0"
+     ]
+    },
+    {
+     "pc": "0x2f7f88",
+     "valid_state_class": "varies_with_valid_state",
+     "random_state_class": "random_states_change_address",
+     "valid_addresses": [
+      "0x6ffffe8",
+      "0x74f13a8"
+     ]
+    }
+   ]
+  }
+ ]
+}

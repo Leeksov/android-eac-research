@@ -1,0 +1,124 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "evidence": "machine replay (unmodified code) from synthetic frames / dumped synthetic machine states",
+  "dispatch_15e750": {
+    "natural_target": "0xd5364",
+    "A": "0x7e6e7015a68ef660",
+    "B": "0xde2fa0f106a75a12",
+    "X": "0xa041d0e4a029ac72",
+    "R_rodata_0x12978": "0xf9f0a4d98ecd4777",
+    "F_R": "0xa041d0e4a029ac72",
+    "X_equals_F_R": true,
+    "Y_at_0x15F084_natural": "0x0",
+    "same_xor_keeps_target": true,
+    "Y_formula_matches": "24/24",
+    "target_rule_matches(natural iff X==F(R))": "24/24",
+    "random_R_with_X_set_to_F(R)_gives_natural": true
+  },
+  "dispatch_1f9094_state_5a201ee0b4deb02b": {
+    "natural": [
+      "0xd866c",
+      "0xff12ac31d448a247"
+    ],
+    "R_rodata_0x129D8": "0x1e3fe5aa4c1681f",
+    "R_plus_1": [
+      "0xcb2cc",
+      "0xb4a60"
+    ],
+    "decode_constants(static MUL 0x1FAD1C/0x1FAD60)": [
+      "0x4843b543c9d8e449",
+      "0x7583dddea448ba2f"
+    ],
+    "slot_sensitivity_random_value": {
+      "0x8": [
+        "error"
+      ],
+      "0x168": [
+        "0xcb2cc",
+        "0xb4a60"
+      ],
+      "0x2c0": [
+        "0xcb2cc",
+        "0xb4a60"
+      ],
+      "0x2c8": [
+        "error"
+      ],
+      "0x2d0": [
+        "0xcb2cc",
+        "0xb4a60"
+      ],
+      "0x310": [
+        "error"
+      ]
+    }
+  },
+  "image_byte_probes": [
+    {
+      "byte": "none",
+      "dispatch_15e750_x0": "0xd5364",
+      "pass2_next": "0x2f9554"
+    },
+    {
+      "byte": "0x35550",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0x80000",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0xb7fcf",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0xb7ff0",
+      "dispatch_15e750_x0": "0xd5364",
+      "pass2_next": "0x2f9554"
+    },
+    {
+      "byte": "0xb7ff8",
+      "dispatch_15e750_x0": "0xd5364",
+      "pass2_next": "0x2f9554"
+    },
+    {
+      "byte": "0xb6000",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0xc8000",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0x100000",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0x303fff",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0x12978",
+      "dispatch_15e750_x0": "0xc8c74",
+      "pass2_next": "0x2f9554"
+    },
+    {
+      "byte": "0x129d8",
+      "dispatch_15e750_x0": "0xd5364",
+      "pass2_next": "0xb4a60"
+    },
+    {
+      "byte": "0x32000",
+      "dispatch_15e750_x0": "0xd5364",
+      "pass2_next": "0x2f9554"
+    }
+  ],
+  "image_byte_probes_note": "byte at the virtual address XOR 0x01 in the mapped image (PT_LOAD offsets applied)"
+}

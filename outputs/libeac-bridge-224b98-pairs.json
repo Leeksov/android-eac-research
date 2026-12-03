@@ -1,0 +1,112 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2225f8",
+  "site": "0x224b98",
+  "terminal_branch": "0x224bb0 BR X0",
+  "scope": "exhaustive Boolean enumeration of parsed Hex-Rays expressions (prove_parsed_handler.py, config work/bridge224b98_proof_config.json) under bindings validated against IDA bytes; Unicorn cross-check from synthetic contexts; side effects and Android runtime reachability not proven",
+  "bindings_justification": {
+    "v511,v512,v591 = 0": "v511=v662&v650, v512=v321&v662, v591=v320&v662 (0x223A70/0x223A78); v662=v70=(ctx[98] >u 0x4BF07D425A38091F) (0x2228D8) is 0 for entry state 0x2EF4BCCB21A6C373",
+    "v649 = -0xB62": "ctx+0x8 relocation delta, as in other bridge proofs",
+    "(int)v491 = 24300 - 54724*v431": "0x2249F0 SMADDL X28, W16, W14(-0xD5C4), X20(0x5EEC) overwrites v491 before the target arithmetic (Hex-Rays LODWORD(v491) at 0x2249F0); the earlier 64-bit v491 from 0x2246FC only feeds stores, not the branch target",
+    "v431, v372, v664 Boolean": "v431 = v514 && v513 (0x224168); v372 = v526 & (v277 == 0xD8770C445AF0BB71) (0x223E44), v526 = v289 is bool; v664 = v173 = (u8)v171 & (v169 == K) (0x222EA4 AND X23,X23,X9 of two CSETs)"
+  },
+  "cases": {
+    "0x2ef4bccb21a6c373": {
+      "remaining_boolean_selectors": [
+        "v372",
+        "v431",
+        "v664"
+      ],
+      "transitions": [
+        {
+          "next_state": "0x20d0bfea4a3859b5",
+          "target": "0xcb14c"
+        },
+        {
+          "next_state": "0x41b927cf83a89f2b",
+          "target": "0xcb14c"
+        },
+        {
+          "next_state": "0x9475de17f68762c1",
+          "target": "0xd1038"
+        },
+        {
+          "next_state": "0x9b4ec8794dd15d0b",
+          "target": "0xd8710"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x41b927cf83a89f2b",
+          "target": "0xcb14c"
+        },
+        {
+          "next_state": "0x9b4ec8794dd15d0b",
+          "target": "0xd8710"
+        }
+      ]
+    }
+  },
+  "v664_characterization": {
+    "predicate": "v664 = AND_j h_cj(v166) ^ h_c0(v166) == K_j (0x222DA4..0x222EA4)",
+    "known_solution": "v166 = 0 (all three equalities hold; concrete)",
+    "exhaustive_domain_without_other_solutions": "see outputs/libeac-hashpred-2225f8-v664.json",
+    "global_uniqueness": "not proven; irrelevant to the exit set because v664 is enumerated as a free Boolean",
+    "v166_source": "v166 = (v683 odd) ? ctx[90] : v660, v683 = 0x69ED85D3C36E9EDD*ctx[41] (0x222684), v660 = limb rebuild (0x222DA0), equals v683>>1 for small v683"
+  },
+  "machine_crosscheck": {
+    "file": "work/bridge224b98_machine.json",
+    "seeds_per_mode": 300,
+    "mismatches": 0,
+    "observed": [
+      {
+        "mode": "random",
+        "next_state": "0x41b927cf83a89f2b",
+        "target": "0xcb14c",
+        "v664": 0,
+        "runs": 164
+      },
+      {
+        "mode": "random",
+        "next_state": "0x9b4ec8794dd15d0b",
+        "target": "0xd8710",
+        "v664": 0,
+        "runs": 136
+      },
+      {
+        "mode": "v166_one_via_v660",
+        "next_state": "0x41b927cf83a89f2b",
+        "target": "0xcb14c",
+        "v664": 0,
+        "runs": 300
+      },
+      {
+        "mode": "v166_random_ctx90",
+        "next_state": "0x9b4ec8794dd15d0b",
+        "target": "0xd8710",
+        "v664": 0,
+        "runs": 300
+      },
+      {
+        "mode": "v166_zero_via_ctx90",
+        "next_state": "0x9475de17f68762c1",
+        "target": "0xd1038",
+        "v664": 1,
+        "runs": 300
+      },
+      {
+        "mode": "v166_zero_via_v660",
+        "next_state": "0x9475de17f68762c1",
+        "target": "0xd1038",
+        "v664": 1,
+        "runs": 300
+      }
+    ]
+  },
+  "continuous_context_audit": "all 10 audited writes 0x9475DE17F68762C1 equal the next state of the v664=1 pair (the audit records states only; the paired target is derived as 0xD1038); outputs/libeac-bridge-entry-state-audit.json",
+  "target_decode": {
+    "0xcb14c": "B 0x12E164",
+    "0xd8710": "B 0x2FAE78",
+    "0xd1038": "B 0x1EAC84"
+  }
+}

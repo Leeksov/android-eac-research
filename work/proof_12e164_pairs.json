@@ -1,0 +1,73 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x12e164",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xfe69c496a5354f5f": {
+      "remaining_boolean_selectors": [
+        "atom3",
+        "atom4",
+        "atom5"
+      ],
+      "selector_sites": {
+        "atom3": "== @ 0x12e3ac",
+        "atom4": "== @ 0x12e3b0",
+        "atom5": "== @ 0x12e3dc"
+      },
+      "transitions": [
+        {
+          "next_state": "0x8af57acc31bea2b7",
+          "target": "0xcf090"
+        },
+        {
+          "next_state": "0xb7756671d12795cb",
+          "target": "0xd2a38"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xb7756671d12795cb",
+          "target": "0xd2a38"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 1,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0x20d0bfea4a3859b5": {
+      "remaining_boolean_selectors": [
+        "atom11",
+        "atom12",
+        "atom13"
+      ],
+      "selector_sites": {
+        "atom11": "== @ 0x12e6e4",
+        "atom12": "== @ 0x12e6e4",
+        "atom13": "== @ 0x12e6fc"
+      },
+      "transitions": [
+        {
+          "next_state": "0x300c4112490361ad",
+          "target": "0xc851c"
+        },
+        {
+          "next_state": "0x46bfaa002ddf278d",
+          "target": "0xd2668"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x300c4112490361ad",
+          "target": "0xc851c"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    }
+  }
+}

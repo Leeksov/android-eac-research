@@ -1,0 +1,23 @@
+{
+  "z3_store_reductions(unsat=proved)": {
+    "0x148 v682=0: slot == 0x5b5b30f19f8ef019*value": "unsat",
+    "0x148 v682=1: slot == 0xfea739c34eca792b*value": "unsat",
+    "0x0E0 v682=0: slot == 0xa283cb5eb41e9bd*value": "unsat",
+    "0x0E0 v682=1: slot == 0x2bc17536c038ac89*value": "unsat",
+    "0x2C0 v682=0: slot == 0x134733c721eaddfb*value": "unsat",
+    "0x2C0 v682=1: slot == 0x47687f04e5d4f333*value": "unsat",
+    "0x2D0 v682=0: slot == 0xdd528e0450b0d42b*value": "unsat",
+    "0x2D0 v682=1: slot == 0x7b2cde1998b0bdd5*value": "unsat"
+  },
+  "machine_random_one_iteration": {
+    "trials": 200,
+    "mismatches": []
+  },
+  "decode_check": {
+    "0x2d0": "0x1",
+    "0x2c0": "0x1",
+    "0x148": "0x1",
+    "0xe0": "0x1"
+  },
+  "read_side_decode_0x2D0": "Hex-Rays 0x1DED54: v35 = 0x53B40637B0EA937D*ctx[0x2D0]; 0x53B40637B0EA937D*0x7B2CDE1998B0BDD5 == 1 mod 2^64 -> True"
+}

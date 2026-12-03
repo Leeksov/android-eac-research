@@ -1,0 +1,670 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "failure_counts": {
+    "no_hexrays_dump": 6,
+    "context_dependent_target": 4,
+    "hexrays_jumpout": 11,
+    "unsupported_construct": 1,
+    "solver_unknown_timeout": 1
+  },
+  "handlers": [
+    {
+      "handler": "0x38a7c",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    },
+    {
+      "handler": "0x3d760",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    },
+    {
+      "handler": "0x499fc",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    },
+    {
+      "handler": "0xe6740",
+      "source": "work/ida_decompile_stable/0xe6740_0xe6740.c",
+      "reasons": {
+        "0xdad4b1f9849450f3": "context_dependent_target"
+      },
+      "primary_reason": "context_dependent_target",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xdad4b1f9849450f3": {
+          "target_status": "cap",
+          "pair_status": "next_state_unresolved",
+          "targets": [
+            "0xd5f32",
+            "0x44762d1451d5fba",
+            "0x44762d1451d5fbb",
+            "0x44766d1451d5fbb",
+            "0x44766d1451d7fbb",
+            "0x44772d1451d5fba",
+            "0x44776d1451d5fba",
+            "0x4c776d1451d5fba",
+            "0x444326d1451d7fbb",
+            "0x444326d1651d7fba",
+            "0x444326d1651d7fbb",
+            "0x444336d1641d7fba",
+            "0x444336d1641d7ffa",
+            "0x444336d1641dffba",
+            "0x444336d1641dfffa",
+            "0x444336d1651d7fba",
+            "0x444336d1651d7ffa",
+            "0x444336d1651dffba",
+            "0x444726d1451d7fbb",
+            "0x444766d1451d7fbb",
+            "0x4c4336d1641d7ffa",
+            "0x4c4336d1641dffba",
+            "0x4c4336d1641dfffa",
+            "0x4c4336d1651d7ffa",
+            "0x4c4336d1651dffba",
+            "0x4c4336d1651dfffa",
+            "0x84c676d1451d5fbb",
+            "0x84c776d1451d5fba",
+            "0x84c776d1451d5fbb",
+            "0x94c676d1451d5fbb",
+            "0x95c666d1451d5fba",
+            "0x95c676d1451d5fba",
+            "0x95c676d1451d5fbb"
+          ],
+          "target_free_symbols": [
+            "mem_15"
+          ],
+          "atoms_total": 31,
+          "seconds": 1.61,
+          "caveats": [
+            "stack access outside the addressed local treated as opaque scratch memory"
+          ],
+          "classification": "fail (context_dependent_target)"
+        }
+      }
+    },
+    {
+      "handler": "0xe9dc8",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    },
+    {
+      "handler": "0xfafdc",
+      "source": "work/ida_decompile_stable/0xfafdc_0xfafdc.c",
+      "reasons": {
+        "0x9761dd7efc38d541": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x9761dd7efc38d541": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.51,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x102010",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    },
+    {
+      "handler": "0x10dbe8",
+      "source": "work/ida_decompile_stable/0x10dbe8_0x10dbe8.c",
+      "reasons": {
+        "0xdca8f8a45796f9bd": "unsupported_construct"
+      },
+      "primary_reason": "unsupported_construct",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xdca8f8a45796f9bd": {
+          "error": "unsupported: __CFSUB__ with 3 arguments",
+          "seconds": 1.19,
+          "classification": "fail (unsupported_construct)"
+        }
+      }
+    },
+    {
+      "handler": "0x1218a8",
+      "source": "work/ida_decompile_stable/0x1218a8_0x1218a8.c",
+      "reasons": {
+        "0x2194b511fb9aa767": "context_dependent_target",
+        "0xbd667ea88f6b41a5": "context_dependent_target"
+      },
+      "primary_reason": "context_dependent_target",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x2194b511fb9aa767": {
+          "target_status": "cap",
+          "pair_status": "next_state_unresolved",
+          "targets": [
+            "0xcabf6",
+            "0x41b35ff9fffe76fa",
+            "0x41b39ff9f7fe76fa",
+            "0x41b39ff9f7fe77fa",
+            "0x41b3dff9f7fe76fa",
+            "0x41b3dff9fffe76fa",
+            "0x41b75ff9fffe76fa",
+            "0xc1b71ff9fffe367a",
+            "0xc1b71ff9fffe767a",
+            "0xc1b75ff9fffe767a",
+            "0xc1b75ff9fffe76fa",
+            "0xc1b79ff9fffe367a",
+            "0xc1bf9ff9fffe367a",
+            "0xc1bf9ff9fffe3e7a",
+            "0xc1bf9ff9fffe3efa",
+            "0xc1bfbff9fffe3efa",
+            "0xc1bffff9fffe3efa",
+            "0xd1bffff9fffe3efa",
+            "0xd1bffffbfffe3efa",
+            "0xd9bffff7fffe3efa",
+            "0xd9bffff7fffe7efa",
+            "0xd9bffffbfffe3efa",
+            "0xd9bffffffffe3efa",
+            "0xd9fffff7fffe7efa",
+            "0xddfffff7fffe7efa",
+            "0xdffffff7fffe7ef8",
+            "0xdffffff7fffe7efa",
+            "0xdffffffffffe7ef8",
+            "0xdfffffffffff7ef8",
+            "0xdfffffffffff7ff8",
+            "0xdffffffffffffff8",
+            "0xfffffffffffffff8",
+            "0xfffffffffffffffe"
+          ],
+          "target_free_symbols": [
+            "mem_4"
+          ],
+          "atoms_total": 43,
+          "seconds": 1.23,
+          "classification": "fail (context_dependent_target)"
+        },
+        "0xbd667ea88f6b41a5": {
+          "target_status": "cap",
+          "pair_status": "next_state_unresolved",
+          "targets": [
+            "0xd4526",
+            "0x80108019d10e104c",
+            "0x80108019d10e104d",
+            "0x80108019d10e106c",
+            "0x80108019d10e106d",
+            "0x80308019d10e104c",
+            "0x80308019d10e124c",
+            "0x80308019d10e904c",
+            "0x80308019d10e924c",
+            "0x80908019d10e104a",
+            "0x80908019d10e104c",
+            "0x80908019d10e104d",
+            "0x80908019d10e106c",
+            "0x80908019d10e106d",
+            "0x80b08019d10e104c",
+            "0x80b08019d10e124c",
+            "0x80b08019d10e904c",
+            "0x80b08019d10e924c",
+            "0x88308019d10e124c",
+            "0x88308019d10e904c",
+            "0x88308019d10e924c",
+            "0x88b08019d10e124c",
+            "0x88b08019d10e904c",
+            "0x88b08019d10e924c",
+            "0xc0308019d10e104c",
+            "0xc0308019d10e124c",
+            "0xc0308019d10e904c",
+            "0xc0b08019d10e104c",
+            "0xc0b08019d10e124c",
+            "0xc8308019d10e104c",
+            "0xc8308019d10e124c",
+            "0xc8b08019d10e104c",
+            "0xc8b08019d10e124c"
+          ],
+          "target_free_symbols": [
+            "mem_1",
+            "mem_2",
+            "mem_9"
+          ],
+          "atoms_total": 44,
+          "seconds": 9.72,
+          "classification": "fail (context_dependent_target)"
+        }
+      }
+    },
+    {
+      "handler": "0x134d9c",
+      "source": "work/ida_decompile_stable/0x134d9c_0x134d9c.c",
+      "reasons": {
+        "0x360fb799adc34fbb": "hexrays_jumpout",
+        "0xf95903fb660685f": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x360fb799adc34fbb": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.39,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0xf95903fb660685f": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.63,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x143b98",
+      "source": "work/ida_decompile_stable/0x143b98_0x143b98.c",
+      "reasons": {
+        "0x9a39644742ccbf17": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x9a39644742ccbf17": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.34,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x1459b4",
+      "source": "work/ida_decompile_stable/0x1459b4_0x1459b4.c",
+      "reasons": {
+        "0xb2154422da00cc2f": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xb2154422da00cc2f": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.14,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x163054",
+      "source": "work/ida_decompile_stable/0x163054_0x163054.c",
+      "reasons": {
+        "0x80fa4b06c470a6b9": "context_dependent_target"
+      },
+      "primary_reason": "context_dependent_target",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x80fa4b06c470a6b9": {
+          "target_status": "cap",
+          "pair_status": "next_state_unresolved",
+          "targets": [
+            "0xd619a",
+            "0x269ae82e06edb4d4",
+            "0x269ae82e24edb496",
+            "0x269ae82e24edb4d6",
+            "0x269ae82e26edb4d4",
+            "0x269ae82e26edb4d6",
+            "0x269ae92e24edb496",
+            "0x269ae92e24edb497",
+            "0x26da682e24edb494",
+            "0x26da682e24edb495",
+            "0x26da682e24edb497",
+            "0x26da684e24edb494",
+            "0x26da686e24edb494",
+            "0x26da692e24edb497",
+            "0x26dae92e24edb497",
+            "0x279ae82e06edb4d4",
+            "0x279ae82f06edb4d4",
+            "0x279ae82f46edb4d4",
+            "0x279ae82f46edb4d5",
+            "0x32fee85e0ceda494",
+            "0x36da684e24edb494",
+            "0x36da684e2ceda494",
+            "0x36da684e2cedb494",
+            "0x36de684e0ceda495",
+            "0x36de684e0ceda497",
+            "0x36de684e2ceda494",
+            "0x36de684e2ceda495",
+            "0x36de685e0ceda497",
+            "0x36dee85e0ceda497",
+            "0x36fee85e0ceda494",
+            "0x36fee85e0ceda495",
+            "0x36fee85e0ceda497",
+            "0x679ae82f46edb4d5"
+          ],
+          "target_free_symbols": [
+            "mem_3"
+          ],
+          "atoms_total": 67,
+          "seconds": 1.87,
+          "caveats": [
+            "stack access outside the addressed local treated as opaque scratch memory"
+          ],
+          "classification": "fail (context_dependent_target)"
+        }
+      }
+    },
+    {
+      "handler": "0x164308",
+      "source": "work/ida_decompile_stable/0x164308_0x164308.c",
+      "reasons": {
+        "0x390e2e8739fc2b71": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x390e2e8739fc2b71": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 8.1,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x168c78",
+      "source": "work/ida_decompile_stable/0x168c78_0x168c78.c",
+      "reasons": {
+        "0xfb4fbc05e3763961": "hexrays_jumpout",
+        "0x16809dc0ef7b0f51": "hexrays_jumpout",
+        "0x6b1049b7c96b84d5": "hexrays_jumpout",
+        "0xdced89dd3ae46043": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xfb4fbc05e3763961": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.01,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0x16809dc0ef7b0f51": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.0,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0x6b1049b7c96b84d5": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.0,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0xdced89dd3ae46043": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.0,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x1784e0",
+      "source": "work/ida_decompile_stable/0x1784e0_0x1784e0.c",
+      "reasons": {
+        "0xbd1597dcfb43a5dd": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xbd1597dcfb43a5dd": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.07,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x17a4c4",
+      "source": "work/ida_decompile_stable/0x17a4c4_0x17a4c4.c",
+      "reasons": {
+        "0xa86fc5d06e9c9945": "hexrays_jumpout",
+        "0xa41894da66f898a9": "hexrays_jumpout",
+        "0xe48a524acdf2e8f5": "hexrays_jumpout",
+        "0xb91977642da57c5b": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xa86fc5d06e9c9945": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.29,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0xa41894da66f898a9": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.4,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0xe48a524acdf2e8f5": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.24,
+          "classification": "fail (hexrays_jumpout)"
+        },
+        "0xb91977642da57c5b": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.28,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x17b03c",
+      "source": "work/ida_decompile_stable/0x17b03c_0x17b03c.c",
+      "reasons": {
+        "0xdd37f88f82d4907": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xdd37f88f82d4907": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.02,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x182018",
+      "source": "work/ida_decompile_stable/0x182018_0x182018.c",
+      "reasons": {
+        "0xb22dab9b075b19c3": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xb22dab9b075b19c3": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.02,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x18cbc0",
+      "source": "work/ida_decompile_stable/0x18cbc0_0x18cbc0.c",
+      "reasons": {
+        "0xb857f7206805e661": "solver_unknown_timeout"
+      },
+      "primary_reason": "solver_unknown_timeout",
+      "states_with_exact_sets": [
+        "0xfb50c03fbed3c57d",
+        "0x441db8462dd99b29"
+      ],
+      "states": {
+        "0xfb50c03fbed3c57d": {
+          "target_status": "exact",
+          "pair_status": "exact",
+          "targets": [
+            "0xcc540",
+            "0xcea70",
+            "0xcf150"
+          ],
+          "atoms_total": 13,
+          "seconds": 0.59,
+          "classification": "pairs"
+        },
+        "0x441db8462dd99b29": {
+          "target_status": "exact",
+          "pair_status": "exact",
+          "targets": [
+            "0xcde5c",
+            "0xd5bd8"
+          ],
+          "atoms_total": 13,
+          "seconds": 0.44,
+          "classification": "pairs"
+        },
+        "0xb857f7206805e661": {
+          "target_status": "unknown",
+          "pair_status": "not_attempted",
+          "targets": [
+            "0xc9ff8",
+            "0xcf150"
+          ],
+          "target_free_symbols": [
+            "mem_1"
+          ],
+          "next_state_free_symbols": [
+            "mem_1"
+          ],
+          "atoms_total": 13,
+          "seconds": 30.52,
+          "classification": "fail (solver_unknown_timeout)"
+        }
+      }
+    },
+    {
+      "handler": "0x193c00",
+      "source": "work/ida_decompile_stable/0x193c00_0x193c00.c",
+      "reasons": {
+        "0xf4de0e983061319f": "hexrays_jumpout"
+      },
+      "primary_reason": "hexrays_jumpout",
+      "states_with_exact_sets": [],
+      "states": {
+        "0xf4de0e983061319f": {
+          "error": "unsupported: JUMPOUT (Hex-Rays could not follow control flow)",
+          "seconds": 0.04,
+          "classification": "fail (hexrays_jumpout)"
+        }
+      }
+    },
+    {
+      "handler": "0x197d9c",
+      "source": "work/ida_decompile_stable/0x197d9c_0x197d9c.c",
+      "reasons": {
+        "0x689d6d9150e6f677": "context_dependent_target",
+        "0x79c43e1bb45c5929": "solver_unknown_timeout"
+      },
+      "primary_reason": "context_dependent_target",
+      "states_with_exact_sets": [],
+      "states": {
+        "0x689d6d9150e6f677": {
+          "target_status": "cap",
+          "pair_status": "not_attempted",
+          "targets": [
+            "0xd0aa0",
+            "0x325e4495f61ce0",
+            "0x9000000000d0aa0",
+            "0x110b5f2ffc6fc9ac",
+            "0x12d63f2ffc6fc9ac",
+            "0x156839ef6fbbb8e8",
+            "0x2811934ea007b338",
+            "0x2811934fa0051338",
+            "0x2811934fa0053338",
+            "0x2811934fa005b338",
+            "0x2811934fa005f338",
+            "0x2811934fa0071338",
+            "0x2811934fa007b338",
+            "0x2811d34e9f9bc184",
+            "0x2811d34ea007b338",
+            "0x2811d34fa0051338",
+            "0x2811d34fa0053338",
+            "0x2811d34fa005b338",
+            "0x2811d34fa005f338",
+            "0x2811d34fa007b338",
+            "0x30000000000d0aa0",
+            "0x3811530e9f9bc184",
+            "0x3811d30e9f9bc184",
+            "0x55cec8ff25a6df20",
+            "0x7811530e9f9bc184",
+            "0x89000000000d0aa0",
+            "0x910b5f2ffc6fc9ac",
+            "0x92d63f2ffc6fc9ac",
+            "0x956839ef6fbbb8e8",
+            "0xa811d34e9f9bc184",
+            "0xd5cec8ff25a6df20",
+            "0xf0000000000d0aa0",
+            "0xf811530e9f9bc184"
+          ],
+          "target_free_symbols": [
+            "ctx_238",
+            "ctx_240",
+            "stk_1"
+          ],
+          "atoms_total": 22,
+          "seconds": 4.84,
+          "caveats": [
+            "stack access outside the addressed local treated as opaque scratch memory"
+          ],
+          "classification": "fail (context_dependent_target)"
+        },
+        "0x79c43e1bb45c5929": {
+          "target_status": "unknown",
+          "pair_status": "not_attempted",
+          "targets": [
+            "0xcdda8",
+            "0xd0aa0",
+            "0xcb7ed429509b980",
+            "0x4cb7ed429509b980",
+            "0x7aae64acf31d3a50",
+            "0x8cb7ed429509b980",
+            "0xbaae64acf31d3a50",
+            "0xc0119967420dc86c",
+            "0xd9119967420dc86c"
+          ],
+          "target_free_symbols": [
+            "ctx_238",
+            "ctx_240",
+            "stk_1"
+          ],
+          "atoms_total": 22,
+          "seconds": 46.93,
+          "caveats": [
+            "stack access outside the addressed local treated as opaque scratch memory"
+          ],
+          "classification": "fail (solver_unknown_timeout)"
+        }
+      }
+    },
+    {
+      "handler": "0x19b2c4",
+      "source": null,
+      "reasons": {
+        "handler": "no_hexrays_dump"
+      },
+      "primary_reason": "no_hexrays_dump",
+      "states_with_exact_sets": [],
+      "states": {}
+    }
+  ]
+}

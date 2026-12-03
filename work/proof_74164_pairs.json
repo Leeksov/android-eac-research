@@ -1,0 +1,128 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x74164",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0x65f2d8f75a4b1d1d": {
+      "remaining_boolean_selectors": [
+        "atom57",
+        "atom58",
+        "atom59"
+      ],
+      "selector_sites": {
+        "atom57": "== @ 0x752cc",
+        "atom58": "== @ 0x752cc",
+        "atom59": "== @ 0x7531c"
+      },
+      "transitions": [
+        {
+          "next_state": "0xb4aa0",
+          "target": "0xc89fc"
+        },
+        {
+          "next_state": "0xb4aa0",
+          "target": "0xd1ef8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xb4aa0",
+          "target": "0xc89fc"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 1,
+      "body_calls": 0,
+      "modelling_caveats": [
+        "stack access outside the addressed local treated as opaque scratch memory"
+      ]
+    },
+    "0xed670898b78e929b": {
+      "remaining_boolean_selectors": [],
+      "selector_sites": {},
+      "transitions": [
+        {
+          "next_state": "0x3ad78",
+          "target": "0xce2a8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x3ad78",
+          "target": "0xce2a8"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 1,
+      "body_calls": 0,
+      "modelling_caveats": [
+        "stack access outside the addressed local treated as opaque scratch memory"
+      ]
+    },
+    "0xcd866fb2b459f85f": {
+      "remaining_boolean_selectors": [
+        "atom0",
+        "atom1",
+        "atom4",
+        "atom5",
+        "atom57",
+        "atom58",
+        "atom59",
+        "atom60",
+        "atom63",
+        "atom64",
+        "atom65"
+      ],
+      "selector_sites": {
+        "atom0": "!= @ 0x74314",
+        "atom1": "== @ 0x74334",
+        "atom4": "== @ 0x7440c",
+        "atom5": "== @ 0x7440c",
+        "atom57": "== @ 0x74fc0",
+        "atom58": "== @ 0x74fe0",
+        "atom59": "== @ 0x74ff0",
+        "atom60": "== @ 0x75018",
+        "atom63": "== @ 0x752cc",
+        "atom64": "== @ 0x752cc",
+        "atom65": "== @ 0x7531c"
+      },
+      "transitions": [
+        {
+          "next_state": "0xb4aa0",
+          "target": "0xd033c"
+        },
+        {
+          "next_state": "0x316807bb2a4e9b03",
+          "target": "0xd7f70"
+        },
+        {
+          "next_state": "0x5dfc8b149f3ea1c9",
+          "target": "0xd3404"
+        },
+        {
+          "next_state": "0xf074b16af40493bd",
+          "target": "0xca968"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x5dfc8b149f3ea1c9",
+          "target": "0xd3404"
+        },
+        {
+          "next_state": "0xf074b16af40493bd",
+          "target": "0xca968"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 69,
+      "body_calls": 0,
+      "modelling_caveats": [
+        "stack access outside the addressed local treated as opaque scratch memory"
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "eos_sdk_sha256": "fe03b51d3d3f04f5d0da04f6719a32101409e9f48039d16ba6dac73ec280dad0",
+ "evidence_levels": {
+  "static": "disassembly/relocated ELF/RTTI/Hex-Rays",
+  "machine": "unmodified code in Unicorn with stubs",
+  "synthetic": "artificial JNI/syscall/file/property inputs"
+ },
+ "reporters": [
+  {
+   "name": "HardwareId",
+   "id": 70,
+   "vtable": "0xb93e0",
+   "scheduler": "0x37898",
+   "callback": "0x37e5c",
+   "protected_entry": "0xd1adc",
+   "task_params": [
+    0,
+    0
+   ],
+   "sources": [
+    "JNI Settings.Secure.getString(android_id)",
+    "PackageManager.getPackageInfo('android').firstInstallTime (rendered 0x%X seconds)",
+    "props: ro.build.date ro.product.manufacturer ro.product.model ro.product.board ro.soc.model ro.build.id ro.build.fingerprint ro.product.device ro.build.version.release ro.bootloader ro.build.version.security_patch"
+   ],
+   "record": {
+    "type": "0x3fe8e969",
+    "sub": 1,
+    "payload_len": 192
+   },
+   "evidence": "synthetic"
+  },
+  {
+   "name": "Root",
+   "id": 71,
+   "vtable": "0xb9520",
+   "scheduler": "0x38870",
+   "callback": "0x3ad80",
+   "protected_entry": "0xd39dc",
+   "task_params": [
+    3,
+    300000
+   ],
+   "sources": [
+    "openat/write /sys/fs/selinux/context (u:r:magisk:s0, u:object_r:magisk_file:s0, u:object_r:magisk_log_file:s0)",
+    "fstatat 9 Magisk/su paths",
+    "/proc/self/mountinfo",
+    "props ro.dalvik.vm.native.bridge (strstr libzygisk), ro.debuggable",
+    "/system/build.prop"
+   ],
+   "record_trigger": "positive finding only (selinux ctx write ok, su/magisk path exists, libzygisk bridge); none for baseline, debuggable=1, libhoudini",
+   "record": {
+    "type": "0x9591f867",
+    "sub": 1,
+    "payload_len": 64
+   },
+   "evidence": "synthetic"
+  },
+  {
+   "name": "Memory",
+   "id": 72,
+   "vtable": "0xb95b8",
+   "scheduler": "0x3b0e8",
+   "callback": "0x3bda8",
+   "protected_entry": "0xcffb8",
+   "task_params": [
+    8,
+    300000
+   ],
+   "sources": [
+    "/proc/self/maps (sscanf '%*s %7s %*s %*s %*s %n')"
+   ],
+   "record_trigger": "any executable mapping line; rw-p excluded; non-/system path increases length; path content affects payload",
+   "record": {
+    "type": "0xa6bb9cb5",
+    "sub": 1,
+    "payload_len": "64*n"
+   },
+   "evidence": "synthetic"
+  },
+  {
+   "name": "Sandbox",
+   "id": 73,
+   "vtable": "0xb9650",
+   "scheduler": "0x3c124",
+   "callback": "0x3d334",
+   "protected_entry": "0xcf880",
+   "task_params": [
+    3,
+    300000
+   ],
+   "sources": [
+    "JNI Context.getFilesDir",
+    "ApplicationInfo.dataDir/sourceDir/nativeLibraryDir"
+   ],
+   "record": {
+    "type": "0x6023ff3e",
+    "sub": 1,
+    "payload_len": 256
+   },
+   "evidence": "synthetic"
+  },
+  {
+   "name": "Integrity",
+   "id": 74,
+   "vtable": "0xb96e8",
+   "scheduler": "0x3d554",
+   "callback": "0x3fb00",
+   "protected_entry": "0xd60f0",
+   "task_params": [
+    8,
+    300000
+   ],
+   "sources": [
+    "dl_iterate_phdr cb 0x40034 (names, phdrs; linker/linker64 filtered)",
+    "dlopen(path, RTLD_NOW|RTLD_NOLOAD)",
+    "module file: ELF header, phdrs, PT_DYNAMIC, 16KiB from .gnu.hash via pread64",
+    "/proc/self/smaps headers + Anonymous field"
+   ],
+   "record": null,
+   "record_trigger": "none observed (clean, anon/dirty 4kB text, flipped live byte)",
+   "unreached_readable": {
+    "elf_vs_live_compare": "0x4313c",
+    "live_reader": "0x44ad4 (/proc/self/mem | process_vm_readv)",
+    "discrepancy_append": "0x44130"
+   },
+   "evidence": "synthetic"
+  }
+ ],
+ "scheduling": {
+  "registry": "0xc29f0 via 0x36d60",
+  "task_size": "0x90",
+  "task_copy": "0x38194",
+  "worker_vtable": "0xba210",
+  "enqueue": "0x6b988 (wrappers 0x6b978,0x6bc14,0x6bc24)",
+  "thread_loop": "0x6bf10",
+  "reschedule_rule": "callback returns false -> re-enqueue with stored period",
+  "unresolved": "protected caller that passes task params to Enqueue",
+  "evidence": "static"
+ },
+ "record_object": {
+  "size": 64,
+  "fields": {
+   "0x0": "u32 type",
+   "0x4": "u16 sub",
+   "0x8": "vector<u8> payload",
+   "0x20": "32-byte trailer"
+  },
+  "ctor": "0x50fd4",
+  "transform": "0x51240 -> protected 0xcec1c",
+  "prng": "0x6e340 (Jenkins small-fast, seed 0xf1ea5eed + CLOCK_REALTIME), 4 calls per record",
+  "trailer_observed": "43d68caac8eabd3bb44d4b45cc1fbd26943abb43d7fb33afec7c197299832d1a (constant)",
+  "plaintext_recovered": false,
+  "evidence": "static+synthetic"
+ },
+ "queue": {
+  "address": "0xc2a30",
+  "accessor": "0x49d2c",
+  "mutex": "+0x18",
+  "push": "0x519a4",
+  "is_empty": "0x51930",
+  "evidence": "static+synthetic"
+ },
+ "flush": {
+  "entry": "0x4ccf8 -> 0xcdbec",
+  "requires": "hydra+0x13cc==2 to copy queue",
+  "next": "indirect call via hydra+0x10 protocol (unresolved)",
+  "evidence": "synthetic partial"
+ },
+ "hydra": {
+  "ctor": "0x4be28",
+  "vtable": "0xb9850",
+  "protocol_v5": "+0x18 vt 0xb9a98",
+  "protocol_v6": "+0x9d8 vt 0xb9b68",
+  "active_protocol_ptr": "+0x10",
+  "outbound_queue": "+0x14a0 (0x5bb90/0x5bec8)",
+  "max_msg": "0x200 @+0x1498",
+  "worker": "+0x1638",
+  "get_outgoing": "0x4c928: state +0xc in {1,2}; 2s budget 64KiB (+0x13cc==1) else 4KiB; 120s stall -> flush if reports pending",
+  "evidence": "static"
+ },
+ "handoff": {
+  "raw_poll": "table+0x8 0x4b3b8",
+  "mode1_cb": "off_c2a80 <- EOS sub_9b3554 (BeginSession raw options)",
+  "mode2_cbs": "off_c2aa0/off_c2aa8 <- EOS sub_99a1a0/sub_99a3ec",
+  "client_data": "qword_c2ab8 = EOS service",
+  "eos_dispatch": "sub_9b3554 -> service+0x1c0 MessageToServer registry -> EOS_AntiCheatClient_AddNotifyMessageToServer callbacks (&data,&size)",
+  "eos_poll_bridge": "service vt+0x1b8 0x9a3eac",
+  "evidence": "static"
+ },
+ "other_channels": {
+  "analytics_https": "0x4d2ac (protocol error branches of ReceiveMessageFromServer 0x4cdf0) -> Analytics::LogEventsAsync 0x57e0c -> cHTTPSClient 0x68a70 (mbedtls)",
+  "protect_message": "0x62c48/0x62e44 -> cAES_GCM_mbedtls 0x53310/0x53638 (game messages)",
+  "evidence": "static"
+ },
+ "rx_checksum_relation": "independent: JNI_OnLoad 0x1dea88 checksum of own RX bytes -> local exit_group(0xEAC); integrity reporter inventories module metadata/smaps and did not read live bytes or react to a flipped .text byte in tested paths",
+ "outputs": [
+  "libeac-reporters-sink-probe.json",
+  "libeac-reporters-detection-differential.json",
+  "libeac-reporters-payload-writes.json",
+  "libeac-reporters-hardware-sandbox-long.json",
+  "libeac-reporters-chain-probe.json",
+  "libeac-reporters-integrity-modules.json",
+  "libeac-reporters-pipeline.md"
+ ]
+}

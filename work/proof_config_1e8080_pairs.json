@@ -1,0 +1,20 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1e8080",
+  "source": "work/ida_decompile_divergent/0x1e8080_0x1e8080.c",
+  "output": "work/proof_1e8080_pairs.json",
+  "method": "proofsB automatic whole-function symbolic execution (work/proofsB_symexec.py); no manual bindings",
+  "runner": "python3 work/proofsB_prove_batch.py --config work/proof_config_1e8080_pairs.json",
+  "common_bindings": {
+    "ctx+0x8": "$delta",
+    "ctx+0x310": "$state"
+  },
+  "cases": [
+    {
+      "state": "0x42bd76a8d7d5ef8f"
+    },
+    {
+      "state": "0xde5315fc40a91a13"
+    }
+  ]
+}

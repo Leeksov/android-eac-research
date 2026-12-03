@@ -1,0 +1,1061 @@
+[
+ {
+  "start": "0x35724",
+  "stop": "br x0",
+  "stop_pc": "0x3573c",
+  "br_target": "0xcf09c",
+  "ctx_writes": {
+   "0x310": "0x512f0"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x35b20",
+  "stop": "br x0",
+  "stop_pc": "0x35b58",
+  "br_target": "0xd1d30",
+  "ctx_writes": {
+   "0x0": "0x20",
+   "0x1c0": "0x0",
+   "0x1d8": "0x0",
+   "0x310": "0x53744"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x35bc8",
+  "stop": "br x0",
+  "stop_pc": "0x35bf4",
+  "br_target": "0xd1284",
+  "ctx_writes": {
+   "0x310": "0x1ec7c3f3d222928",
+   "0x318": "0x7a49a4e661b7197c",
+   "0x320": "0x255b1f0c9ae06065"
+  },
+  "error": null,
+  "br_target_first_branch": "0x1ed5e0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3633c",
+  "stop": "br x0",
+  "stop_pc": "0x36368",
+  "br_target": "0xc8b84",
+  "ctx_writes": {
+   "0x310": "0xcc4c85d97d52c14b",
+   "0x318": "0xe22091cb3839ceb7",
+   "0x320": "0x54582cb047257297"
+  },
+  "error": null,
+  "br_target_first_branch": "0xdabd0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x37e10",
+  "stop": "br x0",
+  "stop_pc": "0x37e28",
+  "br_target": "0xca148",
+  "ctx_writes": {
+   "0x310": "0x64dd0"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3aca0",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x3ad68",
+  "stop": "br x0",
+  "stop_pc": "0x3ad74",
+  "br_target": "0xccbb8",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x5f32c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3bd80",
+  "stop": "br x0",
+  "stop_pc": "0x3bd9c",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xfffffffffffffff0",
+   "0x318": "0xc881c"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3d1dc",
+  "stop": "br x0",
+  "stop_pc": "0x3d208",
+  "br_target": "0xd2494",
+  "ctx_writes": {
+   "0x310": "0xec3646bbbce35e51",
+   "0x318": "0x828a6e3cb46d57dd",
+   "0x320": "0x982f43b4bb0ff0b3"
+  },
+  "error": null,
+  "br_target_first_branch": "0x21e260",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3d254",
+  "stop": "br x0",
+  "stop_pc": "0x3d280",
+  "br_target": "0xd1e04",
+  "ctx_writes": {
+   "0x310": "0xe78eb42284752883",
+   "0x318": "0xd61882596986d0d2",
+   "0x320": "0x4c3cc07e33e02341"
+  },
+  "error": null,
+  "br_target_first_branch": "0x20fdbc",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x3d314",
+  "stop": "br x0",
+  "stop_pc": "0x3d320",
+  "br_target": "0xcdf08",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x60fa0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x49cd8",
+  "stop": "br x0",
+  "stop_pc": "0x49cfc",
+  "br_target": "0xce840",
+  "ctx_writes": {
+   "0x310": "0x6e340"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x4d8a4",
+  "stop": "br x0",
+  "stop_pc": "0x4d900",
+  "br_target": "0xd1360",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x1ef68c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x4d904",
+  "stop": "br x0",
+  "stop_pc": "0x4d910",
+  "br_target": "0xc83ac",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x35740",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x4e070",
+  "stop": "br x0",
+  "stop_pc": "0x4e09c",
+  "br_target": "0xd568c",
+  "ctx_writes": {
+   "0x310": "0x5e52ca0662d1271e",
+   "0x318": "0x325a939528ba3a04",
+   "0x320": "0x765ff47a9a5096a9"
+  },
+  "error": null,
+  "br_target_first_branch": "0x28633c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x4f240",
+  "stop": "br x0",
+  "stop_pc": "0x4f26c",
+  "br_target": "0xc999c",
+  "ctx_writes": {
+   "0x310": "0xeabdd803e76cee3b",
+   "0x318": "0xc41dcdc1a7609e88",
+   "0x320": "0x7bee58ebd48496ed"
+  },
+  "error": null,
+  "br_target_first_branch": "0xf3880",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x51270",
+  "stop": "br x0",
+  "stop_pc": "0x5129c",
+  "br_target": "0xc999c",
+  "ctx_writes": {
+   "0x310": "0xb2f8633a40384626",
+   "0x318": "0x82dced9a8a1e024b",
+   "0x320": "0x5b51c85842ec9c13"
+  },
+  "error": null,
+  "br_target_first_branch": "0xf3880",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x514fc",
+  "stop": "br x0",
+  "stop_pc": "0x51514",
+  "br_target": "0xcd19c",
+  "ctx_writes": {
+   "0x310": "0x64aa8"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x51814",
+  "stop": "br x0",
+  "stop_pc": "0x51848",
+  "br_target": "0xd6f88",
+  "ctx_writes": {
+   "0x310": "0xcfc308e6c76a15de",
+   "0x318": "0x18ff87b990cea1ed"
+  },
+  "error": null,
+  "br_target_first_branch": "0x2c00c0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x528dc",
+  "stop": "br x0",
+  "stop_pc": "0x52908",
+  "br_target": "0xd76a0",
+  "ctx_writes": {
+   "0x310": "0x2eebdaf5ad42aed2",
+   "0x318": "0x35dd5441b7749044",
+   "0x320": "0x39db1c79355ed49d"
+  },
+  "error": null,
+  "br_target_first_branch": "0x2cc7c4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x537e0",
+  "stop": "br x0",
+  "stop_pc": "0x53814",
+  "br_target": "0xd8510",
+  "ctx_writes": {
+   "0x2c0": "0x100b70003"
+  },
+  "error": null,
+  "br_target_first_branch": "0x2f62b8",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x5ebdc",
+  "stop": "br x0",
+  "stop_pc": "0x5ec08",
+  "br_target": "0xcbaec",
+  "ctx_writes": {
+   "0x310": "0x17627afe514fd4ee",
+   "0x318": "0xeb78e474b7f94cc",
+   "0x320": "0xe527696e616c9533"
+  },
+  "error": null,
+  "br_target_first_branch": "0x14279c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x5f060",
+  "stop": "br x0",
+  "stop_pc": "0x5f0fc",
+  "br_target": "0xcc7ec",
+  "ctx_writes": {
+   "0x0": "0x10",
+   "0x1c0": "0x0",
+   "0x1d8": "0xffffffffffffffe8",
+   "0x258": "0x10",
+   "0x2d0": "0x100b70003",
+   "0x310": "0xb4bd0"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x5f190",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x5f270",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+ },
+ {
+  "start": "0x5f3c4",
+  "stop": "br x0",
+  "stop_pc": "0x5f3d0",
+  "br_target": "0xcd184",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x5fef0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x5fe8c",
+  "stop": "br x0",
+  "stop_pc": "0x5feb8",
+  "br_target": "0xd1cf0",
+  "ctx_writes": {
+   "0x310": "0x97e6b42cd15d2f29",
+   "0x318": "0x8cadb1a96dab63e2",
+   "0x320": "0x330e833b40b96577"
+  },
+  "error": null,
+  "br_target_first_branch": "0x20a788",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x601f4",
+  "stop": "br x0",
+  "stop_pc": "0x60220",
+  "br_target": "0xd76a0",
+  "ctx_writes": {
+   "0x310": "0x80ea1df60a65531a",
+   "0x318": "0x9bb2ce4ab0e948c1",
+   "0x320": "0x78667f395365577f"
+  },
+  "error": null,
+  "br_target_first_branch": "0x2cc7c4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x60290",
+  "stop": "br x0",
+  "stop_pc": "0x602bc",
+  "br_target": "0xd1284",
+  "ctx_writes": {
+   "0x310": "0x7f2938abbc922022",
+   "0x318": "0xf1a86b1acf540382",
+   "0x320": "0x307ad49f8848131b"
+  },
+  "error": null,
+  "br_target_first_branch": "0x1ed5e0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x60480",
+  "stop": "br x0",
+  "stop_pc": "0x604a8",
+  "br_target": "0xd7a04",
+  "ctx_writes": {
+   "0x80": "0x20",
+   "0x310": "0x6e340"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x6065c",
+  "stop": "br x0",
+  "stop_pc": "0x60704",
+  "br_target": "0xcdf08",
+  "ctx_writes": {
+   "0x0": "0x0",
+   "0xa0": "0x0",
+   "0x1c0": "0x0",
+   "0x1d8": "0x0",
+   "0x258": "0x0",
+   "0x2c0": "0x0",
+   "0x2d0": "0x0"
+  },
+  "error": null,
+  "br_target_first_branch": "0x60fa0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x60f4c",
+  "stop": "br x0",
+  "stop_pc": "0x60f78",
+  "br_target": "0xd3e60",
+  "ctx_writes": {
+   "0x310": "0x1bbb6d1c1e0ac7fd",
+   "0x318": "0xedb057cd45324fca",
+   "0x320": "0xd3540522ea5862f3"
+  },
+  "error": null,
+  "br_target_first_branch": "0x250a7c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x61014",
+  "stop": "br x0",
+  "stop_pc": "0x61040",
+  "br_target": "0xcbaec",
+  "ctx_writes": {
+   "0x310": "0x3b2ed312c4a6edfe",
+   "0x318": "0xe0853ac4fc246352",
+   "0x320": "0xf785e81933be22f3"
+  },
+  "error": null,
+  "br_target_first_branch": "0x14279c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x7272c",
+  "stop": "br x0",
+  "stop_pc": "0x7274c",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffff70",
+   "0x318": "0xd1f48"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x72798",
+  "stop": "br x0",
+  "stop_pc": "0x727b8",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xfffffffffffffec0",
+   "0x318": "0xcf988"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x7dfb0",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x7e024",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x7e2d4",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x7e410",
+  "stop": "br x0",
+  "stop_pc": "0x7e43c",
+  "br_target": "0xcbfac",
+  "ctx_writes": {
+   "0x310": "0x9e47aaee961fb6c1",
+   "0x318": "0xaf29e55bdfbab21c",
+   "0x320": "0x85e0a65cc5387585"
+  },
+  "error": null,
+  "br_target_first_branch": "0x14b810",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x7e680",
+  "stop": "br x0",
+  "stop_pc": "0x7e6ac",
+  "br_target": "0xd3e60",
+  "ctx_writes": {
+   "0x310": "0xc729a29132d925d2",
+   "0x318": "0x5a47fbca3cb5f08f",
+   "0x320": "0x155d5129c6155723"
+  },
+  "error": null,
+  "br_target_first_branch": "0x250a7c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1c4894",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+ },
+ {
+  "start": "0x1c72f4",
+  "stop": "br x0",
+  "stop_pc": "0x1c7324",
+  "br_target": "0xcf204",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x75be4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1cd5c4",
+  "stop": "br x0",
+  "stop_pc": "0x1cd5f0",
+  "br_target": "0xc8b84",
+  "ctx_writes": {
+   "0x310": "0x835ebd62ca527a1e",
+   "0x318": "0xf6de843c2ffeca9e",
+   "0x320": "0xf66009f4a854087d"
+  },
+  "error": null,
+  "br_target_first_branch": "0xdabd0",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1ce6b8",
+  "stop": "br x0",
+  "stop_pc": "0x1ce6d0",
+  "br_target": "0xc9208",
+  "ctx_writes": {
+   "0x310": "0x7e81c"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1da254",
+  "stop": "br x0",
+  "stop_pc": "0x1da268",
+  "br_target": "0xcf734",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x7e488",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1e0df4",
+  "stop": "br x0",
+  "stop_pc": "0x1e0e20",
+  "br_target": "0xd76a0",
+  "ctx_writes": {
+   "0x310": "0x8febafad49d8c6c0",
+   "0x318": "0x58e72fdcd4757146",
+   "0x320": "0xb2b646f084089f67"
+  },
+  "error": null,
+  "br_target_first_branch": "0x2cc7c4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1e2338",
+  "stop": "br x0",
+  "stop_pc": "0x1e2364",
+  "br_target": "0xd2494",
+  "ctx_writes": {
+   "0x310": "0xa64428e0ffc19076",
+   "0x318": "0xad09650b7af63655",
+   "0x320": "0xf53b249143aeceab"
+  },
+  "error": null,
+  "br_target_first_branch": "0x21e260",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1e9ae8",
+  "stop": "br x0",
+  "stop_pc": "0x1e9b00",
+  "br_target": "0xd4e68",
+  "ctx_writes": {
+   "0x310": "0x7e554"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1ebb6c",
+  "stop": "br x0",
+  "stop_pc": "0x1ebc8c",
+  "br_target": "0xcafc8",
+  "ctx_writes": {
+   "0x40": "0x12000",
+   "0xe0": "0x12000",
+   "0x110": "0xa7a6a5a4a3a2a1a0",
+   "0x118": "0xafaeadacabaaa9a8",
+   "0x148": "0x12000"
+  },
+  "error": null,
+  "br_target_first_branch": "0x4f554",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1ec1a0",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x1ed508",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x1ed5a8",
+  "stop": "br x0",
+  "stop_pc": "0x1ed5dc",
+  "br_target": "0xca384",
+  "ctx_writes": {
+   "0x310": "0xee87870908f6b0",
+   "0x318": "0xf8ab5f17a00b1707"
+  },
+  "error": null,
+  "br_target_first_branch": "0x10d2ec",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x1f5838",
+  "stop": "br x0",
+  "stop_pc": "0x1f5858",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffffc0",
+   "0x318": "0xccf48"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x203634",
+  "stop": "br x0",
+  "stop_pc": "0x203660",
+  "br_target": "0xd5b3c",
+  "ctx_writes": {
+   "0x310": "0xde95fa69ba7e6bc6",
+   "0x318": "0xeed9a5715e8774a0",
+   "0x320": "0x92e3e51ef7c2a3b5"
+  },
+  "error": null,
+  "br_target_first_branch": "0x28c8fc",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x20d7f4",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+ },
+ {
+  "start": "0x216700",
+  "stop": "br x0",
+  "stop_pc": "0x216734",
+  "br_target": "0xca384",
+  "ctx_writes": {
+   "0x310": "0x2e6957320eaf00aa",
+   "0x318": "0x9811dfe049bb283f"
+  },
+  "error": null,
+  "br_target_first_branch": "0x10d2ec",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2193f8",
+  "stop": "br x0",
+  "stop_pc": "0x219418",
+  "br_target": "0xcf4dc",
+  "ctx_writes": {
+   "0x1c0": "0x10102464c457f",
+   "0x2d0": "0x0"
+  },
+  "error": null,
+  "br_target_first_branch": "0x7e278",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x22b16c",
+  "stop": "br x0",
+  "stop_pc": "0x22b198",
+  "br_target": "0xd568c",
+  "ctx_writes": {
+   "0x310": "0xdb3babc6150a8cc3",
+   "0x318": "0xc2934aee1eb580db",
+   "0x320": "0x2fd96e6eca7c3e1b"
+  },
+  "error": null,
+  "br_target_first_branch": "0x28633c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x22f2e0",
+  "stop": "br x0",
+  "stop_pc": "0x22f30c",
+  "br_target": "0xd2494",
+  "ctx_writes": {
+   "0x310": "0xcec238061573b6a9",
+   "0x318": "0xfa902b3fa0cfbdf5",
+   "0x320": "0x7a23a0c5f8e388e3"
+  },
+  "error": null,
+  "br_target_first_branch": "0x21e260",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2357cc",
+  "stop": "br x0",
+  "stop_pc": "0x2357f8",
+  "br_target": "0xcbaec",
+  "ctx_writes": {
+   "0x310": "0x23ca95e9e0079447",
+   "0x318": "0xd08b40a46e8f8a77",
+   "0x320": "0xacd94918e6fbea67"
+  },
+  "error": null,
+  "br_target_first_branch": "0x14279c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2478d8",
+  "stop": "br x0",
+  "stop_pc": "0x2478f8",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffff70",
+   "0x318": "0xd5cf8"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x24798c",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x2509c0",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x253dd8",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x256198",
+  "stop": "br x0",
+  "stop_pc": "0x2561cc",
+  "br_target": "0xd4f14",
+  "ctx_writes": {
+   "0x310": "0x9b6abbc0da793f3b",
+   "0x318": "0xf329c09bb9de2b5b"
+  },
+  "error": null,
+  "br_target_first_branch": "0x27470c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x257d70",
+  "stop": "br x0",
+  "stop_pc": "0x257d9c",
+  "br_target": "0xd1e04",
+  "ctx_writes": {
+   "0x310": "0x4834ed160371ec1f",
+   "0x318": "0x78cf15a814907d36",
+   "0x320": "0xf062e5d7782fa0ad"
+  },
+  "error": null,
+  "br_target_first_branch": "0x20fdbc",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2651bc",
+  "stop": "br x0",
+  "stop_pc": "0x2651dc",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xfffffffffffffec0",
+   "0x318": "0xd2228"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x266198",
+  "stop": "br x0",
+  "stop_pc": "0x2661b8",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffffc0",
+   "0x318": "0xd8490"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x27c9f0",
+  "stop": "br x0",
+  "stop_pc": "0x27ca10",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffffa0",
+   "0x318": "0xcaf58"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x280318",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x284d84",
+  "stop": "br x0",
+  "stop_pc": "0x284d9c",
+  "br_target": "0xcd224",
+  "ctx_writes": {
+   "0x310": "0x7e110"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2862d0",
+  "stop": "br x0",
+  "stop_pc": "0x286314",
+  "br_target": "0xd21c4",
+  "ctx_writes": {
+   "0x2c0": "0x0",
+   "0x2d0": "0x0"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x28be44",
+  "stop": "br x0",
+  "stop_pc": "0x28be80",
+  "br_target": "0xd71c0",
+  "ctx_writes": {
+   "0x0": "0xb9b3ba81",
+   "0x1c0": "0x10102464c457f",
+   "0x1d8": "0x0",
+   "0x2d0": "0x0",
+   "0x310": "0x53848"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x28f7c0",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x290f04",
+  "stop": "br x0",
+  "stop_pc": "0x290f28",
+  "br_target": "0xcae2c",
+  "ctx_writes": {
+   "0x310": "0x6e340"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2975f0",
+  "stop": "br x0",
+  "stop_pc": "0x297608",
+  "br_target": "0xd0768",
+  "ctx_writes": {
+   "0x310": "0x51518"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2ae830",
+  "stop": "br x0",
+  "stop_pc": "0x2ae850",
+  "br_target": "0xd4610",
+  "ctx_writes": {
+   "0x1c0": "0x10102464c457f",
+   "0x2d0": "0x0"
+  },
+  "error": null,
+  "br_target_first_branch": "0x25bfb4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2c5764",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+ },
+ {
+  "start": "0x2cced0",
+  "stop": "br x0",
+  "stop_pc": "0x2ccf54",
+  "br_target": "0xccbb8",
+  "ctx_writes": {
+   "0x0": "0x0",
+   "0xa0": "0x0",
+   "0x1c0": "0x0",
+   "0x1d8": "0x0",
+   "0x258": "0x0",
+   "0x2d0": "0x0"
+  },
+  "error": null,
+  "br_target_first_branch": "0x5f32c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2d1c80",
+  "stop": "br x0",
+  "stop_pc": "0x2d1c8c",
+  "br_target": "0xd64d0",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x2ac040",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2d4eb8",
+  "stop": "br x0",
+  "stop_pc": "0x2d4ed8",
+  "br_target": "0xc833c",
+  "ctx_writes": {
+   "0x310": "0xffffffffffffff90",
+   "0x318": "0xd00ac"
+  },
+  "error": null,
+  "br_target_first_branch": null,
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2d5a48",
+  "stop": "br x0",
+  "stop_pc": "0x2d5a54",
+  "br_target": "0xcfcd0",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x1c494c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2f561c",
+  "stop": "br x0",
+  "stop_pc": "0x2f5688",
+  "br_target": "0xd6cfc",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x2b7c84",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2f6380",
+  "stop": null,
+  "stop_pc": null,
+  "br_target": null,
+  "ctx_writes": {},
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+ },
+ {
+  "start": "0x2fa448",
+  "stop": "br x0",
+  "stop_pc": "0x2fa474",
+  "br_target": "0xd5b3c",
+  "ctx_writes": {
+   "0x310": "0xa9e17b97366c131a",
+   "0x318": "0x5169bb443bef8f67",
+   "0x320": "0xe056b7386a6cd301"
+  },
+  "error": null,
+  "br_target_first_branch": "0x28c8fc",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2fccf8",
+  "stop": "br x0",
+  "stop_pc": "0x2fcd04",
+  "br_target": "0xcc3c0",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x5e95c",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2fcd08",
+  "stop": "br x0",
+  "stop_pc": "0x2fcd14",
+  "br_target": "0xcb2c0",
+  "ctx_writes": {},
+  "error": null,
+  "br_target_first_branch": "0x515e4",
+  "br_target_is_handler": false
+ },
+ {
+  "start": "0x2fea78",
+  "stop": "br x0",
+  "stop_pc": "0x2feaac",
+  "br_target": "0xd4f14",
+  "ctx_writes": {
+   "0x310": "0x9d1a822202a6894",
+   "0x318": "0xc77b62610f5c3953"
+  },
+  "error": null,
+  "br_target_first_branch": "0x27470c",
+  "br_target_is_handler": false
+ }
+]

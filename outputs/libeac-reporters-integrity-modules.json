@@ -1,0 +1,1057 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "synthetic integrity-reporter run with one artificial module (libeac itself) and modeled file / smaps / live-memory syscalls; no Android runtime evidence",
+ "module_path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+ "runs": [
+  {
+   "case": "clean_smaps_unmodified_image",
+   "smaps_text_mapping_private_dirty_anonymous_kB": [
+    0,
+    0
+   ],
+   "live_patch_address": null,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "unmodeled_syscall": null,
+   "protected_transitions": 70,
+   "dl_iterate_phdr_calls": 1,
+   "phdr_callback": "0x40034",
+   "phdr_callback_return": 0,
+   "syscalls": [
+    {
+     "pc": "0x45a40",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x7500000",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45a5c",
+     "nr": 80,
+     "name": "fstat",
+     "args": [
+      "0x3",
+      "0x7101dc8",
+      "0x80000",
+      "0x0"
+     ]
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7101f10",
+      "0x40",
+      "0x0"
+     ],
+     "len": 64,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7500420",
+      "0x268",
+      "0x2f1508"
+     ],
+     "len": 616,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70fddf0",
+      "0x770",
+      "0xb61b8"
+     ],
+     "len": 1904,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70f9ce8",
+      "0x4000",
+      "0xfd8"
+     ],
+     "len": 16384,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45bd4",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x70ffdd0",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/proc/self/smaps"
+    },
+    {
+     "pc": "0x45d20",
+     "nr": 63,
+     "name": "read",
+     "args": [
+      "0x4",
+      "0x70ffdd0",
+      "0x2000",
+      "0x0"
+     ],
+     "len": 509
+    },
+    {
+     "pc": "0x46254",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x4",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    },
+    {
+     "pc": "0x458d0",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x3",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    }
+   ],
+   "syscall_count": 10,
+   "live_memory_reads": [],
+   "live_memory_read_count": 0,
+   "readable_entries": {
+    "0x3fb00": 1,
+    "0x40034": 1,
+    "0xaeff4": 8,
+    "0x40594": 1,
+    "0x3fc18": 2,
+    "0x40c98": 1,
+    "0x45a00": 1,
+    "0x45970": 4,
+    "0x413a8": 1,
+    "0x40ea0": 1,
+    "0x41788": 1,
+    "0x41530": 1,
+    "0x41af4": 1,
+    "0x415b8": 32,
+    "0x42124": 4,
+    "0x41564": 1,
+    "0x421a0": 1,
+    "0x45ad0": 1,
+    "0xaf070": 8,
+    "0x458c4": 1
+   },
+   "memcmp_calls": [],
+   "memcmp_count": 0,
+   "discrepancy_appends_0x44130": [],
+   "report_ctor_calls": [],
+   "queued_records": [],
+   "invalid_memory_events": [],
+   "extra_libc_calls": {
+    "strnlen": 1,
+    "strcmp": 4,
+    "dlopen": 1,
+    "strncmp": 21
+   },
+   "dlsym_names": [],
+   "dlopen_calls": [
+    [
+     "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+     6
+    ]
+   ],
+   "dlopen_model": "NULL",
+   "sscanf_calls": [
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00000000-00032000 r--p 00000000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00035000-000b8000 r-xp 00031000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "000c8000-00304000 r-xp 000b8000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ]
+   ]
+  },
+  {
+   "case": "clean_smaps_live_text_byte_0x80000_xor1",
+   "smaps_text_mapping_private_dirty_anonymous_kB": [
+    0,
+    0
+   ],
+   "live_patch_address": "0x80000",
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "unmodeled_syscall": null,
+   "protected_transitions": 70,
+   "dl_iterate_phdr_calls": 1,
+   "phdr_callback": "0x40034",
+   "phdr_callback_return": 0,
+   "syscalls": [
+    {
+     "pc": "0x45a40",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x7500000",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45a5c",
+     "nr": 80,
+     "name": "fstat",
+     "args": [
+      "0x3",
+      "0x7101dc8",
+      "0x80000",
+      "0x0"
+     ]
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7101f10",
+      "0x40",
+      "0x0"
+     ],
+     "len": 64,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7500420",
+      "0x268",
+      "0x2f1508"
+     ],
+     "len": 616,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70fddf0",
+      "0x770",
+      "0xb61b8"
+     ],
+     "len": 1904,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70f9ce8",
+      "0x4000",
+      "0xfd8"
+     ],
+     "len": 16384,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45bd4",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x70ffdd0",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/proc/self/smaps"
+    },
+    {
+     "pc": "0x45d20",
+     "nr": 63,
+     "name": "read",
+     "args": [
+      "0x4",
+      "0x70ffdd0",
+      "0x2000",
+      "0x0"
+     ],
+     "len": 509
+    },
+    {
+     "pc": "0x46254",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x4",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    },
+    {
+     "pc": "0x458d0",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x3",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    }
+   ],
+   "syscall_count": 10,
+   "live_memory_reads": [],
+   "live_memory_read_count": 0,
+   "readable_entries": {
+    "0x3fb00": 1,
+    "0x40034": 1,
+    "0xaeff4": 8,
+    "0x40594": 1,
+    "0x3fc18": 2,
+    "0x40c98": 1,
+    "0x45a00": 1,
+    "0x45970": 4,
+    "0x413a8": 1,
+    "0x40ea0": 1,
+    "0x41788": 1,
+    "0x41530": 1,
+    "0x41af4": 1,
+    "0x415b8": 32,
+    "0x42124": 4,
+    "0x41564": 1,
+    "0x421a0": 1,
+    "0x45ad0": 1,
+    "0xaf070": 8,
+    "0x458c4": 1
+   },
+   "memcmp_calls": [],
+   "memcmp_count": 0,
+   "discrepancy_appends_0x44130": [],
+   "report_ctor_calls": [],
+   "queued_records": [],
+   "invalid_memory_events": [],
+   "extra_libc_calls": {
+    "strnlen": 1,
+    "strcmp": 4,
+    "dlopen": 1,
+    "strncmp": 21
+   },
+   "dlsym_names": [],
+   "dlopen_calls": [
+    [
+     "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+     6
+    ]
+   ],
+   "dlopen_model": "NULL",
+   "sscanf_calls": [
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00000000-00032000 r--p 00000000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00035000-000b8000 r-xp 00031000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "000c8000-00304000 r-xp 000b8000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ]
+   ]
+  },
+  {
+   "case": "text_mapping_private_dirty_4kB",
+   "smaps_text_mapping_private_dirty_anonymous_kB": [
+    4,
+    0
+   ],
+   "live_patch_address": null,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "unmodeled_syscall": null,
+   "protected_transitions": 70,
+   "dl_iterate_phdr_calls": 1,
+   "phdr_callback": "0x40034",
+   "phdr_callback_return": 0,
+   "syscalls": [
+    {
+     "pc": "0x45a40",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x7500000",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45a5c",
+     "nr": 80,
+     "name": "fstat",
+     "args": [
+      "0x3",
+      "0x7101dc8",
+      "0x80000",
+      "0x0"
+     ]
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7101f10",
+      "0x40",
+      "0x0"
+     ],
+     "len": 64,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7500420",
+      "0x268",
+      "0x2f1508"
+     ],
+     "len": 616,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70fddf0",
+      "0x770",
+      "0xb61b8"
+     ],
+     "len": 1904,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70f9ce8",
+      "0x4000",
+      "0xfd8"
+     ],
+     "len": 16384,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45bd4",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x70ffdd0",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/proc/self/smaps"
+    },
+    {
+     "pc": "0x45d20",
+     "nr": 63,
+     "name": "read",
+     "args": [
+      "0x4",
+      "0x70ffdd0",
+      "0x2000",
+      "0x0"
+     ],
+     "len": 509
+    },
+    {
+     "pc": "0x46254",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x4",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    },
+    {
+     "pc": "0x458d0",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x3",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    }
+   ],
+   "syscall_count": 10,
+   "live_memory_reads": [],
+   "live_memory_read_count": 0,
+   "readable_entries": {
+    "0x3fb00": 1,
+    "0x40034": 1,
+    "0xaeff4": 8,
+    "0x40594": 1,
+    "0x3fc18": 2,
+    "0x40c98": 1,
+    "0x45a00": 1,
+    "0x45970": 4,
+    "0x413a8": 1,
+    "0x40ea0": 1,
+    "0x41788": 1,
+    "0x41530": 1,
+    "0x41af4": 1,
+    "0x415b8": 32,
+    "0x42124": 4,
+    "0x41564": 1,
+    "0x421a0": 1,
+    "0x45ad0": 1,
+    "0xaf070": 8,
+    "0x458c4": 1
+   },
+   "memcmp_calls": [],
+   "memcmp_count": 0,
+   "discrepancy_appends_0x44130": [],
+   "report_ctor_calls": [],
+   "queued_records": [],
+   "invalid_memory_events": [],
+   "extra_libc_calls": {
+    "strnlen": 1,
+    "strcmp": 4,
+    "dlopen": 1,
+    "strncmp": 21
+   },
+   "dlsym_names": [],
+   "dlopen_calls": [
+    [
+     "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+     6
+    ]
+   ],
+   "dlopen_model": "NULL",
+   "sscanf_calls": [
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00000000-00032000 r--p 00000000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00035000-000b8000 r-xp 00031000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "000c8000-00304000 r-xp 000b8000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ]
+   ]
+  },
+  {
+   "case": "text_mapping_anonymous_4kB",
+   "smaps_text_mapping_private_dirty_anonymous_kB": [
+    0,
+    4
+   ],
+   "live_patch_address": null,
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "unmodeled_syscall": null,
+   "protected_transitions": 70,
+   "dl_iterate_phdr_calls": 1,
+   "phdr_callback": "0x40034",
+   "phdr_callback_return": 0,
+   "syscalls": [
+    {
+     "pc": "0x45a40",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x7500000",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45a5c",
+     "nr": 80,
+     "name": "fstat",
+     "args": [
+      "0x3",
+      "0x7101dc8",
+      "0x80000",
+      "0x0"
+     ]
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7101f10",
+      "0x40",
+      "0x0"
+     ],
+     "len": 64,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7500420",
+      "0x268",
+      "0x2f1508"
+     ],
+     "len": 616,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70fddf0",
+      "0x770",
+      "0xb61b8"
+     ],
+     "len": 1904,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70f9ce8",
+      "0x4000",
+      "0xfd8"
+     ],
+     "len": 16384,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45bd4",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x70ffdd0",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/proc/self/smaps"
+    },
+    {
+     "pc": "0x45d20",
+     "nr": 63,
+     "name": "read",
+     "args": [
+      "0x4",
+      "0x70ffdd0",
+      "0x2000",
+      "0x0"
+     ],
+     "len": 509
+    },
+    {
+     "pc": "0x46254",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x4",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    },
+    {
+     "pc": "0x458d0",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x3",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    }
+   ],
+   "syscall_count": 10,
+   "live_memory_reads": [],
+   "live_memory_read_count": 0,
+   "readable_entries": {
+    "0x3fb00": 1,
+    "0x40034": 1,
+    "0xaeff4": 8,
+    "0x40594": 1,
+    "0x3fc18": 2,
+    "0x40c98": 1,
+    "0x45a00": 1,
+    "0x45970": 4,
+    "0x413a8": 1,
+    "0x40ea0": 1,
+    "0x41788": 1,
+    "0x41530": 1,
+    "0x41af4": 1,
+    "0x415b8": 32,
+    "0x42124": 4,
+    "0x41564": 1,
+    "0x421a0": 1,
+    "0x45ad0": 1,
+    "0xaf070": 8,
+    "0x458c4": 1
+   },
+   "memcmp_calls": [],
+   "memcmp_count": 0,
+   "discrepancy_appends_0x44130": [],
+   "report_ctor_calls": [],
+   "queued_records": [],
+   "invalid_memory_events": [],
+   "extra_libc_calls": {
+    "strnlen": 1,
+    "strcmp": 4,
+    "dlopen": 1,
+    "strncmp": 21
+   },
+   "dlsym_names": [],
+   "dlopen_calls": [
+    [
+     "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+     6
+    ]
+   ],
+   "dlopen_model": "NULL",
+   "sscanf_calls": [
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00000000-00032000 r--p 00000000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00035000-000b8000 r-xp 00031000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 4 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "000c8000-00304000 r-xp 000b8000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ]
+   ]
+  },
+  {
+   "case": "text_mapping_dirty_and_anon_4kB_live_byte_0x80000_xor1",
+   "smaps_text_mapping_private_dirty_anonymous_kB": [
+    4,
+    4
+   ],
+   "live_patch_address": "0x80000",
+   "stop_pc": "0x7400000",
+   "error": null,
+   "stop_info": {},
+   "unmodeled_syscall": null,
+   "protected_transitions": 70,
+   "dl_iterate_phdr_calls": 1,
+   "phdr_callback": "0x40034",
+   "phdr_callback_return": 0,
+   "syscalls": [
+    {
+     "pc": "0x45a40",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x7500000",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45a5c",
+     "nr": 80,
+     "name": "fstat",
+     "args": [
+      "0x3",
+      "0x7101dc8",
+      "0x80000",
+      "0x0"
+     ]
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7101f10",
+      "0x40",
+      "0x0"
+     ],
+     "len": 64,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x7500420",
+      "0x268",
+      "0x2f1508"
+     ],
+     "len": 616,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70fddf0",
+      "0x770",
+      "0xb61b8"
+     ],
+     "len": 1904,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x459d8",
+     "nr": 67,
+     "name": "pread64",
+     "args": [
+      "0x3",
+      "0x70f9ce8",
+      "0x4000",
+      "0xfd8"
+     ],
+     "len": 16384,
+     "path": "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so"
+    },
+    {
+     "pc": "0x45bd4",
+     "nr": 56,
+     "name": "openat",
+     "args": [
+      "0xffffffffffffff9c",
+      "0x70ffdd0",
+      "0x80000",
+      "0x0"
+     ],
+     "path": "/proc/self/smaps"
+    },
+    {
+     "pc": "0x45d20",
+     "nr": 63,
+     "name": "read",
+     "args": [
+      "0x4",
+      "0x70ffdd0",
+      "0x2000",
+      "0x0"
+     ],
+     "len": 509
+    },
+    {
+     "pc": "0x46254",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x4",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    },
+    {
+     "pc": "0x458d0",
+     "nr": 57,
+     "name": "close",
+     "args": [
+      "0x3",
+      "0x0",
+      "0xb",
+      "0x70ffbb8"
+     ]
+    }
+   ],
+   "syscall_count": 10,
+   "live_memory_reads": [],
+   "live_memory_read_count": 0,
+   "readable_entries": {
+    "0x3fb00": 1,
+    "0x40034": 1,
+    "0xaeff4": 8,
+    "0x40594": 1,
+    "0x3fc18": 2,
+    "0x40c98": 1,
+    "0x45a00": 1,
+    "0x45970": 4,
+    "0x413a8": 1,
+    "0x40ea0": 1,
+    "0x41788": 1,
+    "0x41530": 1,
+    "0x41af4": 1,
+    "0x415b8": 32,
+    "0x42124": 4,
+    "0x41564": 1,
+    "0x421a0": 1,
+    "0x45ad0": 1,
+    "0xaf070": 8,
+    "0x458c4": 1
+   },
+   "memcmp_calls": [],
+   "memcmp_count": 0,
+   "discrepancy_appends_0x44130": [],
+   "report_ctor_calls": [],
+   "queued_records": [],
+   "invalid_memory_events": [],
+   "extra_libc_calls": {
+    "strnlen": 1,
+    "strcmp": 4,
+    "dlopen": 1,
+    "strncmp": 21
+   },
+   "dlsym_names": [],
+   "dlopen_calls": [
+    [
+     "/data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/libeac.so",
+     6
+    ]
+   ],
+   "dlopen_model": "NULL",
+   "sscanf_calls": [
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00000000-00032000 r--p 00000000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "00035000-000b8000 r-xp 00031000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 4 kB"
+    ],
+    [
+     "%lx-%lx %7s %lx %x:%x %lu",
+     "000c8000-00304000 r-xp 000b8000 fd:00 1234 /data/app/~~synthetic/com.epicgames.fortnite/lib/arm64/li"
+    ],
+    [
+     "%llu",
+     " 0 kB"
+    ]
+   ]
+  }
+ ]
+}

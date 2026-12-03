@@ -1,0 +1,1476 @@
+[
+ {
+  "save_site": "0xc838c",
+  "entry_thunk": "0x35700",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xf5dfd049e1fdb4b1",
+  "entry_handler": "0x19a554",
+  "stubs": [
+   {
+    "stub": "0x72980",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc899c",
+  "entry_thunk": "0x35c7c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xc492ff9d467921b3",
+  "entry_handler": "0x1b33e0",
+  "stubs": [
+   {
+    "stub": "0x4e7e4",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc8f44",
+  "entry_thunk": "0x363d8",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x46f3816c48ea13d",
+  "entry_handler": "0x3b2f4",
+  "stubs": [
+   {
+    "stub": "0x5f3dc",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ad0",
+     "0xb9ba0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc90b4",
+  "entry_thunk": "0x36518",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xff2b581900fc9189",
+  "entry_handler": "0x2acfac",
+  "stubs": [
+   {
+    "stub": "0x607ac",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9af8",
+     "0xb9bc8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc91f4",
+  "entry_thunk": "0x36abc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x5d88cfc62dbe3f79",
+  "entry_handler": "0x1ccc70",
+  "stubs": [
+   {
+    "stub": "0x35de0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": "EOS_AntiCheatClient_GetInterface",
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc92b8",
+  "entry_thunk": "0x3ac08",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x8793fbce4f29a54d",
+  "entry_handler": "0x154fc4",
+  "stubs": [
+   {
+    "stub": "0x5ea28",
+    "bl_callers": [
+     "0x4c194"
+    ],
+    "b_jumps": [
+     "0x60d8c"
+    ],
+    "data_ptrs": [
+     "0xb9aa8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc95a8",
+  "entry_thunk": "0x3bd38",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x1d6b9f22620146c7",
+  "entry_handler": "0x27f958",
+  "stubs": [
+   {
+    "stub": "0x60158",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ab0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc9608",
+  "entry_thunk": "0x3d14c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x3c7153e9c99b2683",
+  "entry_handler": "0x7ecec",
+  "stubs": [
+   {
+    "stub": "0x4dec8",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xc9cd8",
+  "entry_thunk": "0x4b200",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x460a4fe8ae4896f7",
+  "entry_handler": "0x1d14ac",
+  "stubs": [
+   {
+    "stub": "0x4f2dc",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xca134",
+  "entry_thunk": "0x3bd80",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x5bab0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9a48"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xca390",
+  "entry_thunk": "0x4d7cc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x9848067847ff1fb3",
+  "entry_handler": "0x1ce788",
+  "stubs": [
+   {
+    "stub": "0x4f1f0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xca88c",
+  "entry_thunk": "0x4dfac",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xc8092253f515870b",
+  "entry_handler": "0x12775c",
+  "stubs": [
+   {
+    "stub": "0x5fcc8",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ae0",
+     "0xb9bb0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcad98",
+  "entry_thunk": "0x4f2e8",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x94bbcc3579539e5b",
+  "entry_handler": "0x27ca80",
+  "stubs": [
+   {
+    "stub": "0x4af58",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcaf44",
+  "entry_thunk": "0x4f39c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x7e51b29ed2c11207",
+  "entry_handler": "0x28a8dc",
+  "stubs": [
+   {
+    "stub": "0x74158",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xba2b0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcb9e4",
+  "entry_thunk": "0x5219c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x4383e8dae5d9f4df",
+  "entry_handler": "0x264200",
+  "stubs": [
+   {
+    "stub": "0x60d90",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9b80"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcd058",
+  "entry_thunk": "0x5fdb0",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x3229124dc185d697",
+  "entry_handler": "0x158d94",
+  "stubs": [
+   {
+    "stub": "0x52868",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcd708",
+  "entry_thunk": "0x60248",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x9b3eacd6a9077d3b",
+  "entry_handler": "0x1324ac",
+  "stubs": [
+   {
+    "stub": "0x4b57c",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcdbec",
+  "entry_thunk": "0x60bd0",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xf3709c351c6a5a21",
+  "entry_handler": "0x1ccc8c",
+  "stubs": [
+   {
+    "stub": "0x4ccf8",
+    "bl_callers": [
+     "0x4cbf0"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcdca4",
+  "entry_thunk": "0x60c84",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x463355f518a01179",
+  "entry_handler": "0x246084",
+  "stubs": [
+   {
+    "stub": "0x52028",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcdcf8",
+  "entry_thunk": "0x60de4",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xb8ae0e2927315659",
+  "entry_handler": "0x20309c",
+  "stubs": [
+   {
+    "stub": "0x499f0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcdf34",
+  "entry_thunk": "0x61014",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x60474",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9af0",
+     "0xb9bc0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xce1d8",
+  "entry_thunk": "0x61260",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x87aba44880f5b77b",
+  "entry_handler": "0x4dc38",
+  "stubs": [
+   {
+    "stub": "0x5fb74",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ad8",
+     "0xb9ba8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xceb4c",
+  "entry_thunk": "0x7272c",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x7e248",
+    "bl_callers": [
+     "0x53388",
+     "0x7e86c",
+     "0x7f538"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcec1c",
+  "entry_thunk": "0x72798",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x51240",
+    "bl_callers": [
+     "0x51200"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcef90",
+  "entry_thunk": "0x7560c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xfd6cba62df3b931d",
+  "entry_handler": "0x1912e0",
+  "stubs": [
+   {
+    "stub": "0x4f524",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcf5cc",
+  "entry_thunk": "0x7e338",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x4a948af1b7617c29",
+  "entry_handler": "0x73530",
+  "stubs": [
+   {
+    "stub": "0x75bd8",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xba2b8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcf880",
+  "entry_thunk": "0x7e680",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x3d334",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcfb04",
+  "entry_thunk": "0x1c3680",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x9f8bfc8c284f819d",
+  "entry_handler": "0x2ff3d0",
+  "stubs": [
+   {
+    "stub": "0x515d8",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xcffb8",
+  "entry_thunk": "0x1cb70c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x359346c6570503e5",
+  "entry_handler": "0xdd25c",
+  "stubs": [
+   {
+    "stub": "0x3b2e8",
+    "bl_callers": [
+     "0x3bdb0"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd03cc",
+  "entry_thunk": "0x1cd6e4",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xed5af3c9c919a787",
+  "entry_handler": "0x251064",
+  "stubs": [
+   {
+    "stub": "0x73524",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd0a50",
+  "entry_thunk": "0x1db284",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xb1d63cf7e8a670b7",
+  "entry_handler": "0x1d2758",
+  "stubs": [
+   {
+    "stub": "0x61f0c",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9be0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd105c",
+  "entry_thunk": "0x1ebb6c",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x53744",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd1668",
+  "entry_thunk": "0x1f5838",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x64994",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9eb0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd1a94",
+  "entry_thunk": "0x203610",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xe86718dccacd30a7",
+  "entry_handler": "0x2ea1f4",
+  "stubs": [
+   {
+    "stub": "0x5ebd0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ac0"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd1adc",
+  "entry_thunk": "0x203680",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x97a239bc923fd689",
+  "entry_handler": "0x228850",
+  "stubs": [
+   {
+    "stub": "0x37b08",
+    "bl_callers": [
+     "0x37e64"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd1b14",
+  "entry_thunk": "0x204438",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xc6139b28bf6802c9",
+  "entry_handler": "0x22cd84",
+  "stubs": [
+   {
+    "stub": "0x72720",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd2900",
+  "entry_thunk": "0x2261fc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x9da305ddbc673269",
+  "entry_handler": "0x23f2a4",
+  "stubs": [
+   {
+    "stub": "0x610d0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9b90"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd2cec",
+  "entry_thunk": "0x22ccd0",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x1959f305b70eb9c3",
+  "entry_handler": "0x3f3c8",
+  "stubs": [
+   {
+    "stub": "0x4dc2c",
+    "bl_callers": [
+     "0x4dbd4"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd3410",
+  "entry_thunk": "0x239100",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xdaadbaf30776fc87",
+  "entry_handler": "0x266344",
+  "stubs": [
+   {
+    "stub": "0x36134",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd3668",
+  "entry_thunk": "0x2391d8",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xe89aa5cbdb8c689b",
+  "entry_handler": "0x296e94",
+  "stubs": [
+   {
+    "stub": "0x614ec",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9b98"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd39dc",
+  "entry_thunk": "0x246bbc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x81450f1839e5248b",
+  "entry_handler": "0x283fa0",
+  "stubs": [
+   {
+    "stub": "0x38a70",
+    "bl_callers": [
+     "0x3ad88"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd3b60",
+  "entry_thunk": "0x2478d8",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x7dd50",
+    "bl_callers": [
+     "0x5336c",
+     "0x7e854",
+     "0x7f520"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd3c60",
+  "entry_thunk": "0x24a2d4",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x572544e30848281b",
+  "entry_handler": "0x13a528",
+  "stubs": [
+   {
+    "stub": "0x4f5fc",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd41e8",
+  "entry_thunk": "0x255d38",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xd6830f62999c9469",
+  "entry_handler": "0x12a184",
+  "stubs": [
+   {
+    "stub": "0x4d79c",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd42b0",
+  "entry_thunk": "0x256198",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x4dff8",
+    "bl_callers": [
+     "0x4cce8"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd4c0c",
+  "entry_thunk": "0x2651bc",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x51460",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd4c74",
+  "entry_thunk": "0x266198",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x64cb8",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9f30"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd50a0",
+  "entry_thunk": "0x27c9f0",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x7ece0",
+    "bl_callers": [
+     "0x7dbe8",
+     "0x7f490"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd566c",
+  "entry_thunk": "0x2862d0",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x53848",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd57ac",
+  "entry_thunk": "0x287db8",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xf548ea0ae909186b",
+  "entry_handler": "0x4f1fc",
+  "stubs": [
+   {
+    "stub": "0x36b3c",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9198"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd5850",
+  "entry_thunk": "0x2893d0",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x63bc08051da58aa1",
+  "entry_handler": "0x2e1f0c",
+  "stubs": [
+   {
+    "stub": "0x4f6bc",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd5a18",
+  "entry_thunk": "0x28bdfc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xec2795edc22946f5",
+  "entry_handler": "0x3a57c",
+  "stubs": [
+   {
+    "stub": "0x5f054",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ac8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd5cd8",
+  "entry_thunk": "0x294fa0",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xa54c4a34e181060f",
+  "entry_handler": "0x1451a4",
+  "stubs": [
+   {
+    "stub": "0x4e2cc",
+    "bl_callers": [
+     "0x4b4e4"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd60f0",
+  "entry_thunk": "0x29c4f8",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xf9d14c498767ea13",
+  "entry_handler": "0x2c4d10",
+  "stubs": [
+   {
+    "stub": "0x3d754",
+    "bl_callers": [
+     "0x3fb08"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd659c",
+  "entry_thunk": "0x2acf88",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xc5bda4ecb52ec121",
+  "entry_handler": "0x2bd6d0",
+  "stubs": [
+   {
+    "stub": "0x517d0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd65bc",
+  "entry_thunk": "0x2add68",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x68df3e0a9ebaba53",
+  "entry_handler": "0x1804b4",
+  "stubs": [
+   {
+    "stub": "0x355b0",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": "JNI_OnLoad",
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd72a4",
+  "entry_thunk": "0x2c59d4",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xa8376b52cf611eb3",
+  "entry_handler": "0x154630",
+  "stubs": [
+   {
+    "stub": "0x61780",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9bd8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd78cc",
+  "entry_thunk": "0x2d382c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x1f5fd05b0a252d91",
+  "entry_handler": "0x11ac34",
+  "stubs": [
+   {
+    "stub": "0x5f264",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd78e0",
+  "entry_thunk": "0x2d3850",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xbad3769341aba6a9",
+  "entry_handler": "0x162a00",
+  "stubs": [
+   {
+    "stub": "0x5fee4",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [
+     "0xb9ae8",
+     "0xb9bb8"
+    ],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd7a94",
+  "entry_thunk": "0x2d4eb8",
+  "entry_thunk_kind": "other",
+  "entry_state": null,
+  "entry_handler": null,
+  "stubs": [
+   {
+    "stub": "0x7e554",
+    "bl_callers": [
+     "0x533a0",
+     "0x7e880"
+    ],
+    "b_jumps": [
+     "0x7f55c"
+    ],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd7cfc",
+  "entry_thunk": "0x2ddfbc",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x4459338b33854d61",
+  "entry_handler": "0x1d8e68",
+  "stubs": [
+   {
+    "stub": "0x3c324",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd8330",
+  "entry_thunk": "0x2f0620",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0x15b2573ebfd0dfc9",
+  "entry_handler": "0x16b89c",
+  "stubs": [
+   {
+    "stub": "0x5e8c0",
+    "bl_callers": [
+     "0x5e89c"
+    ],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ },
+ {
+  "save_site": "0xd8414",
+  "entry_thunk": "0x2f3d7c",
+  "entry_thunk_kind": "thunk",
+  "entry_state": "0xb31e50be4d57d617",
+  "entry_handler": "0x2f9554",
+  "stubs": [
+   {
+    "stub": "0x36548",
+    "bl_callers": [],
+    "b_jumps": [],
+    "data_ptrs": [],
+    "export": null,
+    "init_fini": null,
+    "fde": false
+   }
+  ],
+  "site_direct_refs": {
+   "data_ptrs": [],
+   "bl_callers": []
+  }
+ }
+]

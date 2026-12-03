@@ -2,6 +2,11 @@
 
 Fortnite Android 43.11 ARM64 `libeac.so`, SHA-256 `a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191`; IDA base zero. This report revises [the computed-state cycle note](libeac-jni-control-cycle.md). The "cycle" at `0x1DEA88` is a **counted loop that terminates naturally**, and its result selects the next protected handler.
 
+> **Integration notes (2026-12-03).**
+> * The loop belongs to the protected function `sub_36134`, and `0x295090` to `sub_36548`; `JNI_OnLoad` calls both ([function map](libeac-vm-architecture.md)).
+> * The algorithm, the reference constants and coverage of the protected segment are in [the checksum algorithm report](libeac-checksum-algorithm.md).
+> * Section 6 is superseded by [the fixed model](libeac-model-jni-onload.md).
+
 Evidence levels below:
 **[static]** IDA/ELF bytes; **[z3]** local bit-vector proof over the Hex-Rays chain; **[machine]** unmodified handler bytes executed in Unicorn from a captured frame; **[synthetic]** full `JNI_OnLoad` replay under the artificial JNI/libc/clock model. None of this is Android runtime evidence.
 
@@ -40,7 +45,7 @@ The earlier "891 repetitions" was therefore just the transition limit cutting th
 
 ## 3. What the loop reads
 
-Per iteration, four 8-byte loads (`0x1DED78`, `0x1DF400`, `0x1DF9C0`, `0x1DFF68`) walk a pointer decoded from `ctx+0x1C0` (`0x8ED089C818728915 · ctx[56]`, first value `0x35550`) in steps of 32 **[machine]**. Over the whole loop they cover `[0x35550, 0xB7FF0)`: `.text`, `.plt` and the padding after it. The other changing slots `0xE0`, `0x148`, `0x2C0` and `0x2D0` are accumulators. The protected handler segment `[0xC8000, 0x304000)` is **not** in this range.
+Per iteration, four 8-byte loads (`0x1DED78`, `0x1DF400`, `0x1DF9C0`, `0x1DFF68`) walk a pointer decoded from `ctx+0x1C0` (`0x8ED089C818728915 · ctx[56]`, first value `0x35550`) in steps of 32 **[machine]**. Over the whole loop they cover `[0x35550, 0xB7FF0)`: `.text`, `.plt` and the padding after it. The other changing slots `0xE0`, `0x148`, `0x2C0` and `0x2D0` are accumulators. The protected handler segment `[0xC8000, 0x304000)` is not read by this loop. However, the following `0x266344` calls the native twin `0x36BD8` over `[0xC8000, 0x304000)` with the same constant, so the protected segment is also checksummed ([algorithm](libeac-checksum-algorithm.md)).
 
 Handler `0x295090`, reached later on the natural path, is a second pass of the same shape. It has the same six changing slots and reads `[0x35550, 0xB7FF0)` in 16,725 iterations, but uses a different counter encoding. It leaves to `0xD18B4` with state `0xD41083EFDA4E26FB` **[machine]**.
 
@@ -59,7 +64,7 @@ Eleven entry slots differ. Putting the forced value of **either** `ctx+0x2C0` **
 
 ## 5. One-byte image probes
 
-These are unpatched handler code with a single byte XOR `0x01` in Unicorn's mapped image (`work/trace_jni_text_checksum_probe.py`) **[synthetic]**:
+These are unpatched handler code with one byte of the mapped image replaced by its original value XOR `0x01`. The first version of the script took the original from file offset = vaddr, which is wrong for this segment. All the bytes still changed, and a rerun with the corrected script gives the same results (`work/trace_jni_text_checksum_probe.py`) **[synthetic]**:
 
 | Changed byte | Location | Dispatch / end |
 | --- | --- | --- |
@@ -72,10 +77,9 @@ These are unpatched handler code with a single byte XOR `0x01` in Unicorn's mapp
 In this model, the `0x1DEA88` loop therefore behaves as a checksum of the first RX segment. A mismatch, from a changed byte or from a truncated pass as in the forced experiment, leads to the `exit_group(0xEAC)` route. The `exit_group` seen in the forced experiment is explained by the truncated checksum, not by `0x266344` itself.
 
 Not established here:
-* where the expected value comes from;
-* the checksum algorithm in closed form;
+* the expected value and the algorithm (later resolved in [the algorithm report](libeac-checksum-algorithm.md): a 4-lane multiplicative mix with `K = 0xC7A70E11B1D5A9F7`, reference `.rodata 0x12978`);
 * whether the Android loader's in-memory bytes for this range equal the file bytes (no relocation targets `.text`/`.plt`, but this was not checked on a device);
-* whether the second pass `0x295090` has the same consequence;
+* the consequence of the second pass `0x295090` (later: dispatch `0x1F9094` against `.rodata 0x129D8`; on mismatch the same start of the memset route);
 * what Android or the server does.
 
 ## 6. Natural path after the checksums
@@ -86,9 +90,13 @@ The unpatched replay with a 40,000-transition limit ([trace](libeac-jni-natural-
 2. `0x266344`, `0x124120`, `0x15E750`, `0x27DB90`, `0x2F9554`, `0x1CD708`, `0x27771C`;
 3. the second pass `0x295090`, 16,726 entries, exiting at transition 33,567;
 4. about 63 further handlers, including an 11-iteration `0x20D8A8` self-loop and several exits whose next state is a PLT address (`0xB4A60`, `0xB4A70`);
-5. the stop at PC `0` after 33,631 transitions. The last basic blocks are `0x371E4 → 0x52828 → 0x52834 → 0`. That transfer is not a static successor of `0x371E4`, and `0x52828` (`mov x19,x0`) looks like a C++ landing pad. This points to a limitation of the libc/unwinder stubs and was not investigated further.
+5. the stop at PC `0` after 33,631 transitions.
 
-No `exit_group` occurred. `JNI_OnLoad` did not return in the model.
+No `exit_group` occurred.
+
+**Correction:** my original explanation of the PC-`0` stop was wrong. I read the disassembly at file offset instead of vaddr (in segment 2 the offset is vaddr − `0x4000`), so `0x52828` is not a landing pad. The actual cause is that the model did not apply the 2,130 `R_AARCH64_RELATIVE` relocations. A virtual call on `cHardwareIdReporter` (vtable `0xB93E0`) went through a zero slot.
+
+With relocations and generic import stubs ([the fixed model](libeac-model-jni-onload.md)), synthetic `JNI_OnLoad` returns `0x10006` after 33,757 transitions.
 
 ## Reproduction
 

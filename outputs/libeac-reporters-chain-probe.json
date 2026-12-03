@@ -1,0 +1,108 @@
+{
+ "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+ "scope": "synthetic chained run: root reporter (artificial zygisk bridge property) then second readable entry with zero-filled artificial object at 0x7A00000",
+ "runs": [
+  {
+   "second_stage": "hydra_prepare_task_0x4dff8",
+   "stage_reached": 2,
+   "stop_pc": "0x7400008",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions_total": 156,
+   "queue_len_after_reporter": 1,
+   "queue_len_end": 1,
+   "readable_entries_stage1": {
+    "0x6b100": 1,
+    "0x6b120": 1
+   },
+   "object_offsets_touched": [
+    "0x13cc"
+   ],
+   "queue_accesses_stage1": [],
+   "invalid_memory_events": [
+    {
+     "pc": "0x12d598",
+     "access": 19,
+     "address": "0xf9000008910d0124",
+     "size": 4,
+     "post_call": false
+    },
+    {
+     "pc": "0x3bfa8",
+     "access": 19,
+     "address": "0x10102464c4597",
+     "size": 1,
+     "post_call": false
+    },
+    {
+     "pc": "0x3bf8c",
+     "access": 19,
+     "address": "0x100b7001b",
+     "size": 1,
+     "post_call": false
+    }
+   ]
+  },
+  {
+   "second_stage": "hydra_timeout_flush_0x4ccf8",
+   "stage_reached": 2,
+   "stop_pc": "0x7400008",
+   "error": null,
+   "stop_info": {},
+   "protected_transitions_total": 166,
+   "queue_len_after_reporter": 1,
+   "queue_len_end": 1,
+   "readable_entries_stage1": {
+    "0x51928": 1,
+    "0x6b0dc": 1,
+    "0x51998": 1,
+    "0x4c100": 1,
+    "0x4dec0": 1,
+    "0x4c7f8": 1,
+    "0x4c460": 1,
+    "0x5199c": 1,
+    "0x6b0fc": 1
+   },
+   "object_offsets_touched": [
+    "0x13cc"
+   ],
+   "queue_accesses_stage1": [
+    [
+     "r",
+     "0x1ccfd4",
+     "0xc2a30",
+     8
+    ],
+    [
+     "r",
+     "0x1ccfd4",
+     "0xc2a38",
+     8
+    ]
+   ],
+   "invalid_memory_events": [
+    {
+     "pc": "0x12d598",
+     "access": 19,
+     "address": "0xf9000008910d0124",
+     "size": 4,
+     "post_call": false
+    },
+    {
+     "pc": "0x3bfa8",
+     "access": 19,
+     "address": "0x10102464c4597",
+     "size": 1,
+     "post_call": false
+    },
+    {
+     "pc": "0x3bf8c",
+     "access": 19,
+     "address": "0x100b7001b",
+     "size": 1,
+     "post_call": false
+    }
+   ]
+  }
+ ]
+}

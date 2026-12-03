@@ -1,0 +1,60 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "evidence": "counter/pointer encodings: static (Hex-Rays 0x295090); lane update and slot encodings: machine replay (Unicorn free run from synthetic loop2 entry frame)",
+  "k2_slot": "0x80",
+  "k2": "0xb670de75b11d669",
+  "native_twin": "0x36C9C uses the same K2 = 0x0B670DE75B11D669 (MOVZ/MOVK at 0x36CA4..0x36CB8)",
+  "counter": {
+    "decode": "inv(0x1e103bc385f2d651)*ctx[0]",
+    "start": "0x82ab0",
+    "exit_encoding": "0xd040c369d19452e9"
+  },
+  "pointer": {
+    "decode": "0xe6f54697702a8b8d*ctx[0x1C0]",
+    "start": "0x35550"
+  },
+  "seeds": {
+    "0x2d0": "0xd9b58caed613b5b2",
+    "0x2c0": "0x26dd358a8a9b465a",
+    "0x148": "0xed4f9aa2563f3edf",
+    "0xe0": "0x2d031ac51f452c73"
+  },
+  "seed_slots": {
+    "0x2d0": "0x110",
+    "0x2c0": "0x118",
+    "0x148": "0x238",
+    "0xe0": "0x240"
+  },
+  "slot_loop_encodings": {
+    "0x2d0": "0x11c4f8d99ce17523",
+    "0x2c0": "0x683492a338a875c3",
+    "0x148": "0x8bbaf2c60832d009",
+    "0xe0": "0xacda6b69ae0df3ff"
+  },
+  "final_plain_accumulators": {
+    "0x2d0": "0x4082496e092ba699",
+    "0x2c0": "0x6302c2cea3293286",
+    "0x148": "0x5d3d78381301f47",
+    "0xe0": "0x3f9a06000d4a7335"
+  },
+  "slot_exit_encodings_solved": {
+    "0x2d0": "0xcb57f1d4a76ccccf",
+    "0x2c0": "0x53ffb47634604df9",
+    "0x148": "0xd36fea674631ed61",
+    "0xe0": "0x58d8f54c34b0ec07"
+  },
+  "last_stripe_end": "0xb7ff0",
+  "checks": {
+    "entry_1": true,
+    "entry_100": true,
+    "entry_1000": true,
+    "exit_0x2C0_hexrays_constant": true,
+    "exit_0x2D0_hexrays_constant": true,
+    "entries": [
+      16725,
+      16725
+    ],
+    "counter_exit_encoding": true,
+    "counter_loop_encoding_after_1": true
+  }
+}

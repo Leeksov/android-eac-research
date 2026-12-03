@@ -1,0 +1,195 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1c36c8",
+  "scope": "automatic whole-function typed symbolic execution of Hex-Rays pseudocode (proofs-B); relational sub-terms not fixed by the literal state abstracted to free Booleans; Z3 all-SAT to UNSAT over all free context symbols; side effects and runtime reachability not proven",
+  "assumptions": [
+    "Hex-Rays pseudocode (work/ida_decompile_*/<h>_<h>.c) faithfully represents the instructions from the handler start to the terminal BR",
+    "ctx = x20; ctx+0x8 = -0xB62 (image delta), ctx+0x310 = literal input state; every other ctx slot, register and memory word is unconstrained",
+    "stores through pointers that are not provably ctx-relative do not alias ctx slots (counted as unknown_stores)",
+    "relational sub-expressions not decided by the literal state are replaced by free Booleans; the set is conservative (Boolean combinations are not shown reachable)"
+  ],
+  "cases": {
+    "0x6c0e043ca0b6a447": {
+      "remaining_boolean_selectors": [
+        "B_45",
+        "B_46",
+        "B_47",
+        "B_48"
+      ],
+      "boolean_selector_conditions": {
+        "B_45": "(let ((a!1 (bvmul #xc421e566bde8b249\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 59) ctx_2b8)\n                          (bvnot ((_ extract 58",
+        "B_46": "(let ((a!1 (bvmul #xddf3af2965e598c7\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60",
+        "B_47": "(let ((a!1 (bvmul #xc421e566bde8b249\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 59) ctx_2b8)\n                          (bvnot ((_ extract 58",
+        "B_48": "(let ((a!1 (bvmul #xc421e566bde8b249\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 59) ctx_2b8)\n                          (bvnot ((_ extract 58"
+      },
+      "transitions": [
+        {
+          "next_state": "0x75a30",
+          "target": "0xc25c0"
+        },
+        {
+          "next_state": "0x75a30",
+          "target": "0xc8b20"
+        },
+        {
+          "next_state": "0x75a30",
+          "target": "0xcf080"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x75a30",
+          "target": "0xc8b20"
+        },
+        {
+          "next_state": "0x75a30",
+          "target": "0xc8b20"
+        }
+      ],
+      "extra_unicorn_seeds": [
+        {
+          "seed": 6,
+          "next_state": "0x75a30",
+          "target": "0xc8b20",
+          "error": null
+        },
+        {
+          "seed": 7,
+          "next_state": "0x75a30",
+          "target": "0xc8b20",
+          "error": null
+        },
+        {
+          "seed": 8,
+          "next_state": "0x75a30",
+          "target": "0xc8b20",
+          "error": null
+        },
+        {
+          "seed": 9,
+          "next_state": "0x75a30",
+          "target": "0xc8b20",
+          "error": null
+        }
+      ],
+      "exact_replay": {
+        "ground_equal": 10,
+        "non_ground": 0,
+        "mismatch": []
+      },
+      "char_signedness_sensitive": false,
+      "ctx_slots_written": [
+        "0x0",
+        "0x110",
+        "0x118",
+        "0x120",
+        "0x148",
+        "0x1c0",
+        "0x1d8",
+        "0x238",
+        "0x240",
+        "0x248",
+        "0x250",
+        "0x2a8",
+        "0x2b8",
+        "0x2c0",
+        "0x2d0",
+        "0x310",
+        "0x40",
+        "0xa8",
+        "0xe0"
+      ],
+      "unknown_stores": 1,
+      "unknown_loads": 2,
+      "ctx_havoc": false
+    },
+    "0x3b6041411b8ca6ff": {
+      "remaining_boolean_selectors": [
+        "B_45",
+        "B_46",
+        "B_48"
+      ],
+      "boolean_selector_conditions": {
+        "B_45": "(let ((a!1 (bvmul #xc421e566bde8b249\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 59) ctx_2b8)\n                          (bvnot ((_ extract 58",
+        "B_46": "(let ((a!1 (bvmul #xddf3af2965e598c7\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 61) ctx_2b8)\n                          (bvnot ((_ extract 60",
+        "B_48": "(let ((a!1 (bvmul #xc421e566bde8b249\n                  (concat (bvnot ((_ extract 63 62) ctx_2b8))\n                          ((_ extract 61 59) ctx_2b8)\n                          (bvnot ((_ extract 58"
+      },
+      "transitions": [
+        {
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48"
+        },
+        {
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xd33a8"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48"
+        },
+        {
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48"
+        }
+      ],
+      "extra_unicorn_seeds": [
+        {
+          "seed": 6,
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48",
+          "error": null
+        },
+        {
+          "seed": 7,
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48",
+          "error": null
+        },
+        {
+          "seed": 8,
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48",
+          "error": null
+        },
+        {
+          "seed": 9,
+          "next_state": "0xafa928c3477fb7ef",
+          "target": "0xcce48",
+          "error": null
+        }
+      ],
+      "exact_replay": {
+        "ground_equal": 10,
+        "non_ground": 0,
+        "mismatch": []
+      },
+      "char_signedness_sensitive": false,
+      "ctx_slots_written": [
+        "0x0",
+        "0x110",
+        "0x118",
+        "0x120",
+        "0x148",
+        "0x1c0",
+        "0x1d8",
+        "0x238",
+        "0x240",
+        "0x248",
+        "0x250",
+        "0x2a8",
+        "0x2b8",
+        "0x2c0",
+        "0x2d0",
+        "0x310",
+        "0x40",
+        "0xa8",
+        "0xe0"
+      ],
+      "unknown_stores": 1,
+      "unknown_loads": 2,
+      "ctx_havoc": false
+    }
+  }
+}

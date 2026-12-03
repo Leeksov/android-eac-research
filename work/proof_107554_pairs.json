@@ -1,0 +1,40 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x107554",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0xe77bfffa14dfc0a3": {
+      "remaining_boolean_selectors": [
+        "atom3",
+        "atom4",
+        "atom57"
+      ],
+      "selector_sites": {
+        "atom3": "== @ 0x107820",
+        "atom4": "== @ 0x107820",
+        "atom57": "== @ 0x1083b8"
+      },
+      "transitions": [
+        {
+          "next_state": "0xbb1f1be4eba937cf",
+          "target": "0xcfd50"
+        },
+        {
+          "next_state": "0xdb84cab8e53471e5",
+          "target": "0xcb5fc"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xdb84cab8e53471e5",
+          "target": "0xcb5fc"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    }
+  }
+}

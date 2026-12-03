@@ -1,0 +1,53 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x2225f8",
+  "site": "0x224b98",
+  "entry_state": "0x2ef4bccb21a6c373",
+  "seeds": 300,
+  "scope": "unmodified handler bytes in Unicorn from synthetic contexts; not Android runtime evidence",
+  "mismatches": [],
+  "observed": [
+    {
+      "mode": "random",
+      "next_state": "0x41b927cf83a89f2b",
+      "target": "0xcb14c",
+      "v664": 0,
+      "runs": 164
+    },
+    {
+      "mode": "random",
+      "next_state": "0x9b4ec8794dd15d0b",
+      "target": "0xd8710",
+      "v664": 0,
+      "runs": 136
+    },
+    {
+      "mode": "v166_one_via_v660",
+      "next_state": "0x41b927cf83a89f2b",
+      "target": "0xcb14c",
+      "v664": 0,
+      "runs": 300
+    },
+    {
+      "mode": "v166_random_ctx90",
+      "next_state": "0x9b4ec8794dd15d0b",
+      "target": "0xd8710",
+      "v664": 0,
+      "runs": 300
+    },
+    {
+      "mode": "v166_zero_via_ctx90",
+      "next_state": "0x9475de17f68762c1",
+      "target": "0xd1038",
+      "v664": 1,
+      "runs": 300
+    },
+    {
+      "mode": "v166_zero_via_v660",
+      "next_state": "0x9475de17f68762c1",
+      "target": "0xd1038",
+      "v664": 1,
+      "runs": 300
+    }
+  ]
+}

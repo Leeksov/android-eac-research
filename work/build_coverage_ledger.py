@@ -74,8 +74,26 @@ PROVEN = {
     "0x1b33e0": "libeac-handler-1b33e0-pairs.md",
 }
 TARGET_ONLY = {"0x1804b4", "0x169e34", "0x2c397c", "0x24e338", "0x12d450", "0x133158", "0x16ced4", "0x2f87ec", "0x201320", "0x1c13ac", "0xeeba8"}
-PAIRED = set(PROVEN) - TARGET_ONLY
 PARTIAL_PAIRED_INPUTS = {"0x24e338": 1, "0x201320": 1, "0x1c13ac": 1, "0xeeba8": 2}
+# Batch proofs from the symbolic Hex-Rays executors (proofsA: < 0x1A0000, proofsB: >= 0x1A0000).
+MANUAL_PROVEN = len(PROVEN)
+_batch_a = json.loads((OUTPUTS / "libeac-proofsA-summary.json").read_text())["new_handlers"]
+for _start, _row in _batch_a.items():
+    assert _start not in PROVEN, _start
+    PROVEN[_start] = next(Path(f).name for f in _row["files"] if f.endswith(".md"))
+    if _row["verdict"] != "pairs":
+        TARGET_ONLY.add(_start)
+    if _row["verdict"] == "mixed":
+        PARTIAL_PAIRED_INPUTS[_start] = _row["paired_inputs"]
+for _row in json.loads((OUTPUTS / "libeac-proofsB-triage.json").read_text())["emitted"]:
+    _start = _row["handler"]
+    assert _start not in PROVEN, _start
+    PROVEN[_start] = Path(_row["report"]).name
+    if _row["kind"] != "pairs":
+        TARGET_ONLY.add(_start)
+    if _row["kind"] == "mixed":
+        PARTIAL_PAIRED_INPUTS[_start] = _row["paired_inputs"]
+PAIRED = set(PROVEN) - TARGET_ONLY
 FULL_LOCAL_EFFECTS = {"0x1ccc70", "0x4f1fc", "0x4dc38"}
 FULL_TARGET_ONLY = TARGET_ONLY - set(PARTIAL_PAIRED_INPUTS)
 for path in PROVEN.values():
@@ -151,6 +169,6 @@ result = {
         "entry_state_audit_file": "libeac-bridge-entry-state-audit.json",
     },
 }
-assert len(handlers) == 451 and proven_inputs == 128 and paired_inputs == 106
+assert len(handlers) == 451 and MANUAL_PROVEN == 48
 (WORK / "coverage_ledger.json").write_text(json.dumps(result, indent=2))
 print(result["summary"])

@@ -1,0 +1,155 @@
+{
+  "sample_sha256": "a49bcdf489001b90bfeb1879e332e9ec1c474bdca73ca14579a7435f3b894191",
+  "handler": "0x1172cc",
+  "scope": "proofs-A whole-body symbolic execution of Hex-Rays pseudocode; every non-constant comparison abstracted to a free Boolean (conservative superset); exact AllSAT enumeration for the listed literal states under ctx+0x310=state, ctx+0x8=-0xB62; side effects and runtime reachability not proven",
+  "cases": {
+    "0x9fc05aab1e355255": {
+      "remaining_boolean_selectors": [
+        "atom1",
+        "atom2",
+        "atom3"
+      ],
+      "selector_sites": {
+        "atom1": "== @ 0x1174fc",
+        "atom2": "== @ 0x1174fc",
+        "atom3": "== @ 0x11753c"
+      },
+      "transitions": [
+        {
+          "next_state": "0x75d54",
+          "target": "0xd2084"
+        },
+        {
+          "next_state": "0x3902b4972a459853",
+          "target": "0xca6b0"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x75d54",
+          "target": "0xd2084"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0x6132f150a75f8635": {
+      "remaining_boolean_selectors": [
+        "atom12",
+        "atom13",
+        "atom26",
+        "atom27",
+        "atom28",
+        "atom29"
+      ],
+      "selector_sites": {
+        "atom12": "== @ 0x117a3c",
+        "atom13": "== @ 0x117a3c",
+        "atom26": "== @ 0x117e30",
+        "atom27": "== @ 0x118008",
+        "atom28": "== @ 0x118048",
+        "atom29": "== @ 0x118074"
+      },
+      "transitions": [
+        {
+          "next_state": "0x47d043b87af97122",
+          "target": "0xcb670"
+        },
+        {
+          "next_state": "0xdb7ccbe2fe7378ed",
+          "target": "0xcb670"
+        },
+        {
+          "next_state": "0xdb7ccbe2fe7378ed",
+          "target": "0xcf150"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x47d043b87af97122",
+          "target": "0xcb670"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0x3902b4972a459853": {
+      "remaining_boolean_selectors": [
+        "atom27",
+        "atom28",
+        "atom29"
+      ],
+      "selector_sites": {
+        "atom27": "== @ 0x118008",
+        "atom28": "== @ 0x118048",
+        "atom29": "== @ 0x118074"
+      },
+      "transitions": [
+        {
+          "next_state": "0x35f3c",
+          "target": "0xd00f8"
+        },
+        {
+          "next_state": "0xdb7ccbe2fe7378ed",
+          "target": "0xcf150"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0x35f3c",
+          "target": "0xd00f8"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 0,
+      "body_calls": 0,
+      "modelling_caveats": []
+    },
+    "0x8e19260cb22f26ff": {
+      "remaining_boolean_selectors": [
+        "atom0",
+        "atom14",
+        "atom15",
+        "atom16",
+        "atom4",
+        "atom5"
+      ],
+      "selector_sites": {
+        "atom0": "== @ 0x117494",
+        "atom4": "== @ 0x117550",
+        "atom5": "== @ 0x117580",
+        "atom14": "!= @ 0x117a78",
+        "atom15": "!= @ 0x117a80",
+        "atom16": "== @ 0x117a88"
+      },
+      "transitions": [
+        {
+          "next_state": "0xf0618221ebc36bd7",
+          "target": "0xd5bd8"
+        },
+        {
+          "next_state": "0xf0618221ebc36bd7",
+          "target": "0xd6910"
+        }
+      ],
+      "sampled_transitions": [
+        {
+          "next_state": "0xf0618221ebc36bd7",
+          "target": "0xd5bd8"
+        }
+      ],
+      "sample_seeds": "0-5 (libeac-sampled-handler-exits.json + libeac-expanded-samples-2-5.json)",
+      "symbolic_paths": 1,
+      "unknown_pointer_stores": 63,
+      "body_calls": 0,
+      "modelling_caveats": []
+    }
+  }
+}
