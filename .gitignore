@@ -10,7 +10,7 @@ __pycache__/
 *.id2
 *.nam
 *.til
-work/native/
-work/ida_decompile*/
-outputs/*.tar.gz
-outputs/*.c
+scripts/native/
+scripts/ida_decompile*/
+reports/*.tar.gz
+reports/*.c
